@@ -1,0 +1,31 @@
+dataset,target,model,test_days,test_persons,base_rate,pooled_auroc,pr_auc,persons_scorable,pp_auroc_median,wilcoxon_p_vs_chance,pp_auroc_iqr,pp_share_above_055,brier,alerts_per_week,precision_at_alert,recall_at_alert
+pmdata,hard day (20%),persistence (today hard -> tomorrow hard),340,16,0.221,0.656,0.34,14,0.527,0.075,"[0.504, 0.681]",0.429,0.2143,1.15,0.482,0.36
+pmdata,hard day (20%),check-in only (logistic),340,16,0.221,0.659,0.347,14,0.563,0.463,"[0.37, 0.647]",0.5,0.1694,0.49,0.458,0.147
+pmdata,hard day (20%),global gradient boosting (wearable + trends + check-in),340,16,0.221,0.591,0.292,14,0.44,0.715,"[0.389, 0.611]",0.286,0.1726,1.15,0.339,0.253
+pmdata,hard day (20%),personal logistic (each person alone),340,16,0.221,0.544,0.326,14,0.527,0.761,"[0.327, 0.696]",0.5,0.1743,0.29,0.571,0.107
+pmdata,hard day (20%),global logistic,340,16,0.221,0.653,0.32,14,0.477,0.826,"[0.44, 0.537]",0.214,0.1724,0.27,0.462,0.08
+pmdata,hard day (20%),"hierarchical (shrinkage, k=10)",340,16,0.221,0.546,0.325,14,0.49,0.65,"[0.434, 0.696]",0.357,0.1727,0.51,0.56,0.187
+pmdata,hard day (25%),persistence (today hard -> tomorrow hard),340,16,0.276,0.62,0.372,15,0.515,0.599,"[0.401, 0.669]",0.467,0.2646,1.42,0.493,0.362
+pmdata,hard day (25%),check-in only (logistic),340,16,0.276,0.66,0.408,15,0.546,0.359,"[0.39, 0.643]",0.467,0.1919,0.43,0.476,0.106
+pmdata,hard day (25%),global gradient boosting (wearable + trends + check-in),340,16,0.276,0.623,0.378,15,0.517,0.804,"[0.415, 0.62]",0.4,0.1961,0.33,0.375,0.064
+pmdata,hard day (25%),"hierarchical (shrinkage, k=30)",340,16,0.276,0.609,0.376,15,0.538,0.363,"[0.463, 0.664]",0.467,0.1945,0.82,0.5,0.213
+lifesnaps,hard day (20%),persistence (today hard -> tomorrow hard),368,37,0.359,0.584,0.409,30,0.45,0.29,"[0.37, 0.553]",0.267,0.3684,2.21,0.457,0.402
+lifesnaps,hard day (20%),check-in only (logistic),368,37,0.359,0.567,0.409,30,0.506,0.611,"[0.397, 0.668]",0.433,0.2286,0.11,0.333,0.015
+lifesnaps,hard day (20%),global gradient boosting (wearable + trends + check-in),368,37,0.359,0.558,0.416,30,0.5,0.918,"[0.306, 0.655]",0.433,0.2305,0.23,0.417,0.038
+lifesnaps,hard day (20%),personal logistic (each person alone),368,37,0.359,0.609,0.439,30,0.565,0.191,"[0.473, 0.664]",0.533,0.2275,0.57,0.333,0.076
+lifesnaps,hard day (20%),global logistic,368,37,0.359,0.417,0.304,30,0.476,0.21,"[0.295, 0.565]",0.333,0.2321,0.82,0.163,0.053
+lifesnaps,hard day (20%),"hierarchical (shrinkage, k=30)",368,37,0.359,0.622,0.457,30,0.566,0.247,"[0.4, 0.75]",0.567,0.2238,0.63,0.485,0.121
+lifesnaps,hard day (25%),persistence (today hard -> tomorrow hard),368,37,0.367,0.588,0.421,30,0.466,0.532,"[0.37, 0.578]",0.3,0.3682,2.26,0.471,0.415
+lifesnaps,hard day (25%),check-in only (logistic),368,37,0.367,0.563,0.417,30,0.506,0.689,"[0.397, 0.63]",0.433,0.2306,0.11,0.333,0.015
+lifesnaps,hard day (25%),global gradient boosting (wearable + trends + check-in),368,37,0.367,0.564,0.435,30,0.542,0.382,"[0.402, 0.642]",0.467,0.2333,0.27,0.429,0.044
+lifesnaps,hard day (25%),"hierarchical (shrinkage, k=10)",368,37,0.367,0.611,0.453,30,0.577,0.227,"[0.438, 0.667]",0.6,0.2268,0.61,0.469,0.111
+openmhc_hourly,hard day (20%),persistence (today hard -> tomorrow hard),674,99,0.266,0.757,0.505,28,0.424,0.388,"[0.356, 0.576]",0.286,0.1874,1.46,0.645,0.508
+openmhc_hourly,hard day (20%),check-in only (logistic),674,99,0.266,0.761,0.569,28,0.432,0.454,"[0.328, 0.609]",0.321,0.157,0.07,0.714,0.028
+openmhc_hourly,hard day (20%),global gradient boosting (wearable + trends + check-in),674,99,0.266,0.755,0.548,28,0.528,0.829,"[0.356, 0.71]",0.5,0.1581,0.99,0.684,0.363
+openmhc_hourly,hard day (20%),personal logistic (each person alone),674,99,0.266,0.644,0.404,28,0.5,0.712,"[0.267, 0.679]",0.429,0.1855,0.09,0.333,0.017
+openmhc_hourly,hard day (20%),global logistic,674,99,0.266,0.725,0.547,28,0.4,0.03,"[0.25, 0.557]",0.286,0.1648,0.18,0.941,0.089
+openmhc_hourly,hard day (20%),"hierarchical (shrinkage, k=30)",674,99,0.266,0.716,0.49,28,0.388,0.03,"[0.192, 0.518]",0.25,0.1723,0.01,1.0,0.006
+openmhc_hourly,hard day (25%),persistence (today hard -> tomorrow hard),674,99,0.27,0.758,0.509,28,0.424,0.402,"[0.372, 0.576]",0.286,0.1895,1.5,0.646,0.511
+openmhc_hourly,hard day (25%),check-in only (logistic),674,99,0.27,0.758,0.573,28,0.432,0.485,"[0.346, 0.609]",0.321,0.1588,0.07,0.714,0.027
+openmhc_hourly,hard day (25%),global gradient boosting (wearable + trends + check-in),674,99,0.27,0.759,0.547,28,0.5,0.442,"[0.333, 0.783]",0.464,0.1595,0.92,0.674,0.33
+openmhc_hourly,hard day (25%),"hierarchical (shrinkage, k=30)",674,99,0.27,0.714,0.498,28,0.354,0.019,"[0.161, 0.511]",0.214,0.1733,0.02,1.0,0.011

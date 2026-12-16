@@ -1,0 +1,14 @@
+{
+ "cycles": 116,
+ "cycle_len_median": 29.0,
+ "cycle_len_p5_p95": [
+  23.0,
+  37.25
+ ],
+ "period_len_median": 6.0,
+ "period_len_p5_p95": [
+  3.0,
+  8.0
+ ],
+ "periods": 178
+}

@@ -1,0 +1,18 @@
+{
+ "subjects": 20,
+ "person_days": 518,
+ "hard_rate_perimenstrual": 0.604,
+ "hard_rate_other_days": 0.162,
+ "risk_ratio": 3.72,
+ "risk_ratio_ci95": [
+  2.84,
+  4.71
+ ],
+ "risk_ratio_median_per_person": 3.67,
+ "items": {
+  "10": "difficulty concentrating",
+  "11": "lethargy",
+  "16": "overwhelmed",
+  "17": "out of control"
+ }
+}

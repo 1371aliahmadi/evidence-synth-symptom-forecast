@@ -1,0 +1,119 @@
+{
+ "cpass": {
+  "subjects": 20,
+  "exact_match_with_R_package": 20,
+  "dx_counts": {
+   "no diagnosis": 8,
+   "None": 5,
+   "PMDD": 3,
+   "MRMD": 3,
+   "PME": 1
+  },
+  "app_5_items_vs_full_24": {
+   "subjects_with_dx": 15,
+   "agree": 12,
+   "flagged_by_both": 3,
+   "missed_by_app": 3,
+   "extra_by_app": 0
+  }
+ },
+ "cycles": {
+  "women_with_3plus_cycles": 409,
+  "flag_irregular_or_unusual": 108,
+  "flag_freq": 22,
+  "flag_spread": 106,
+  "borderline_8_9": 56,
+  "share_flagged": 0.264
+ },
+ "hyperaktiv": {
+  "HADS_D>=8": {
+   "patients": 78,
+   "cases": 21,
+   "age_sex": 0.599,
+   "age_sex_watch": 0.642
+  },
+  "HADS_A>=8": {
+   "patients": 78,
+   "cases": 53,
+   "age_sex": 0.409,
+   "age_sex_watch": 0.443
+  }
+ },
+ "models": {
+  "sleep_disorder": {
+   "persons": 946,
+   "cases": 197,
+   "base_rate": 0.208,
+   "cv_auroc": 0.654,
+   "cv_brier": 0.1585,
+   "brier_of_base_rate": 0.1649,
+   "calibration_quintiles": {
+    "predicted": [
+     0.078,
+     0.137,
+     0.189,
+     0.254,
+     0.38
+    ],
+    "observed": [
+     0.084,
+     0.175,
+     0.18,
+     0.254,
+     0.349
+    ],
+    "n": [
+     190,
+     189,
+     189,
+     189,
+     189
+    ]
+   }
+  },
+  "hypertension": {
+   "persons": 468,
+   "cases": 156,
+   "base_rate": 0.333,
+   "cv_auroc": 0.726,
+   "cv_brier": 0.192,
+   "brier_of_base_rate": 0.2222,
+   "calibration_quintiles": {
+    "predicted": [
+     0.098,
+     0.198,
+     0.3,
+     0.434,
+     0.632
+    ],
+    "observed": [
+     0.149,
+     0.204,
+     0.223,
+     0.473,
+     0.617
+    ],
+    "n": [
+     94,
+     93,
+     94,
+     93,
+     94
+    ]
+   }
+  }
+ },
+ "med": {
+  "persons": 161,
+  "flag_rate_add_0bpm": 0.055,
+  "tests_0": 577,
+  "flag_rate_add_3bpm": 0.343,
+  "tests_3": 586,
+  "flag_rate_add_5bpm": 0.691,
+  "tests_5": 576,
+  "flag_rate_add_8bpm": 0.931,
+  "tests_8": 579,
+  "flag_rate_add_10bpm": 0.97,
+  "tests_10": 570
+ }
+}

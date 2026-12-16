@@ -1,0 +1,21 @@
+scenario,cycle,variant,pp_auroc_responders,n
+"main: 65% of women respond, moderate effect",3,A cycle-blind,0.143,1
+"main: 65% of women respond, moderate effect",3,C smooth cycle features,0.357,1
+"main: 65% of women respond, moderate effect",3,D personal cycle map,0.286,1
+"main: 65% of women respond, moderate effect",3,E smooth + personal map,0.357,1
+"main: 65% of women respond, moderate effect",4,A cycle-blind,0.572,28
+"main: 65% of women respond, moderate effect",4,C smooth cycle features,0.604,28
+"main: 65% of women respond, moderate effect",4,D personal cycle map,0.586,28
+"main: 65% of women respond, moderate effect",4,E smooth + personal map,0.604,28
+"main: 65% of women respond, moderate effect",5,A cycle-blind,0.65,135
+"main: 65% of women respond, moderate effect",5,C smooth cycle features,0.63,135
+"main: 65% of women respond, moderate effect",5,D personal cycle map,0.636,135
+"main: 65% of women respond, moderate effect",5,E smooth + personal map,0.636,135
+"main: 65% of women respond, moderate effect",6,A cycle-blind,0.642,184
+"main: 65% of women respond, moderate effect",6,C smooth cycle features,0.67,184
+"main: 65% of women respond, moderate effect",6,D personal cycle map,0.657,184
+"main: 65% of women respond, moderate effect",6,E smooth + personal map,0.673,184
+"main: 65% of women respond, moderate effect",7,A cycle-blind,0.658,184
+"main: 65% of women respond, moderate effect",7,C smooth cycle features,0.675,184
+"main: 65% of women respond, moderate effect",7,D personal cycle map,0.668,184
+"main: 65% of women respond, moderate effect",7,E smooth + personal map,0.68,184

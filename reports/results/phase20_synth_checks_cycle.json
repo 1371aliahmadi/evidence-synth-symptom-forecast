@@ -1,0 +1,30 @@
+{
+ "cycle_shifts": {
+  "rhr": {
+   "median_diff": 2.481,
+   "share_positive": 0.773
+  },
+  "hrv": {
+   "median_diff": -2.743,
+   "share_positive": 0.217
+  },
+  "temp": {
+   "median_diff": 0.19,
+   "share_positive": 0.608
+  },
+  "mood": {
+   "median_diff": 0.076,
+   "share_positive": 0.59
+  }
+ },
+ "pattern_test": {
+  "tested": 181,
+  "found_in_responders": 0.628,
+  "responders": 43,
+  "found_in_non_responders": 0.123,
+  "non_responders": 138,
+  "found_in_non_responders_without_pmdd": 0.026,
+  "non_responders_without_pmdd": 117,
+  "right_window_when_found": 0.852
+ }
+}

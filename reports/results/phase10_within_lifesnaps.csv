@@ -1,0 +1,43 @@
+dataset,item,signal,persons,median_within_r,share_same_sign,p,persons_auroc,flag_auroc_median,p_bh
+lifesnaps,not happy,sedentary_min,39,0.133,0.667,0.00075,16,0.54,0.03135
+lifesnaps,not happy,steps,38,-0.117,0.684,0.00149,16,0.553,0.03135
+lifesnaps,not happy,rhr,36,-0.107,0.583,0.1477,16,0.36,0.47719
+lifesnaps,tired,steps,40,0.105,0.75,0.00251,30,0.556,0.03518
+lifesnaps,not happy,active_min,39,-0.1,0.667,0.00409,16,0.574,0.04292
+lifesnaps,not rested,sleep_min,34,-0.09,0.618,0.01868,20,0.549,0.13074
+lifesnaps,tired,hrv,22,-0.078,0.591,0.63273,17,0.571,0.71564
+lifesnaps,tired,sleep_min,34,-0.075,0.676,0.00609,25,0.551,0.05118
+lifesnaps,tense/anxious,sedentary_min,39,0.069,0.615,0.12057,35,0.514,0.42198
+lifesnaps,not alert,sleep_eff,25,-0.058,0.72,0.09032,7,0.449,0.34484
+lifesnaps,not alert,rhr,30,-0.057,0.633,0.3818,8,0.384,0.6731
+lifesnaps,not alert,sleep_min,25,0.055,0.6,0.08648,7,0.577,0.34484
+lifesnaps,sad,active_min,29,-0.051,0.586,0.53615,23,0.556,0.71564
+lifesnaps,not happy,sleep_eff,32,0.048,0.594,0.28652,16,0.487,0.6731
+lifesnaps,tired,active_min,41,0.045,0.561,0.17037,31,0.508,0.51111
+lifesnaps,sad,rhr,27,-0.044,0.704,0.02623,22,0.64,0.15739
+lifesnaps,sad,hrv,12,-0.041,0.583,0.32031,12,0.552,0.6731
+lifesnaps,sad,sedentary_min,29,0.039,0.621,0.24703,23,0.481,0.6731
+lifesnaps,not happy,sleep_min,32,-0.039,0.562,0.05955,16,0.502,0.31262
+lifesnaps,not alert,sedentary_min,32,-0.034,0.562,0.08721,8,0.538,0.34484
+lifesnaps,tense/anxious,sleep_eff,34,0.033,0.529,0.64842,29,0.463,0.71564
+lifesnaps,tense/anxious,hrv,22,0.031,0.636,0.61015,21,0.544,0.71564
+lifesnaps,tired,sleep_eff,34,-0.029,0.559,0.38799,25,0.479,0.6731
+lifesnaps,not rested,steps,40,0.028,0.525,0.7852,23,0.525,0.81852
+lifesnaps,not rested,rhr,38,-0.028,0.553,0.5412,23,0.596,0.71564
+lifesnaps,not rested,sedentary_min,41,0.027,0.512,0.27627,23,0.485,0.6731
+lifesnaps,not alert,active_min,32,-0.023,0.531,0.66452,8,0.511,0.71564
+lifesnaps,not alert,steps,31,0.023,0.581,0.66358,8,0.523,0.71564
+lifesnaps,sad,steps,27,-0.022,0.556,0.57806,22,0.584,0.71564
+lifesnaps,tense/anxious,active_min,39,-0.019,0.564,0.39491,35,0.519,0.6731
+lifesnaps,not happy,hrv,20,0.015,0.55,0.4091,14,0.435,0.6731
+lifesnaps,not rested,active_min,41,-0.015,0.512,0.61896,23,0.507,0.71564
+lifesnaps,tired,rhr,38,0.014,0.526,0.62574,28,0.482,0.71564
+lifesnaps,sad,sleep_eff,23,0.013,0.522,1.0,19,0.495,1.0
+lifesnaps,tense/anxious,sleep_min,34,-0.013,0.559,0.66063,29,0.5,0.71564
+lifesnaps,not alert,hrv,16,0.012,0.5,0.34839,6,0.539,0.6731
+lifesnaps,tense/anxious,rhr,37,-0.007,0.568,0.52091,34,0.526,0.71564
+lifesnaps,tired,sedentary_min,41,-0.007,0.512,0.38229,31,0.531,0.6731
+lifesnaps,not rested,hrv,22,0.006,0.545,0.79903,12,0.539,0.81852
+lifesnaps,sad,sleep_min,23,0.006,0.522,0.64339,19,0.524,0.71564
+lifesnaps,not rested,sleep_eff,34,-0.004,0.529,0.41668,20,0.468,0.6731
+lifesnaps,tense/anxious,steps,39,-0.004,0.513,0.28921,35,0.494,0.6731

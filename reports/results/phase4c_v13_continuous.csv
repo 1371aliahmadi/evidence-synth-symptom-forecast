@@ -1,0 +1,10 @@
+dataset,model,mae,mae_predict_usual,per_person_spearman_median,persons
+pmdata,persistence (today's level),0.74,0.758,0.119,16
+pmdata,global ridge,0.734,0.758,-0.021,16
+pmdata,global gradient boosting,0.757,0.758,0.06,16
+lifesnaps,persistence (today's level),0.948,0.815,-0.02,33
+lifesnaps,global ridge,0.818,0.815,0.0,33
+lifesnaps,global gradient boosting,0.827,0.815,-0.048,33
+openmhc_hourly,persistence (today's level),0.733,0.977,-0.129,45
+openmhc_hourly,global ridge,0.869,0.977,-0.148,45
+openmhc_hourly,global gradient boosting,0.879,0.977,-0.058,45

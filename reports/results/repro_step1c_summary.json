@@ -1,0 +1,156 @@
+{
+ "tests": 760,
+ "significant_q05": 80,
+ "robust": 69,
+ "max_abs_r_all": 0.217,
+ "max_abs_r_robust": 0.217,
+ "per_dataset": {
+  "femstate": {
+   "tests": 192,
+   "robust": 15,
+   "max_abs_r_robust": 0.176
+  },
+  "hrv_diary": {
+   "tests": 50,
+   "robust": 2,
+   "max_abs_r_robust": 0.205
+  },
+  "ifh": {
+   "tests": 216,
+   "robust": 20,
+   "max_abs_r_robust": 0.137
+  },
+  "lifesnaps": {
+   "tests": 126,
+   "robust": 8,
+   "max_abs_r_robust": 0.12
+  },
+  "openmhc_hourly": {
+   "tests": 52,
+   "robust": 4,
+   "max_abs_r_robust": 0.077
+  },
+  "pmdata": {
+   "tests": 120,
+   "robust": 20,
+   "max_abs_r_robust": 0.217
+  },
+  "relax": {
+   "tests": 4,
+   "robust": 0,
+   "max_abs_r_robust": null
+  }
+ },
+ "top10_robust": [
+  {
+   "dataset": "pmdata",
+   "label": "lab_sleep_quality",
+   "signal": "sleep_min",
+   "lag": "same_day",
+   "r_within": 0.217,
+   "ci_low": 0.151,
+   "ci_high": 0.295,
+   "q": 0.0,
+   "n_people": 15
+  },
+  {
+   "dataset": "hrv_diary",
+   "label": "diary_sleep_latency",
+   "signal": "steps",
+   "lag": "same_day",
+   "r_within": 0.205,
+   "ci_low": 0.018,
+   "ci_high": 0.308,
+   "q": 0.0,
+   "n_people": 37
+  },
+  {
+   "dataset": "pmdata",
+   "label": "lab_fatigue",
+   "signal": "sleep_min",
+   "lag": "same_day",
+   "r_within": 0.195,
+   "ci_low": 0.063,
+   "ci_high": 0.34,
+   "q": 0.0,
+   "n_people": 15
+  },
+  {
+   "dataset": "pmdata",
+   "label": "lab_sleep_quality",
+   "signal": "sleep_eff",
+   "lag": "same_day",
+   "r_within": 0.183,
+   "ci_low": 0.139,
+   "ci_high": 0.282,
+   "q": 0.0,
+   "n_people": 15
+  },
+  {
+   "dataset": "femstate",
+   "label": "cramps",
+   "signal": "rhr",
+   "lag": "next_day",
+   "r_within": 0.176,
+   "ci_low": 0.064,
+   "ci_high": 0.27,
+   "q": 0.0,
+   "n_people": 35
+  },
+  {
+   "dataset": "pmdata",
+   "label": "lab_readiness",
+   "signal": "steps",
+   "lag": "same_day",
+   "r_within": 0.171,
+   "ci_low": 0.079,
+   "ci_high": 0.257,
+   "q": 0.0,
+   "n_people": 16
+  },
+  {
+   "dataset": "hrv_diary",
+   "label": "diary_sleep_efficiency",
+   "signal": "steps",
+   "lag": "same_day",
+   "r_within": -0.169,
+   "ci_low": -0.264,
+   "ci_high": -0.011,
+   "q": 0.0,
+   "n_people": 37
+  },
+  {
+   "dataset": "pmdata",
+   "label": "lab_readiness",
+   "signal": "active_min",
+   "lag": "same_day",
+   "r_within": 0.159,
+   "ci_low": 0.059,
+   "ci_high": 0.24,
+   "q": 0.0,
+   "n_people": 16
+  },
+  {
+   "dataset": "femstate",
+   "label": "sorebreasts",
+   "signal": "rhr",
+   "lag": "next_day",
+   "r_within": 0.153,
+   "ci_low": 0.055,
+   "ci_high": 0.253,
+   "q": 0.0,
+   "n_people": 26
+  },
+  {
+   "dataset": "pmdata",
+   "label": "badness",
+   "signal": "sleep_min",
+   "lag": "same_day",
+   "r_within": -0.142,
+   "ci_low": -0.243,
+   "ci_high": -0.059,
+   "q": 0.0,
+   "n_people": 15
+  }
+ ]
+}

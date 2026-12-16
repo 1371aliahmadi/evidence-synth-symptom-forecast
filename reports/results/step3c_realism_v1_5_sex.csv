@@ -1,0 +1,17 @@
+signal,sex,stat,synthetic,real_openmhc
+rhr,female,mean_of_person_means,62.699,62.29
+rhr,female,sd_between_people,7.386,7.329
+rhr,female,median_within_sd,4.101,4.583
+rhr,female,median_lag1_autocorr,0.518,0.36
+hrv_sdnn,female,mean_of_person_means,37.082,32.126
+hrv_sdnn,female,sd_between_people,24.088,11.332
+hrv_sdnn,female,median_within_sd,10.857,8.331
+hrv_sdnn,female,median_lag1_autocorr,0.271,0.201
+sleep_min,female,mean_of_person_means,454.181,511.225
+sleep_min,female,sd_between_people,45.409,54.604
+sleep_min,female,median_within_sd,81.288,92.243
+sleep_min,female,median_lag1_autocorr,-0.008,0.103
+steps,female,mean_of_person_means,10571.473,6589.456
+steps,female,sd_between_people,4429.968,2985.131
+steps,female,median_within_sd,4858.84,2704.39
+steps,female,median_lag1_autocorr,0.094,0.228

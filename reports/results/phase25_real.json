@@ -1,0 +1,2235 @@
+{
+ "note": "REAL data, aggregates only; settings frozen, nothing tuned on real data; foundation models default settings",
+ "device": "cuda",
+ "datasets": {
+  "pmdata": {
+   "people": 16,
+   "scored_days": 1556,
+   "hard_share": 0.242,
+   "models": {
+    "rule": {
+     "auroc": 0.6118,
+     "ci95": [
+      0.569,
+      0.6558
+     ],
+     "per_person_median": 0.5842,
+     "minus_rule": 0.0,
+     "minus_rule_ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "persist": {
+     "auroc": 0.6015,
+     "ci95": [
+      0.5622,
+      0.6379
+     ],
+     "per_person_median": 0.5783,
+     "minus_rule": -0.0103,
+     "minus_rule_ci95": [
+      -0.0365,
+      0.0125
+     ]
+    },
+    "weekday": {
+     "auroc": 0.5054,
+     "ci95": [
+      0.4715,
+      0.5283
+     ],
+     "per_person_median": 0.4263,
+     "minus_rule": -0.1064,
+     "minus_rule_ci95": [
+      -0.1656,
+      -0.0656
+     ]
+    },
+    "S_lightgbm": {
+     "auroc": 0.6198,
+     "ci95": [
+      0.5787,
+      0.6632
+     ],
+     "per_person_median": 0.6375,
+     "minus_rule": 0.0081,
+     "minus_rule_ci95": [
+      -0.0303,
+      0.0468
+     ]
+    },
+    "S_ebm": {
+     "auroc": 0.616,
+     "ci95": [
+      0.5751,
+      0.6601
+     ],
+     "per_person_median": 0.6421,
+     "minus_rule": 0.0042,
+     "minus_rule_ci95": [
+      -0.0298,
+      0.0393
+     ]
+    },
+    "S_tabiclv2": {
+     "auroc": 0.6173,
+     "ci95": [
+      0.5766,
+      0.6676
+     ],
+     "per_person_median": 0.6573,
+     "minus_rule": 0.0056,
+     "minus_rule_ci95": [
+      -0.0278,
+      0.0428
+     ]
+    },
+    "S_kumo_tabular": {
+     "auroc": 0.6201,
+     "ci95": [
+      0.5842,
+      0.6646
+     ],
+     "per_person_median": 0.6482,
+     "minus_rule": 0.0084,
+     "minus_rule_ci95": [
+      -0.0254,
+      0.0408
+     ]
+    },
+    "S_tabpfn_v3": {
+     "auroc": 0.6178,
+     "ci95": [
+      0.5778,
+      0.6587
+     ],
+     "per_person_median": 0.6522,
+     "minus_rule": 0.0061,
+     "minus_rule_ci95": [
+      -0.0268,
+      0.0409
+     ]
+    },
+    "S_autogluon": {
+     "auroc": 0.6212,
+     "ci95": [
+      0.5802,
+      0.6667
+     ],
+     "per_person_median": 0.6521,
+     "minus_rule": 0.0094,
+     "minus_rule_ci95": [
+      -0.03,
+      0.0469
+     ]
+    },
+    "S_tabpfn_v2": {
+     "auroc": 0.6189,
+     "ci95": [
+      0.5777,
+      0.6641
+     ],
+     "per_person_median": 0.6634,
+     "minus_rule": 0.0072,
+     "minus_rule_ci95": [
+      -0.0268,
+      0.0465
+     ]
+    },
+    "R_lightgbm": {
+     "auroc": 0.6367,
+     "ci95": [
+      0.591,
+      0.6819
+     ],
+     "per_person_median": 0.601,
+     "minus_rule": 0.0249,
+     "minus_rule_ci95": [
+      -0.0033,
+      0.0504
+     ]
+    },
+    "R_ebm": {
+     "auroc": 0.6287,
+     "ci95": [
+      0.5897,
+      0.6721
+     ],
+     "per_person_median": 0.6084,
+     "minus_rule": 0.017,
+     "minus_rule_ci95": [
+      -0.0094,
+      0.043
+     ]
+    },
+    "R_tabiclv2": {
+     "auroc": 0.6361,
+     "ci95": [
+      0.5936,
+      0.6864
+     ],
+     "per_person_median": 0.6082,
+     "minus_rule": 0.0244,
+     "minus_rule_ci95": [
+      -0.0016,
+      0.05
+     ]
+    },
+    "R_kumo_tabular": {
+     "auroc": 0.6349,
+     "ci95": [
+      0.5946,
+      0.6773
+     ],
+     "per_person_median": 0.6178,
+     "minus_rule": 0.0231,
+     "minus_rule_ci95": [
+      -0.0063,
+      0.0479
+     ]
+    },
+    "R_tabpfn_v3": {
+     "auroc": 0.6353,
+     "ci95": [
+      0.5919,
+      0.6803
+     ],
+     "per_person_median": 0.6075,
+     "minus_rule": 0.0236,
+     "minus_rule_ci95": [
+      -0.0015,
+      0.0463
+     ]
+    },
+    "R_autogluon": {
+     "auroc": 0.6347,
+     "ci95": [
+      0.5886,
+      0.6838
+     ],
+     "per_person_median": 0.5981,
+     "minus_rule": 0.023,
+     "minus_rule_ci95": [
+      -0.0017,
+      0.0486
+     ]
+    },
+    "R_minirocket": {
+     "auroc": 0.553,
+     "ci95": [
+      0.5101,
+      0.5908
+     ],
+     "per_person_median": 0.5568,
+     "minus_rule": -0.0587,
+     "minus_rule_ci95": [
+      -0.103,
+      -0.0195
+     ]
+    },
+    "R_hyb_icl_rocket": {
+     "auroc": 0.6358,
+     "ci95": [
+      0.5877,
+      0.6884
+     ],
+     "per_person_median": 0.5876,
+     "minus_rule": 0.0241,
+     "minus_rule_ci95": [
+      -0.0034,
+      0.0533
+     ]
+    },
+    "R_tabpfn_v2": {
+     "auroc": 0.6292,
+     "ci95": [
+      0.5863,
+      0.6753
+     ],
+     "per_person_median": 0.5913,
+     "minus_rule": 0.0175,
+     "minus_rule_ci95": [
+      -0.0065,
+      0.0417
+     ]
+    },
+    "R_hyb_stack": {
+     "auroc": 0.638,
+     "ci95": [
+      0.5894,
+      0.6853
+     ],
+     "per_person_median": 0.6086,
+     "minus_rule": 0.0263,
+     "minus_rule_ci95": [
+      -0.0039,
+      0.0555
+     ]
+    },
+    "W_lightgbm": {
+     "auroc": 0.5733,
+     "ci95": [
+      0.5309,
+      0.6231
+     ],
+     "per_person_median": 0.5935,
+     "minus_rule": -0.0384,
+     "minus_rule_ci95": [
+      -0.0737,
+      -0.0028
+     ]
+    },
+    "W_ebm": {
+     "auroc": 0.5872,
+     "ci95": [
+      0.5464,
+      0.6331
+     ],
+     "per_person_median": 0.5618,
+     "minus_rule": -0.0245,
+     "minus_rule_ci95": [
+      -0.053,
+      0.0036
+     ]
+    },
+    "W_tabiclv2": {
+     "auroc": 0.5865,
+     "ci95": [
+      0.5493,
+      0.6264
+     ],
+     "per_person_median": 0.6046,
+     "minus_rule": -0.0253,
+     "minus_rule_ci95": [
+      -0.0497,
+      -0.0004
+     ]
+    },
+    "W_kumo_tabular": {
+     "auroc": 0.5911,
+     "ci95": [
+      0.554,
+      0.6317
+     ],
+     "per_person_median": 0.5898,
+     "minus_rule": -0.0207,
+     "minus_rule_ci95": [
+      -0.0431,
+      0.0034
+     ]
+    },
+    "W_tabpfn_v2": {
+     "auroc": 0.5864,
+     "ci95": [
+      0.546,
+      0.6269
+     ],
+     "per_person_median": 0.5996,
+     "minus_rule": -0.0253,
+     "minus_rule_ci95": [
+      -0.0503,
+      -0.0016
+     ]
+    },
+    "W_tabpfn_v3": {
+     "auroc": 0.5839,
+     "ci95": [
+      0.5475,
+      0.6264
+     ],
+     "per_person_median": 0.5915,
+     "minus_rule": -0.0279,
+     "minus_rule_ci95": [
+      -0.0533,
+      -0.0032
+     ]
+    },
+    "W_minirocket": {
+     "auroc": 0.4758,
+     "ci95": [
+      0.4376,
+      0.5209
+     ],
+     "per_person_median": 0.4633,
+     "minus_rule": -0.136,
+     "minus_rule_ci95": [
+      -0.1984,
+      -0.0788
+     ]
+    },
+    "W_hyb_icl_rocket": {
+     "auroc": 0.5875,
+     "ci95": [
+      0.5438,
+      0.63
+     ],
+     "per_person_median": 0.5852,
+     "minus_rule": -0.0243,
+     "minus_rule_ci95": [
+      -0.0488,
+      0.0031
+     ]
+    }
+   }
+  },
+  "lifesnaps": {
+   "people": 43,
+   "scored_days": 1692,
+   "hard_share": 0.315,
+   "models": {
+    "rule": {
+     "auroc": 0.581,
+     "ci95": [
+      0.5506,
+      0.6106
+     ],
+     "per_person_median": 0.5593,
+     "minus_rule": 0.0,
+     "minus_rule_ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "persist": {
+     "auroc": 0.5883,
+     "ci95": [
+      0.5583,
+      0.6187
+     ],
+     "per_person_median": 0.5633,
+     "minus_rule": 0.0073,
+     "minus_rule_ci95": [
+      -0.0102,
+      0.0245
+     ]
+    },
+    "weekday": {
+     "auroc": 0.5299,
+     "ci95": [
+      0.4998,
+      0.5554
+     ],
+     "per_person_median": 0.4396,
+     "minus_rule": -0.0511,
+     "minus_rule_ci95": [
+      -0.0927,
+      -0.0129
+     ]
+    },
+    "S_lightgbm": {
+     "auroc": 0.5901,
+     "ci95": [
+      0.558,
+      0.6221
+     ],
+     "per_person_median": 0.6065,
+     "minus_rule": 0.0091,
+     "minus_rule_ci95": [
+      -0.0137,
+      0.0322
+     ]
+    },
+    "S_ebm": {
+     "auroc": 0.585,
+     "ci95": [
+      0.5575,
+      0.6179
+     ],
+     "per_person_median": 0.6143,
+     "minus_rule": 0.004,
+     "minus_rule_ci95": [
+      -0.0177,
+      0.0281
+     ]
+    },
+    "S_tabiclv2": {
+     "auroc": 0.5753,
+     "ci95": [
+      0.5453,
+      0.6091
+     ],
+     "per_person_median": 0.5844,
+     "minus_rule": -0.0057,
+     "minus_rule_ci95": [
+      -0.0236,
+      0.0119
+     ]
+    },
+    "S_kumo_tabular": {
+     "auroc": 0.5824,
+     "ci95": [
+      0.5518,
+      0.6149
+     ],
+     "per_person_median": 0.6,
+     "minus_rule": 0.0015,
+     "minus_rule_ci95": [
+      -0.0188,
+      0.0213
+     ]
+    },
+    "S_tabpfn_v3": {
+     "auroc": 0.5742,
+     "ci95": [
+      0.5418,
+      0.6079
+     ],
+     "per_person_median": 0.6135,
+     "minus_rule": -0.0068,
+     "minus_rule_ci95": [
+      -0.0259,
+      0.0133
+     ]
+    },
+    "S_autogluon": {
+     "auroc": 0.5902,
+     "ci95": [
+      0.5622,
+      0.6251
+     ],
+     "per_person_median": 0.6032,
+     "minus_rule": 0.0092,
+     "minus_rule_ci95": [
+      -0.0117,
+      0.031
+     ]
+    },
+    "S_tabpfn_v2": {
+     "auroc": 0.5745,
+     "ci95": [
+      0.5422,
+      0.6086
+     ],
+     "per_person_median": 0.61,
+     "minus_rule": -0.0065,
+     "minus_rule_ci95": [
+      -0.027,
+      0.0158
+     ]
+    },
+    "R_lightgbm": {
+     "auroc": 0.6056,
+     "ci95": [
+      0.5754,
+      0.6374
+     ],
+     "per_person_median": 0.565,
+     "minus_rule": 0.0246,
+     "minus_rule_ci95": [
+      0.0051,
+      0.0418
+     ]
+    },
+    "R_ebm": {
+     "auroc": 0.6052,
+     "ci95": [
+      0.5682,
+      0.6404
+     ],
+     "per_person_median": 0.5868,
+     "minus_rule": 0.0242,
+     "minus_rule_ci95": [
+      0.0057,
+      0.0414
+     ]
+    },
+    "R_tabiclv2": {
+     "auroc": 0.6037,
+     "ci95": [
+      0.5683,
+      0.6322
+     ],
+     "per_person_median": 0.562,
+     "minus_rule": 0.0227,
+     "minus_rule_ci95": [
+      0.0053,
+      0.0383
+     ]
+    },
+    "R_kumo_tabular": {
+     "auroc": 0.6014,
+     "ci95": [
+      0.5721,
+      0.6309
+     ],
+     "per_person_median": 0.5675,
+     "minus_rule": 0.0204,
+     "minus_rule_ci95": [
+      0.0069,
+      0.0345
+     ]
+    },
+    "R_tabpfn_v3": {
+     "auroc": 0.6031,
+     "ci95": [
+      0.5711,
+      0.6333
+     ],
+     "per_person_median": 0.5749,
+     "minus_rule": 0.0221,
+     "minus_rule_ci95": [
+      0.0057,
+      0.0369
+     ]
+    },
+    "R_autogluon": {
+     "auroc": 0.6085,
+     "ci95": [
+      0.5772,
+      0.6392
+     ],
+     "per_person_median": 0.565,
+     "minus_rule": 0.0275,
+     "minus_rule_ci95": [
+      0.0098,
+      0.0439
+     ]
+    },
+    "R_minirocket": {
+     "auroc": 0.5596,
+     "ci95": [
+      0.5256,
+      0.5932
+     ],
+     "per_person_median": 0.5452,
+     "minus_rule": -0.0214,
+     "minus_rule_ci95": [
+      -0.0541,
+      0.0126
+     ]
+    },
+    "R_hyb_icl_rocket": {
+     "auroc": 0.6007,
+     "ci95": [
+      0.5693,
+      0.6298
+     ],
+     "per_person_median": 0.5655,
+     "minus_rule": 0.0197,
+     "minus_rule_ci95": [
+      0.0035,
+      0.0356
+     ]
+    },
+    "R_tabpfn_v2": {
+     "auroc": 0.59,
+     "ci95": [
+      0.5572,
+      0.6216
+     ],
+     "per_person_median": 0.5486,
+     "minus_rule": 0.009,
+     "minus_rule_ci95": [
+      -0.0038,
+      0.0214
+     ]
+    },
+    "R_hyb_stack": {
+     "auroc": 0.6087,
+     "ci95": [
+      0.5732,
+      0.6426
+     ],
+     "per_person_median": 0.5686,
+     "minus_rule": 0.0277,
+     "minus_rule_ci95": [
+      0.0103,
+      0.0442
+     ]
+    },
+    "W_lightgbm": {
+     "auroc": 0.5757,
+     "ci95": [
+      0.5408,
+      0.611
+     ],
+     "per_person_median": 0.5849,
+     "minus_rule": -0.0053,
+     "minus_rule_ci95": [
+      -0.0383,
+      0.0291
+     ]
+    },
+    "W_ebm": {
+     "auroc": 0.5769,
+     "ci95": [
+      0.5471,
+      0.6036
+     ],
+     "per_person_median": 0.5752,
+     "minus_rule": -0.0041,
+     "minus_rule_ci95": [
+      -0.0367,
+      0.026
+     ]
+    },
+    "W_tabiclv2": {
+     "auroc": 0.6031,
+     "ci95": [
+      0.5701,
+      0.6355
+     ],
+     "per_person_median": 0.5838,
+     "minus_rule": 0.0221,
+     "minus_rule_ci95": [
+      -0.0036,
+      0.0473
+     ]
+    },
+    "W_kumo_tabular": {
+     "auroc": 0.6077,
+     "ci95": [
+      0.5772,
+      0.6388
+     ],
+     "per_person_median": 0.5781,
+     "minus_rule": 0.0268,
+     "minus_rule_ci95": [
+      0.001,
+      0.0515
+     ]
+    },
+    "W_tabpfn_v2": {
+     "auroc": 0.6071,
+     "ci95": [
+      0.5772,
+      0.6378
+     ],
+     "per_person_median": 0.5995,
+     "minus_rule": 0.0262,
+     "minus_rule_ci95": [
+      0.0009,
+      0.0506
+     ]
+    },
+    "W_tabpfn_v3": {
+     "auroc": 0.606,
+     "ci95": [
+      0.5731,
+      0.6357
+     ],
+     "per_person_median": 0.579,
+     "minus_rule": 0.0251,
+     "minus_rule_ci95": [
+      -0.0006,
+      0.051
+     ]
+    },
+    "W_minirocket": {
+     "auroc": 0.4572,
+     "ci95": [
+      0.4271,
+      0.4897
+     ],
+     "per_person_median": 0.5234,
+     "minus_rule": -0.1238,
+     "minus_rule_ci95": [
+      -0.1723,
+      -0.0712
+     ]
+    },
+    "W_hyb_icl_rocket": {
+     "auroc": 0.5839,
+     "ci95": [
+      0.5506,
+      0.6197
+     ],
+     "per_person_median": 0.5787,
+     "minus_rule": 0.0029,
+     "minus_rule_ci95": [
+      -0.0282,
+      0.0349
+     ]
+    }
+   }
+  },
+  "ifh": {
+   "people": 21,
+   "scored_days": 3323,
+   "hard_share": 0.243,
+   "models": {
+    "rule": {
+     "auroc": 0.6009,
+     "ci95": [
+      0.5708,
+      0.6327
+     ],
+     "per_person_median": 0.5782,
+     "minus_rule": 0.0,
+     "minus_rule_ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "persist": {
+     "auroc": 0.5767,
+     "ci95": [
+      0.5531,
+      0.597
+     ],
+     "per_person_median": 0.57,
+     "minus_rule": -0.0242,
+     "minus_rule_ci95": [
+      -0.0518,
+      0.0013
+     ]
+    },
+    "weekday": {
+     "auroc": 0.5169,
+     "ci95": [
+      0.4991,
+      0.5297
+     ],
+     "per_person_median": 0.4955,
+     "minus_rule": -0.084,
+     "minus_rule_ci95": [
+      -0.1142,
+      -0.0527
+     ]
+    },
+    "S_lightgbm": {
+     "auroc": 0.618,
+     "ci95": [
+      0.5935,
+      0.6394
+     ],
+     "per_person_median": 0.6245,
+     "minus_rule": 0.017,
+     "minus_rule_ci95": [
+      -0.005,
+      0.0407
+     ]
+    },
+    "S_ebm": {
+     "auroc": 0.6155,
+     "ci95": [
+      0.5908,
+      0.6407
+     ],
+     "per_person_median": 0.6147,
+     "minus_rule": 0.0145,
+     "minus_rule_ci95": [
+      -0.0086,
+      0.0372
+     ]
+    },
+    "S_tabiclv2": {
+     "auroc": 0.6203,
+     "ci95": [
+      0.5977,
+      0.6413
+     ],
+     "per_person_median": 0.609,
+     "minus_rule": 0.0194,
+     "minus_rule_ci95": [
+      -0.005,
+      0.0436
+     ]
+    },
+    "S_kumo_tabular": {
+     "auroc": 0.6256,
+     "ci95": [
+      0.601,
+      0.6489
+     ],
+     "per_person_median": 0.6098,
+     "minus_rule": 0.0246,
+     "minus_rule_ci95": [
+      0.0026,
+      0.0463
+     ]
+    },
+    "S_tabpfn_v3": {
+     "auroc": 0.6164,
+     "ci95": [
+      0.591,
+      0.6428
+     ],
+     "per_person_median": 0.595,
+     "minus_rule": 0.0155,
+     "minus_rule_ci95": [
+      -0.0083,
+      0.0387
+     ]
+    },
+    "S_autogluon": {
+     "auroc": 0.6161,
+     "ci95": [
+      0.5946,
+      0.6378
+     ],
+     "per_person_median": 0.6045,
+     "minus_rule": 0.0152,
+     "minus_rule_ci95": [
+      -0.0111,
+      0.0408
+     ]
+    },
+    "S_tabpfn_v2": {
+     "auroc": 0.6185,
+     "ci95": [
+      0.5926,
+      0.642
+     ],
+     "per_person_median": 0.5945,
+     "minus_rule": 0.0176,
+     "minus_rule_ci95": [
+      -0.0058,
+      0.0422
+     ]
+    },
+    "R_lightgbm": {
+     "auroc": 0.624,
+     "ci95": [
+      0.5997,
+      0.6481
+     ],
+     "per_person_median": 0.6289,
+     "minus_rule": 0.0231,
+     "minus_rule_ci95": [
+      0.0041,
+      0.0433
+     ]
+    },
+    "R_ebm": {
+     "auroc": 0.624,
+     "ci95": [
+      0.6002,
+      0.6478
+     ],
+     "per_person_median": 0.6185,
+     "minus_rule": 0.0231,
+     "minus_rule_ci95": [
+      0.004,
+      0.044
+     ]
+    },
+    "R_tabiclv2": {
+     "auroc": 0.6255,
+     "ci95": [
+      0.5985,
+      0.6481
+     ],
+     "per_person_median": 0.6359,
+     "minus_rule": 0.0246,
+     "minus_rule_ci95": [
+      0.0035,
+      0.0449
+     ]
+    },
+    "R_kumo_tabular": {
+     "auroc": 0.6201,
+     "ci95": [
+      0.5941,
+      0.6449
+     ],
+     "per_person_median": 0.6177,
+     "minus_rule": 0.0192,
+     "minus_rule_ci95": [
+      -0.0041,
+      0.0428
+     ]
+    },
+    "R_tabpfn_v3": {
+     "auroc": 0.6174,
+     "ci95": [
+      0.5878,
+      0.642
+     ],
+     "per_person_median": 0.6041,
+     "minus_rule": 0.0165,
+     "minus_rule_ci95": [
+      -0.0074,
+      0.0374
+     ]
+    },
+    "R_autogluon": {
+     "auroc": 0.6252,
+     "ci95": [
+      0.6007,
+      0.6489
+     ],
+     "per_person_median": 0.6295,
+     "minus_rule": 0.0243,
+     "minus_rule_ci95": [
+      0.0058,
+      0.0445
+     ]
+    },
+    "R_minirocket": {
+     "auroc": 0.5025,
+     "ci95": [
+      0.4825,
+      0.5261
+     ],
+     "per_person_median": 0.5097,
+     "minus_rule": -0.0984,
+     "minus_rule_ci95": [
+      -0.1426,
+      -0.048
+     ]
+    },
+    "R_hyb_icl_rocket": {
+     "auroc": 0.6378,
+     "ci95": [
+      0.6109,
+      0.6625
+     ],
+     "per_person_median": 0.6393,
+     "minus_rule": 0.0369,
+     "minus_rule_ci95": [
+      0.0191,
+      0.0541
+     ]
+    },
+    "R_tabpfn_v2": {
+     "auroc": 0.6345,
+     "ci95": [
+      0.6131,
+      0.6563
+     ],
+     "per_person_median": 0.6157,
+     "minus_rule": 0.0336,
+     "minus_rule_ci95": [
+      0.0159,
+      0.0522
+     ]
+    },
+    "R_hyb_stack": {
+     "auroc": 0.6213,
+     "ci95": [
+      0.5971,
+      0.6432
+     ],
+     "per_person_median": 0.6367,
+     "minus_rule": 0.0204,
+     "minus_rule_ci95": [
+      -0.0023,
+      0.0452
+     ]
+    },
+    "W_lightgbm": {
+     "auroc": 0.6152,
+     "ci95": [
+      0.5905,
+      0.6406
+     ],
+     "per_person_median": 0.5962,
+     "minus_rule": 0.0143,
+     "minus_rule_ci95": [
+      -0.0121,
+      0.0398
+     ]
+    },
+    "W_ebm": {
+     "auroc": 0.6306,
+     "ci95": [
+      0.6058,
+      0.6543
+     ],
+     "per_person_median": 0.6137,
+     "minus_rule": 0.0297,
+     "minus_rule_ci95": [
+      0.0086,
+      0.0521
+     ]
+    },
+    "W_tabiclv2": {
+     "auroc": 0.6415,
+     "ci95": [
+      0.6139,
+      0.6661
+     ],
+     "per_person_median": 0.6327,
+     "minus_rule": 0.0406,
+     "minus_rule_ci95": [
+      0.0214,
+      0.0604
+     ]
+    },
+    "W_kumo_tabular": {
+     "auroc": 0.6407,
+     "ci95": [
+      0.6151,
+      0.6619
+     ],
+     "per_person_median": 0.6319,
+     "minus_rule": 0.0398,
+     "minus_rule_ci95": [
+      0.0198,
+      0.0582
+     ]
+    },
+    "W_tabpfn_v2": {
+     "auroc": 0.6422,
+     "ci95": [
+      0.6154,
+      0.6652
+     ],
+     "per_person_median": 0.6409,
+     "minus_rule": 0.0412,
+     "minus_rule_ci95": [
+      0.0228,
+      0.0595
+     ]
+    },
+    "W_tabpfn_v3": {
+     "auroc": 0.6397,
+     "ci95": [
+      0.6151,
+      0.6632
+     ],
+     "per_person_median": 0.6448,
+     "minus_rule": 0.0388,
+     "minus_rule_ci95": [
+      0.0193,
+      0.0603
+     ]
+    },
+    "W_minirocket": {
+     "auroc": 0.4963,
+     "ci95": [
+      0.4672,
+      0.522
+     ],
+     "per_person_median": 0.501,
+     "minus_rule": -0.1046,
+     "minus_rule_ci95": [
+      -0.1499,
+      -0.0617
+     ]
+    },
+    "W_hyb_icl_rocket": {
+     "auroc": 0.6408,
+     "ci95": [
+      0.6183,
+      0.6634
+     ],
+     "per_person_median": 0.6345,
+     "minus_rule": 0.0399,
+     "minus_rule_ci95": [
+      0.0225,
+      0.0583
+     ]
+    }
+   }
+  },
+  "openmhc_hourly": {
+   "people": 435,
+   "scored_days": 7958,
+   "hard_share": 0.189,
+   "models": {
+    "rule": {
+     "auroc": 0.6978,
+     "ci95": [
+      0.6778,
+      0.7176
+     ],
+     "per_person_median": 0.5476,
+     "minus_rule": 0.0,
+     "minus_rule_ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "persist": {
+     "auroc": 0.6622,
+     "ci95": [
+      0.6426,
+      0.6812
+     ],
+     "per_person_median": 0.5192,
+     "minus_rule": -0.0356,
+     "minus_rule_ci95": [
+      -0.0496,
+      -0.0224
+     ]
+    },
+    "weekday": {
+     "auroc": 0.6396,
+     "ci95": [
+      0.6157,
+      0.6605
+     ],
+     "per_person_median": 0.3994,
+     "minus_rule": -0.0582,
+     "minus_rule_ci95": [
+      -0.0801,
+      -0.0384
+     ]
+    },
+    "S_lightgbm": {
+     "auroc": 0.59,
+     "ci95": [
+      0.5678,
+      0.6142
+     ],
+     "per_person_median": 0.6154,
+     "minus_rule": -0.1078,
+     "minus_rule_ci95": [
+      -0.1307,
+      -0.0864
+     ]
+    },
+    "S_ebm": {
+     "auroc": 0.6203,
+     "ci95": [
+      0.599,
+      0.6413
+     ],
+     "per_person_median": 0.5833,
+     "minus_rule": -0.0776,
+     "minus_rule_ci95": [
+      -0.0968,
+      -0.0584
+     ]
+    },
+    "S_tabiclv2": {
+     "auroc": 0.5617,
+     "ci95": [
+      0.5377,
+      0.5864
+     ],
+     "per_person_median": 0.6,
+     "minus_rule": -0.1361,
+     "minus_rule_ci95": [
+      -0.1611,
+      -0.1115
+     ]
+    },
+    "S_kumo_tabular": {
+     "auroc": 0.602,
+     "ci95": [
+      0.579,
+      0.6246
+     ],
+     "per_person_median": 0.6061,
+     "minus_rule": -0.0959,
+     "minus_rule_ci95": [
+      -0.1166,
+      -0.0752
+     ]
+    },
+    "S_tabpfn_v3": {
+     "auroc": 0.5807,
+     "ci95": [
+      0.5597,
+      0.6021
+     ],
+     "per_person_median": 0.6071,
+     "minus_rule": -0.1171,
+     "minus_rule_ci95": [
+      -0.1384,
+      -0.0954
+     ]
+    },
+    "S_autogluon": {
+     "auroc": 0.603,
+     "ci95": [
+      0.5786,
+      0.6256
+     ],
+     "per_person_median": 0.6071,
+     "minus_rule": -0.0948,
+     "minus_rule_ci95": [
+      -0.116,
+      -0.0743
+     ]
+    },
+    "S_tabpfn_v2": {
+     "auroc": 0.5801,
+     "ci95": [
+      0.5581,
+      0.604
+     ],
+     "per_person_median": 0.6,
+     "minus_rule": -0.1178,
+     "minus_rule_ci95": [
+      -0.1404,
+      -0.0962
+     ]
+    },
+    "R_lightgbm": {
+     "auroc": 0.706,
+     "ci95": [
+      0.6834,
+      0.7282
+     ],
+     "per_person_median": 0.5556,
+     "minus_rule": 0.0082,
+     "minus_rule_ci95": [
+      -0.0061,
+      0.0209
+     ]
+    },
+    "R_ebm": {
+     "auroc": 0.7131,
+     "ci95": [
+      0.6917,
+      0.7327
+     ],
+     "per_person_median": 0.5484,
+     "minus_rule": 0.0152,
+     "minus_rule_ci95": [
+      -0.0006,
+      0.0289
+     ]
+    },
+    "R_tabiclv2": {
+     "auroc": 0.7203,
+     "ci95": [
+      0.7018,
+      0.7405
+     ],
+     "per_person_median": 0.5556,
+     "minus_rule": 0.0224,
+     "minus_rule_ci95": [
+      0.0099,
+      0.0344
+     ]
+    },
+    "R_kumo_tabular": {
+     "auroc": 0.709,
+     "ci95": [
+      0.6883,
+      0.7298
+     ],
+     "per_person_median": 0.5556,
+     "minus_rule": 0.0111,
+     "minus_rule_ci95": [
+      -0.0035,
+      0.0256
+     ]
+    },
+    "R_tabpfn_v3": {
+     "auroc": 0.7296,
+     "ci95": [
+      0.7094,
+      0.7497
+     ],
+     "per_person_median": 0.5584,
+     "minus_rule": 0.0318,
+     "minus_rule_ci95": [
+      0.0183,
+      0.0452
+     ]
+    },
+    "R_autogluon": {
+     "auroc": 0.7125,
+     "ci95": [
+      0.6906,
+      0.7326
+     ],
+     "per_person_median": 0.5625,
+     "minus_rule": 0.0147,
+     "minus_rule_ci95": [
+      0.0014,
+      0.0269
+     ]
+    },
+    "R_minirocket": {
+     "auroc": 0.479,
+     "ci95": [
+      0.4528,
+      0.5042
+     ],
+     "per_person_median": 0.5136,
+     "minus_rule": -0.2188,
+     "minus_rule_ci95": [
+      -0.252,
+      -0.1845
+     ]
+    },
+    "R_hyb_icl_rocket": {
+     "auroc": 0.7002,
+     "ci95": [
+      0.6798,
+      0.719
+     ],
+     "per_person_median": 0.5559,
+     "minus_rule": 0.0023,
+     "minus_rule_ci95": [
+      -0.0107,
+      0.0144
+     ]
+    },
+    "R_tabpfn_v2": {
+     "auroc": 0.6771,
+     "ci95": [
+      0.656,
+      0.6968
+     ],
+     "per_person_median": 0.559,
+     "minus_rule": -0.0208,
+     "minus_rule_ci95": [
+      -0.0372,
+      -0.0043
+     ]
+    },
+    "R_hyb_stack": {
+     "auroc": 0.6917,
+     "ci95": [
+      0.6717,
+      0.7131
+     ],
+     "per_person_median": 0.567,
+     "minus_rule": -0.0061,
+     "minus_rule_ci95": [
+      -0.0201,
+      0.0094
+     ]
+    },
+    "W_lightgbm": {
+     "auroc": 0.7369,
+     "ci95": [
+      0.717,
+      0.7573
+     ],
+     "per_person_median": 0.5185,
+     "minus_rule": 0.0391,
+     "minus_rule_ci95": [
+      0.0261,
+      0.052
+     ]
+    },
+    "W_ebm": {
+     "auroc": 0.7416,
+     "ci95": [
+      0.7218,
+      0.7616
+     ],
+     "per_person_median": 0.5312,
+     "minus_rule": 0.0438,
+     "minus_rule_ci95": [
+      0.0313,
+      0.0565
+     ]
+    },
+    "W_tabiclv2": {
+     "auroc": 0.7529,
+     "ci95": [
+      0.733,
+      0.7725
+     ],
+     "per_person_median": 0.5179,
+     "minus_rule": 0.0551,
+     "minus_rule_ci95": [
+      0.0439,
+      0.0666
+     ]
+    },
+    "W_kumo_tabular": {
+     "auroc": 0.7592,
+     "ci95": [
+      0.7388,
+      0.7796
+     ],
+     "per_person_median": 0.5233,
+     "minus_rule": 0.0614,
+     "minus_rule_ci95": [
+      0.0501,
+      0.0739
+     ]
+    },
+    "W_tabpfn_v2": {
+     "auroc": 0.7512,
+     "ci95": [
+      0.7311,
+      0.7701
+     ],
+     "per_person_median": 0.5,
+     "minus_rule": 0.0533,
+     "minus_rule_ci95": [
+      0.0421,
+      0.0654
+     ]
+    },
+    "W_tabpfn_v3": {
+     "auroc": 0.7564,
+     "ci95": [
+      0.7369,
+      0.7756
+     ],
+     "per_person_median": 0.5294,
+     "minus_rule": 0.0586,
+     "minus_rule_ci95": [
+      0.0465,
+      0.0706
+     ]
+    },
+    "W_minirocket": {
+     "auroc": 0.5796,
+     "ci95": [
+      0.5526,
+      0.6078
+     ],
+     "per_person_median": 0.4917,
+     "minus_rule": -0.1182,
+     "minus_rule_ci95": [
+      -0.1524,
+      -0.0854
+     ]
+    },
+    "W_hyb_icl_rocket": {
+     "auroc": 0.75,
+     "ci95": [
+      0.7301,
+      0.7699
+     ],
+     "per_person_median": 0.5,
+     "minus_rule": 0.0522,
+     "minus_rule_ci95": [
+      0.0404,
+      0.0635
+     ]
+    }
+   }
+  },
+  "femstate": {
+   "people": 43,
+   "scored_days": 2714,
+   "hard_share": 0.264,
+   "models": {
+    "rule": {
+     "auroc": 0.7841,
+     "ci95": [
+      0.7486,
+      0.8185
+     ],
+     "per_person_median": 0.7341,
+     "minus_rule": 0.0,
+     "minus_rule_ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "persist": {
+     "auroc": 0.7488,
+     "ci95": [
+      0.7173,
+      0.7831
+     ],
+     "per_person_median": 0.7082,
+     "minus_rule": -0.0353,
+     "minus_rule_ci95": [
+      -0.0572,
+      -0.0156
+     ]
+    },
+    "weekday": {
+     "auroc": 0.5655,
+     "ci95": [
+      0.5119,
+      0.6206
+     ],
+     "per_person_median": 0.4337,
+     "minus_rule": -0.2186,
+     "minus_rule_ci95": [
+      -0.2598,
+      -0.1785
+     ]
+    },
+    "S_lightgbm": {
+     "auroc": 0.7536,
+     "ci95": [
+      0.7186,
+      0.7859
+     ],
+     "per_person_median": 0.7746,
+     "minus_rule": -0.0305,
+     "minus_rule_ci95": [
+      -0.0702,
+      0.0028
+     ]
+    },
+    "S_ebm": {
+     "auroc": 0.759,
+     "ci95": [
+      0.7272,
+      0.7895
+     ],
+     "per_person_median": 0.7525,
+     "minus_rule": -0.0252,
+     "minus_rule_ci95": [
+      -0.0551,
+      0.0008
+     ]
+    },
+    "S_tabiclv2": {
+     "auroc": 0.7403,
+     "ci95": [
+      0.7018,
+      0.7784
+     ],
+     "per_person_median": 0.7752,
+     "minus_rule": -0.0439,
+     "minus_rule_ci95": [
+      -0.089,
+      -0.0067
+     ]
+    },
+    "S_kumo_tabular": {
+     "auroc": 0.7508,
+     "ci95": [
+      0.7232,
+      0.7798
+     ],
+     "per_person_median": 0.7543,
+     "minus_rule": -0.0333,
+     "minus_rule_ci95": [
+      -0.0656,
+      -0.0044
+     ]
+    },
+    "S_tabpfn_v3": {
+     "auroc": 0.7632,
+     "ci95": [
+      0.7322,
+      0.7926
+     ],
+     "per_person_median": 0.7786,
+     "minus_rule": -0.0209,
+     "minus_rule_ci95": [
+      -0.0519,
+      0.0063
+     ]
+    },
+    "S_autogluon": {
+     "auroc": 0.7574,
+     "ci95": [
+      0.7226,
+      0.7902
+     ],
+     "per_person_median": 0.7766,
+     "minus_rule": -0.0267,
+     "minus_rule_ci95": [
+      -0.0668,
+      0.005
+     ]
+    },
+    "S_tabpfn_v2": {
+     "auroc": 0.7535,
+     "ci95": [
+      0.719,
+      0.7871
+     ],
+     "per_person_median": 0.7826,
+     "minus_rule": -0.0306,
+     "minus_rule_ci95": [
+      -0.0683,
+      0.0013
+     ]
+    },
+    "R_lightgbm": {
+     "auroc": 0.7887,
+     "ci95": [
+      0.7512,
+      0.8253
+     ],
+     "per_person_median": 0.7384,
+     "minus_rule": 0.0045,
+     "minus_rule_ci95": [
+      -0.0125,
+      0.0203
+     ]
+    },
+    "R_ebm": {
+     "auroc": 0.781,
+     "ci95": [
+      0.7464,
+      0.8191
+     ],
+     "per_person_median": 0.7301,
+     "minus_rule": -0.0031,
+     "minus_rule_ci95": [
+      -0.019,
+      0.0126
+     ]
+    },
+    "R_tabiclv2": {
+     "auroc": 0.8068,
+     "ci95": [
+      0.7694,
+      0.8397
+     ],
+     "per_person_median": 0.7484,
+     "minus_rule": 0.0227,
+     "minus_rule_ci95": [
+      0.0071,
+      0.0371
+     ]
+    },
+    "R_kumo_tabular": {
+     "auroc": 0.8072,
+     "ci95": [
+      0.7753,
+      0.8407
+     ],
+     "per_person_median": 0.7525,
+     "minus_rule": 0.0231,
+     "minus_rule_ci95": [
+      0.0091,
+      0.0372
+     ]
+    },
+    "R_tabpfn_v3": {
+     "auroc": 0.8067,
+     "ci95": [
+      0.7714,
+      0.8418
+     ],
+     "per_person_median": 0.7484,
+     "minus_rule": 0.0226,
+     "minus_rule_ci95": [
+      0.0081,
+      0.0365
+     ]
+    },
+    "R_autogluon": {
+     "auroc": 0.7987,
+     "ci95": [
+      0.761,
+      0.8336
+     ],
+     "per_person_median": 0.7488,
+     "minus_rule": 0.0146,
+     "minus_rule_ci95": [
+      0.0002,
+      0.0292
+     ]
+    },
+    "R_minirocket": {
+     "auroc": 0.5081,
+     "ci95": [
+      0.4611,
+      0.5516
+     ],
+     "per_person_median": 0.5314,
+     "minus_rule": -0.276,
+     "minus_rule_ci95": [
+      -0.339,
+      -0.2222
+     ]
+    },
+    "R_hyb_icl_rocket": {
+     "auroc": 0.8079,
+     "ci95": [
+      0.773,
+      0.8397
+     ],
+     "per_person_median": 0.7628,
+     "minus_rule": 0.0237,
+     "minus_rule_ci95": [
+      0.0124,
+      0.0355
+     ]
+    },
+    "R_tabpfn_v2": {
+     "auroc": 0.7999,
+     "ci95": [
+      0.7635,
+      0.835
+     ],
+     "per_person_median": 0.7559,
+     "minus_rule": 0.0157,
+     "minus_rule_ci95": [
+      0.0035,
+      0.0263
+     ]
+    },
+    "R_hyb_stack": {
+     "auroc": 0.7932,
+     "ci95": [
+      0.7575,
+      0.8281
+     ],
+     "per_person_median": 0.7499,
+     "minus_rule": 0.0091,
+     "minus_rule_ci95": [
+      -0.0069,
+      0.0238
+     ]
+    },
+    "W_lightgbm": {
+     "auroc": 0.7811,
+     "ci95": [
+      0.7536,
+      0.8129
+     ],
+     "per_person_median": 0.7566,
+     "minus_rule": -0.0031,
+     "minus_rule_ci95": [
+      -0.0162,
+      0.0096
+     ]
+    },
+    "W_ebm": {
+     "auroc": 0.788,
+     "ci95": [
+      0.7545,
+      0.8189
+     ],
+     "per_person_median": 0.7666,
+     "minus_rule": 0.0039,
+     "minus_rule_ci95": [
+      -0.008,
+      0.0165
+     ]
+    },
+    "W_tabiclv2": {
+     "auroc": 0.8057,
+     "ci95": [
+      0.7718,
+      0.8367
+     ],
+     "per_person_median": 0.7617,
+     "minus_rule": 0.0216,
+     "minus_rule_ci95": [
+      0.0119,
+      0.0313
+     ]
+    },
+    "W_kumo_tabular": {
+     "auroc": 0.809,
+     "ci95": [
+      0.7773,
+      0.8388
+     ],
+     "per_person_median": 0.7837,
+     "minus_rule": 0.0248,
+     "minus_rule_ci95": [
+      0.0148,
+      0.0358
+     ]
+    },
+    "W_tabpfn_v2": {
+     "auroc": 0.8015,
+     "ci95": [
+      0.7688,
+      0.8304
+     ],
+     "per_person_median": 0.7655,
+     "minus_rule": 0.0173,
+     "minus_rule_ci95": [
+      0.0059,
+      0.0282
+     ]
+    },
+    "W_tabpfn_v3": {
+     "auroc": 0.809,
+     "ci95": [
+      0.7777,
+      0.8384
+     ],
+     "per_person_median": 0.7721,
+     "minus_rule": 0.0249,
+     "minus_rule_ci95": [
+      0.0131,
+      0.0364
+     ]
+    },
+    "W_minirocket": {
+     "auroc": 0.4816,
+     "ci95": [
+      0.4353,
+      0.5267
+     ],
+     "per_person_median": 0.4899,
+     "minus_rule": -0.3026,
+     "minus_rule_ci95": [
+      -0.3633,
+      -0.2437
+     ]
+    },
+    "W_hyb_icl_rocket": {
+     "auroc": 0.7947,
+     "ci95": [
+      0.7626,
+      0.8242
+     ],
+     "per_person_median": 0.7749,
+     "minus_rule": 0.0105,
+     "minus_rule_ci95": [
+      -0.0021,
+      0.0219
+     ]
+    }
+   }
+  },
+  "relax": {
+   "people": 29,
+   "scored_days": 439,
+   "hard_share": 0.187,
+   "models": {
+    "rule": {
+     "auroc": 0.66,
+     "ci95": [
+      0.5578,
+      0.7466
+     ],
+     "per_person_median": 0.6202,
+     "minus_rule": 0.0,
+     "minus_rule_ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "persist": {
+     "auroc": 0.619,
+     "ci95": [
+      0.5406,
+      0.6829
+     ],
+     "per_person_median": 0.6059,
+     "minus_rule": -0.041,
+     "minus_rule_ci95": [
+      -0.1022,
+      0.0241
+     ]
+    },
+    "weekday": {
+     "auroc": 0.5596,
+     "ci95": [
+      0.5144,
+      0.5987
+     ],
+     "per_person_median": 0.5317,
+     "minus_rule": -0.1004,
+     "minus_rule_ci95": [
+      -0.1987,
+      0.0016
+     ]
+    },
+    "S_lightgbm": {
+     "auroc": 0.6803,
+     "ci95": [
+      0.5932,
+      0.7531
+     ],
+     "per_person_median": 0.6899,
+     "minus_rule": 0.0203,
+     "minus_rule_ci95": [
+      -0.02,
+      0.064
+     ]
+    },
+    "S_ebm": {
+     "auroc": 0.6654,
+     "ci95": [
+      0.5764,
+      0.7441
+     ],
+     "per_person_median": 0.6107,
+     "minus_rule": 0.0054,
+     "minus_rule_ci95": [
+      -0.0404,
+      0.0532
+     ]
+    },
+    "S_tabiclv2": {
+     "auroc": 0.6374,
+     "ci95": [
+      0.5438,
+      0.7147
+     ],
+     "per_person_median": 0.6,
+     "minus_rule": -0.0226,
+     "minus_rule_ci95": [
+      -0.0646,
+      0.022
+     ]
+    },
+    "S_kumo_tabular": {
+     "auroc": 0.6701,
+     "ci95": [
+      0.5864,
+      0.7404
+     ],
+     "per_person_median": 0.6456,
+     "minus_rule": 0.0101,
+     "minus_rule_ci95": [
+      -0.0356,
+      0.0555
+     ]
+    },
+    "S_tabpfn_v2": {
+     "auroc": 0.6426,
+     "ci95": [
+      0.5597,
+      0.7125
+     ],
+     "per_person_median": 0.5949,
+     "minus_rule": -0.0174,
+     "minus_rule_ci95": [
+      -0.0536,
+      0.022
+     ]
+    },
+    "S_tabpfn_v3": {
+     "auroc": 0.6401,
+     "ci95": [
+      0.5569,
+      0.7139
+     ],
+     "per_person_median": 0.6165,
+     "minus_rule": -0.0199,
+     "minus_rule_ci95": [
+      -0.057,
+      0.0237
+     ]
+    },
+    "S_autogluon": {
+     "auroc": 0.6706,
+     "ci95": [
+      0.5876,
+      0.7432
+     ],
+     "per_person_median": 0.6667,
+     "minus_rule": 0.0106,
+     "minus_rule_ci95": [
+      -0.0392,
+      0.0694
+     ]
+    },
+    "R_lightgbm": {
+     "auroc": 0.689,
+     "ci95": [
+      0.6082,
+      0.7576
+     ],
+     "per_person_median": 0.6633,
+     "minus_rule": 0.029,
+     "minus_rule_ci95": [
+      -0.0168,
+      0.0747
+     ]
+    },
+    "R_ebm": {
+     "auroc": 0.6671,
+     "ci95": [
+      0.574,
+      0.742
+     ],
+     "per_person_median": 0.6203,
+     "minus_rule": 0.0071,
+     "minus_rule_ci95": [
+      -0.0414,
+      0.0488
+     ]
+    },
+    "R_tabiclv2": {
+     "auroc": 0.6799,
+     "ci95": [
+      0.6088,
+      0.7466
+     ],
+     "per_person_median": 0.613,
+     "minus_rule": 0.0199,
+     "minus_rule_ci95": [
+      -0.0241,
+      0.0609
+     ]
+    },
+    "R_kumo_tabular": {
+     "auroc": 0.687,
+     "ci95": [
+      0.6217,
+      0.7437
+     ],
+     "per_person_median": 0.6348,
+     "minus_rule": 0.0269,
+     "minus_rule_ci95": [
+      -0.0196,
+      0.0821
+     ]
+    },
+    "R_tabpfn_v2": {
+     "auroc": 0.6766,
+     "ci95": [
+      0.6076,
+      0.7365
+     ],
+     "per_person_median": 0.6606,
+     "minus_rule": 0.0166,
+     "minus_rule_ci95": [
+      -0.0237,
+      0.0574
+     ]
+    },
+    "R_tabpfn_v3": {
+     "auroc": 0.6975,
+     "ci95": [
+      0.6299,
+      0.7529
+     ],
+     "per_person_median": 0.6436,
+     "minus_rule": 0.0375,
+     "minus_rule_ci95": [
+      -0.0122,
+      0.0952
+     ]
+    },
+    "R_autogluon": {
+     "auroc": 0.6889,
+     "ci95": [
+      0.6084,
+      0.7516
+     ],
+     "per_person_median": 0.6259,
+     "minus_rule": 0.0289,
+     "minus_rule_ci95": [
+      -0.0156,
+      0.0734
+     ]
+    },
+    "R_minirocket": {
+     "auroc": 0.6717,
+     "ci95": [
+      0.5988,
+      0.7339
+     ],
+     "per_person_median": 0.6039,
+     "minus_rule": 0.0117,
+     "minus_rule_ci95": [
+      -0.0743,
+      0.0909
+     ]
+    },
+    "R_hyb_icl_rocket": {
+     "auroc": 0.6874,
+     "ci95": [
+      0.6195,
+      0.7509
+     ],
+     "per_person_median": 0.6273,
+     "minus_rule": 0.0274,
+     "minus_rule_ci95": [
+      -0.0197,
+      0.077
+     ]
+    },
+    "R_hyb_stack": {
+     "auroc": 0.6986,
+     "ci95": [
+      0.6262,
+      0.7564
+     ],
+     "per_person_median": 0.6269,
+     "minus_rule": 0.0385,
+     "minus_rule_ci95": [
+      -0.0083,
+      0.0878
+     ]
+    },
+    "W_lightgbm": {
+     "auroc": 0.6062,
+     "ci95": [
+      0.509,
+      0.6816
+     ],
+     "per_person_median": 0.5826,
+     "minus_rule": -0.0539,
+     "minus_rule_ci95": [
+      -0.1404,
+      0.0296
+     ]
+    },
+    "W_ebm": {
+     "auroc": 0.6512,
+     "ci95": [
+      0.5913,
+      0.701
+     ],
+     "per_person_median": 0.5955,
+     "minus_rule": -0.0089,
+     "minus_rule_ci95": [
+      -0.0745,
+      0.0671
+     ]
+    },
+    "W_tabiclv2": {
+     "auroc": 0.6662,
+     "ci95": [
+      0.5942,
+      0.7225
+     ],
+     "per_person_median": 0.6312,
+     "minus_rule": 0.0061,
+     "minus_rule_ci95": [
+      -0.0523,
+      0.0659
+     ]
+    },
+    "W_kumo_tabular": {
+     "auroc": 0.6696,
+     "ci95": [
+      0.608,
+      0.7202
+     ],
+     "per_person_median": 0.6091,
+     "minus_rule": 0.0095,
+     "minus_rule_ci95": [
+      -0.0509,
+      0.0682
+     ]
+    },
+    "W_tabpfn_v2": {
+     "auroc": 0.656,
+     "ci95": [
+      0.5922,
+      0.7089
+     ],
+     "per_person_median": 0.633,
+     "minus_rule": -0.004,
+     "minus_rule_ci95": [
+      -0.0634,
+      0.0605
+     ]
+    },
+    "W_tabpfn_v3": {
+     "auroc": 0.6758,
+     "ci95": [
+      0.6185,
+      0.7243
+     ],
+     "per_person_median": 0.6526,
+     "minus_rule": 0.0158,
+     "minus_rule_ci95": [
+      -0.0546,
+      0.0889
+     ]
+    },
+    "W_minirocket": {
+     "auroc": 0.4873,
+     "ci95": [
+      0.3917,
+      0.5947
+     ],
+     "per_person_median": 0.6126,
+     "minus_rule": -0.1728,
+     "minus_rule_ci95": [
+      -0.3362,
+      0.0028
+     ]
+    },
+    "W_hyb_icl_rocket": {
+     "auroc": 0.5895,
+     "ci95": [
+      0.5202,
+      0.6529
+     ],
+     "per_person_median": 0.628,
+     "minus_rule": -0.0705,
+     "minus_rule_ci95": [
+      -0.1944,
+      0.0419
+     ]
+    }
+   }
+  }
+ },
+ "status": {
+  "tabpfn_v2": "ok"
+ }
+}

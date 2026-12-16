@@ -1,0 +1,20 @@
+{
+ "femstate_leave_one_cycle_out": {
+  "women": 30,
+  "cycles": 76,
+  "hardest_window_repeats": 0.3684210526315789,
+  "random_window_repeats": 0.5131578947368421,
+  "women_with_strong_profile": {
+   "repeats": 0.4827586206896552,
+   "random": 0.5517241379310345
+  }
+ },
+ "cpass_rule_agreement": {
+  "subjects": 20,
+  "cycles": 37,
+  "agreement": 0.9459459459459459,
+  "cpass_positive_share": 0.8108108108108109,
+  "our_rule_positive_share": 0.7567567567567568,
+  "note": "pre/post as labelled in C-PASS; 30% mean increase is a simplified C-PASS criterion; our rule = +0.5 of her own SD"
+ }
+}

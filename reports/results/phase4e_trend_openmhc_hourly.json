@@ -1,0 +1,110 @@
+[
+ {
+  "dataset": "openmhc_hourly",
+  "target": "T1",
+  "model": "persist",
+  "persons": 132,
+  "test_days": 3963,
+  "r2_skill_vs_usual": 0.183,
+  "r2_skill_vs_persistence": 0.0,
+  "share_persons_better_than_usual": 0.667,
+  "wilcoxon_p": 0.0,
+  "pp_spearman_median": 0.063
+ },
+ {
+  "dataset": "openmhc_hourly",
+  "target": "T1",
+  "model": "ridge",
+  "persons": 132,
+  "test_days": 3963,
+  "r2_skill_vs_usual": 0.227,
+  "r2_skill_vs_persistence": 0.055,
+  "share_persons_better_than_usual": 0.674,
+  "wilcoxon_p": 0.0,
+  "pp_spearman_median": 0.19
+ },
+ {
+  "dataset": "openmhc_hourly",
+  "target": "T1",
+  "model": "gboost",
+  "persons": 132,
+  "test_days": 3963,
+  "r2_skill_vs_usual": 0.22,
+  "r2_skill_vs_persistence": 0.046,
+  "share_persons_better_than_usual": 0.674,
+  "wilcoxon_p": 0.0,
+  "pp_spearman_median": 0.132
+ },
+ {
+  "dataset": "openmhc_hourly",
+  "target": "T3",
+  "model": "persist",
+  "persons": 120,
+  "test_days": 3988,
+  "r2_skill_vs_usual": 0.225,
+  "r2_skill_vs_persistence": 0.0,
+  "share_persons_better_than_usual": 0.658,
+  "wilcoxon_p": 0.0,
+  "pp_spearman_median": 0.052
+ },
+ {
+  "dataset": "openmhc_hourly",
+  "target": "T3",
+  "model": "ridge",
+  "persons": 120,
+  "test_days": 3988,
+  "r2_skill_vs_usual": 0.257,
+  "r2_skill_vs_persistence": 0.042,
+  "share_persons_better_than_usual": 0.642,
+  "wilcoxon_p": 0.0,
+  "pp_spearman_median": 0.147
+ },
+ {
+  "dataset": "openmhc_hourly",
+  "target": "T3",
+  "model": "gboost",
+  "persons": 120,
+  "test_days": 3988,
+  "r2_skill_vs_usual": 0.266,
+  "r2_skill_vs_persistence": 0.053,
+  "share_persons_better_than_usual": 0.667,
+  "wilcoxon_p": 0.0,
+  "pp_spearman_median": 0.139
+ },
+ {
+  "dataset": "openmhc_hourly",
+  "target": "T7",
+  "model": "persist",
+  "persons": 99,
+  "test_days": 3533,
+  "r2_skill_vs_usual": 0.258,
+  "r2_skill_vs_persistence": 0.0,
+  "share_persons_better_than_usual": 0.657,
+  "wilcoxon_p": 0.0,
+  "pp_spearman_median": 0.126
+ },
+ {
+  "dataset": "openmhc_hourly",
+  "target": "T7",
+  "model": "ridge",
+  "persons": 99,
+  "test_days": 3533,
+  "r2_skill_vs_usual": 0.273,
+  "r2_skill_vs_persistence": 0.021,
+  "share_persons_better_than_usual": 0.626,
+  "wilcoxon_p": 0.0004,
+  "pp_spearman_median": 0.063
+ },
+ {
+  "dataset": "openmhc_hourly",
+  "target": "T7",
+  "model": "gboost",
+  "persons": 99,
+  "test_days": 3533,
+  "r2_skill_vs_usual": 0.296,
+  "r2_skill_vs_persistence": 0.05,
+  "share_persons_better_than_usual": 0.616,
+  "wilcoxon_p": 0.0001,
+  "pp_spearman_median": 0.171
+ }
+]

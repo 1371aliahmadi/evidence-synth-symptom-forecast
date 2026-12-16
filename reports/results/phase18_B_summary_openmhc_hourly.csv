@@ -1,0 +1,9 @@
+dataset,policy,model,share,draws,auroc,auroc_min,auroc_max,minus_full,brier_skill
+openmhc_hourly,full,C,1.0,1,0.582,0.582,0.582,0.0,0.087
+openmhc_hourly,full,WC,1.0,1,0.589,0.589,0.589,0.0,0.082
+openmhc_hourly,random 30%,C,0.299,5,0.524,0.5,0.547,-0.058,-0.046
+openmhc_hourly,random 30%,WC,0.299,5,0.514,0.5,0.533,-0.075,-0.052
+openmhc_hourly,random 50%,C,0.5,5,0.549,0.542,0.556,-0.033,-0.011
+openmhc_hourly,random 50%,WC,0.5,5,0.55,0.538,0.571,-0.039,-0.018
+openmhc_hourly,smart (watch changed),C,0.856,1,0.55,0.55,0.55,-0.032,0.037
+openmhc_hourly,smart (watch changed),WC,0.856,1,0.55,0.55,0.55,-0.039,0.031

@@ -1,0 +1,21 @@
+dataset,inputs,decision_at_block,challenger,promoted,promoted_without_margin,brier_diff_seen,ci_seen,brier_diff_next_block,ci_next,better_next_block
+pmdata,C,2,retrained,False,False,0.0,"[0.0, 0.0]",0.00073,"[-0.00294, 0.00409]",False
+pmdata,C,2,recal,False,False,0.0,"[-0.001, 0.0025]",0.00456,"[-0.00386, 0.00746]",False
+pmdata,C,2,bias,False,False,1e-05,"[-0.00039, 0.00072]",0.00153,"[-0.00322, 0.00743]",False
+pmdata,C,3,retrained,False,False,0.00073,"[-0.00294, 0.00409]",2e-05,"[-0.00376, 0.00134]",False
+pmdata,C,3,recal,False,False,0.00456,"[-0.00386, 0.00746]",0.00268,"[-0.00172, 0.00723]",False
+pmdata,C,3,bias,False,False,0.00153,"[-0.00322, 0.00743]",0.00122,"[-0.0017, 0.00472]",False
+pmdata,C,4,retrained,False,False,2e-05,"[-0.00376, 0.00134]",0.00068,"[-0.00248, 0.00534]",False
+pmdata,C,4,recal,False,False,0.00268,"[-0.00172, 0.00723]",0.00336,"[-0.00134, 0.01163]",False
+pmdata,C,4,bias,False,False,0.00122,"[-0.0017, 0.00472]",0.0014,"[-0.00243, 0.00802]",False
+pmdata,C,placebo,bootstrap refit of static,0.01,0.043,300.0,,,,
+pmdata,WC,2,retrained,False,False,0.0,"[0.0, 0.0]",-0.00052,"[-0.0048, 0.00774]",True
+pmdata,WC,2,recal,False,False,0.0,"[-0.001, 0.00244]",0.00056,"[-0.0088, 0.01337]",False
+pmdata,WC,2,bias,False,False,0.0,"[-0.001, 0.00105]",0.00061,"[-0.00793, 0.01508]",False
+pmdata,WC,3,retrained,False,False,-0.00052,"[-0.0048, 0.00774]",-0.0076,"[-0.01379, 0.00646]",True
+pmdata,WC,3,recal,False,False,0.00056,"[-0.0088, 0.01337]",0.00027,"[-0.00908, 0.0099]",False
+pmdata,WC,3,bias,False,False,0.00061,"[-0.00793, 0.01508]",-0.00377,"[-0.01732, 0.00757]",True
+pmdata,WC,4,retrained,False,False,-0.0076,"[-0.01379, 0.00646]",-0.00422,"[-0.01824, 0.00952]",True
+pmdata,WC,4,recal,False,False,0.00027,"[-0.00908, 0.0099]",0.00163,"[-0.00429, 0.00903]",False
+pmdata,WC,4,bias,False,False,-0.00377,"[-0.01732, 0.00757]",-0.00132,"[-0.00854, 0.00818]",True
+pmdata,WC,placebo,bootstrap refit of static,0.0,0.003,300.0,,,,

@@ -1,0 +1,2 @@
+dataset,people,rate,rate_1_30,rate_61_120,same_as_prev,skip_after_hard,skip_after_other,watch_miss_after_hard,watch_miss_after_other
+v1_6_random,2000,0.589,0.8,0.583,0.167,0.212,0.196,0.095,0.1

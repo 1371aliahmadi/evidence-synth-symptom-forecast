@@ -1,0 +1,76 @@
+{
+ "label": "SYNTHETIC calibration",
+ "targets_femstate": {
+  "cramps_lag1": 0.699,
+  "sorebreasts_lag1": 0.849,
+  "same_day": 0.253,
+  "sb_today_cramps_tomorrow": 0.223
+ },
+ "women": 300,
+ "days": 180,
+ "seed": 31,
+ "best": {
+  "phi_cramps": 0.9,
+  "phi_sorebreasts": 0.995,
+  "rho": 0.9
+ },
+ "best_achieved": {
+  "cramps_lag1": 0.681,
+  "sorebreasts_lag1": 0.829,
+  "same_day": 0.257,
+  "sb_today_cramps_tomorrow": 0.218
+ },
+ "top5": [
+  {
+   "phi_cramps": 0.9,
+   "phi_sorebreasts": 0.995,
+   "rho": 0.9,
+   "cramps_lag1": 0.681,
+   "sorebreasts_lag1": 0.829,
+   "same_day": 0.257,
+   "sb_today_cramps_tomorrow": 0.218,
+   "loss": 0.00078
+  },
+  {
+   "phi_cramps": 0.93,
+   "phi_sorebreasts": 0.995,
+   "rho": 0.8,
+   "cramps_lag1": 0.727,
+   "sorebreasts_lag1": 0.829,
+   "same_day": 0.266,
+   "sb_today_cramps_tomorrow": 0.232,
+   "loss": 0.00142
+  },
+  {
+   "phi_cramps": 0.93,
+   "phi_sorebreasts": 0.995,
+   "rho": 0.7,
+   "cramps_lag1": 0.727,
+   "sorebreasts_lag1": 0.838,
+   "same_day": 0.225,
+   "sb_today_cramps_tomorrow": 0.2,
+   "loss": 0.00222
+  },
+  {
+   "phi_cramps": 0.9,
+   "phi_sorebreasts": 0.99,
+   "rho": 0.7,
+   "cramps_lag1": 0.681,
+   "sorebreasts_lag1": 0.815,
+   "same_day": 0.237,
+   "sb_today_cramps_tomorrow": 0.196,
+   "loss": 0.00248
+  },
+  {
+   "phi_cramps": 0.93,
+   "phi_sorebreasts": 0.99,
+   "rho": 0.7,
+   "cramps_lag1": 0.727,
+   "sorebreasts_lag1": 0.815,
+   "same_day": 0.273,
+   "sb_today_cramps_tomorrow": 0.237,
+   "loss": 0.00257
+  }
+ ],
+ "seconds": 38.8
+}

@@ -1,0 +1,349 @@
+{
+ "note": "REAL data, aggregates only; settings frozen, nothing tuned on real data; foundation models default settings",
+ "device": "cuda",
+ "datasets": {
+  "pmdata": {
+   "people": 12,
+   "scored_days": 1235,
+   "hard_share": 0.24,
+   "models": {
+    "rule": {
+     "auroc": 0.5986,
+     "ci95": [
+      0.5557,
+      0.6371
+     ],
+     "per_person_median": 0.5842,
+     "minus_rule": 0.0,
+     "minus_rule_ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "persist": {
+     "auroc": 0.5967,
+     "ci95": [
+      0.56,
+      0.6282
+     ],
+     "per_person_median": 0.5783,
+     "minus_rule": -0.0019,
+     "minus_rule_ci95": [
+      -0.0311,
+      0.0286
+     ]
+    },
+    "weekday": {
+     "auroc": 0.5157,
+     "ci95": [
+      0.4714,
+      0.5385
+     ],
+     "per_person_median": 0.4327,
+     "minus_rule": -0.0829,
+     "minus_rule_ci95": [
+      -0.1326,
+      -0.0555
+     ]
+    },
+    "S_lightgbm": {
+     "auroc": 0.5559,
+     "ci95": [
+      0.5251,
+      0.5899
+     ],
+     "per_person_median": 0.5674,
+     "minus_rule": -0.0427,
+     "minus_rule_ci95": [
+      -0.0731,
+      -0.0108
+     ]
+    },
+    "S_ebm": {
+     "auroc": 0.601,
+     "ci95": [
+      0.5595,
+      0.6507
+     ],
+     "per_person_median": 0.6373,
+     "minus_rule": 0.0024,
+     "minus_rule_ci95": [
+      -0.0305,
+      0.0416
+     ]
+    },
+    "S_tabiclv2": {
+     "auroc": 0.606,
+     "ci95": [
+      0.5664,
+      0.6516
+     ],
+     "per_person_median": 0.6343,
+     "minus_rule": 0.0074,
+     "minus_rule_ci95": [
+      -0.0183,
+      0.0362
+     ]
+    },
+    "S_kumo_tabular": {
+     "auroc": 0.6013,
+     "ci95": [
+      0.5667,
+      0.6494
+     ],
+     "per_person_median": 0.6317,
+     "minus_rule": 0.0027,
+     "minus_rule_ci95": [
+      -0.0343,
+      0.0397
+     ]
+    },
+    "S_tabpfn_v2": {
+     "auroc": 0.5941,
+     "ci95": [
+      0.5575,
+      0.6414
+     ],
+     "per_person_median": 0.6563,
+     "minus_rule": -0.0044,
+     "minus_rule_ci95": [
+      -0.0368,
+      0.0454
+     ]
+    },
+    "S_autogluon": {
+     "auroc": 0.5818,
+     "ci95": [
+      0.5479,
+      0.6151
+     ],
+     "per_person_median": 0.5802,
+     "minus_rule": -0.0167,
+     "minus_rule_ci95": [
+      -0.047,
+      0.0159
+     ]
+    },
+    "R_lightgbm": {
+     "auroc": 0.5219,
+     "ci95": [
+      0.4963,
+      0.5476
+     ],
+     "per_person_median": 0.5242,
+     "minus_rule": -0.0766,
+     "minus_rule_ci95": [
+      -0.1143,
+      -0.04
+     ]
+    },
+    "R_ebm": {
+     "auroc": 0.5237,
+     "ci95": [
+      0.491,
+      0.5555
+     ],
+     "per_person_median": 0.5339,
+     "minus_rule": -0.0749,
+     "minus_rule_ci95": [
+      -0.1128,
+      -0.0218
+     ]
+    },
+    "R_tabiclv2": {
+     "auroc": 0.5241,
+     "ci95": [
+      0.4932,
+      0.5546
+     ],
+     "per_person_median": 0.5229,
+     "minus_rule": -0.0745,
+     "minus_rule_ci95": [
+      -0.1057,
+      -0.0328
+     ]
+    },
+    "R_kumo_tabular": {
+     "auroc": 0.5378,
+     "ci95": [
+      0.5032,
+      0.587
+     ],
+     "per_person_median": 0.5479,
+     "minus_rule": -0.0608,
+     "minus_rule_ci95": [
+      -0.0956,
+      -0.0203
+     ]
+    },
+    "R_tabpfn_v2": {
+     "auroc": 0.5192,
+     "ci95": [
+      0.4929,
+      0.5459
+     ],
+     "per_person_median": 0.5161,
+     "minus_rule": -0.0794,
+     "minus_rule_ci95": [
+      -0.1139,
+      -0.0472
+     ]
+    },
+    "R_autogluon": {
+     "auroc": 0.5176,
+     "ci95": [
+      0.4934,
+      0.5398
+     ],
+     "per_person_median": 0.5086,
+     "minus_rule": -0.0809,
+     "minus_rule_ci95": [
+      -0.1209,
+      -0.0394
+     ]
+    },
+    "R_minirocket": {
+     "auroc": 0.4738,
+     "ci95": [
+      0.4488,
+      0.4992
+     ],
+     "per_person_median": 0.471,
+     "minus_rule": -0.1248,
+     "minus_rule_ci95": [
+      -0.1751,
+      -0.0747
+     ]
+    },
+    "R_hyb_icl_rocket": {
+     "auroc": 0.5135,
+     "ci95": [
+      0.4907,
+      0.5461
+     ],
+     "per_person_median": 0.5207,
+     "minus_rule": -0.085,
+     "minus_rule_ci95": [
+      -0.1255,
+      -0.0306
+     ]
+    },
+    "R_hyb_stack": {
+     "auroc": 0.5161,
+     "ci95": [
+      0.4869,
+      0.5433
+     ],
+     "per_person_median": 0.5308,
+     "minus_rule": -0.0824,
+     "minus_rule_ci95": [
+      -0.1188,
+      -0.0391
+     ]
+    },
+    "W_lightgbm": {
+     "auroc": 0.5406,
+     "ci95": [
+      0.5165,
+      0.5765
+     ],
+     "per_person_median": 0.5458,
+     "minus_rule": -0.058,
+     "minus_rule_ci95": [
+      -0.0913,
+      -0.0164
+     ]
+    },
+    "W_ebm": {
+     "auroc": 0.5744,
+     "ci95": [
+      0.5309,
+      0.6134
+     ],
+     "per_person_median": 0.6103,
+     "minus_rule": -0.0242,
+     "minus_rule_ci95": [
+      -0.0576,
+      0.0102
+     ]
+    },
+    "W_tabiclv2": {
+     "auroc": 0.5648,
+     "ci95": [
+      0.5336,
+      0.5981
+     ],
+     "per_person_median": 0.583,
+     "minus_rule": -0.0338,
+     "minus_rule_ci95": [
+      -0.073,
+      -0.0023
+     ]
+    },
+    "W_kumo_tabular": {
+     "auroc": 0.5682,
+     "ci95": [
+      0.5349,
+      0.6017
+     ],
+     "per_person_median": 0.5791,
+     "minus_rule": -0.0304,
+     "minus_rule_ci95": [
+      -0.0575,
+      -0.0025
+     ]
+    },
+    "W_tabpfn_v2": {
+     "auroc": 0.5653,
+     "ci95": [
+      0.5308,
+      0.5996
+     ],
+     "per_person_median": 0.5841,
+     "minus_rule": -0.0333,
+     "minus_rule_ci95": [
+      -0.0719,
+      0.0054
+     ]
+    },
+    "W_minirocket": {
+     "auroc": 0.4647,
+     "ci95": [
+      0.4273,
+      0.5062
+     ],
+     "per_person_median": 0.4782,
+     "minus_rule": -0.1339,
+     "minus_rule_ci95": [
+      -0.1894,
+      -0.0653
+     ]
+    },
+    "W_hyb_icl_rocket": {
+     "auroc": 0.5554,
+     "ci95": [
+      0.518,
+      0.5904
+     ],
+     "per_person_median": 0.5704,
+     "minus_rule": -0.0432,
+     "minus_rule_ci95": [
+      -0.0766,
+      -0.0
+     ]
+    }
+   }
+  }
+ },
+ "status": {
+  "lightgbm": "ok",
+  "ebm": "ok",
+  "tabiclv2": "ok",
+  "kumo_tabular": "ok",
+  "tabpfn_v2": "ok",
+  "tabpfn_v3": "OSError: [WinError 10038] An operation was attempted on something that is not a socket",
+  "autogluon": "ok",
+  "minirocket": "ok",
+  "hyb_icl_rocket": "ok"
+ }
+}

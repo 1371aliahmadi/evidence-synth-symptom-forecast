@@ -1,0 +1,7 @@
+dataset,model,base_rate,pooled_auroc,persons_scorable,pp_auroc_median,wilcoxon_p_vs_chance,pp_auroc_iqr,pp_share_above_055
+pmdata,persistence (today hard),0.163,0.65,11,0.578,1.0,"[0.345, 0.597]",0.545
+pmdata,global gradient boosting,0.163,0.504,11,0.289,0.054,"[0.2, 0.374]",0.091
+lifesnaps,persistence (today hard),0.264,0.598,19,0.389,0.018,"[0.299, 0.558]",0.263
+lifesnaps,global gradient boosting,0.264,0.516,19,0.56,0.206,"[0.4, 0.71]",0.526
+openmhc_hourly,persistence (today hard),0.218,0.809,4,0.707,,"[0.612, 0.744]",0.75
+openmhc_hourly,global gradient boosting,0.218,0.785,4,0.591,,"[0.504, 0.718]",0.5

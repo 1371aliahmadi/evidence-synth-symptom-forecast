@@ -1,0 +1,80 @@
+{
+ "targets": {
+  "restless_combined": 1.65,
+  "restless_inattentive": 0.12,
+  "restless_men_no_adhd": 0.47,
+  "overload_adhd": 1.17,
+  "check_restless_adhd_average": 0.96,
+  "check_restless_combined_vs_inattentive": 1.53
+ },
+ "runs": [
+  {
+   "run": 1,
+   "restless_calib": {
+    "combined": 1.0,
+    "inattentive": 1.0,
+    "men_no_adhd": 1.0
+   },
+   "overload_calib": 1.0,
+   "restless_combined": 1.364,
+   "restless_inattentive": 0.112,
+   "restless_men_no_adhd": 0.48,
+   "restless_adhd": 0.848,
+   "restless_combined_vs_inattentive": 1.446,
+   "overload_adhd": 1.054
+  },
+  {
+   "run": 2,
+   "restless_calib": {
+    "combined": 1.21,
+    "inattentive": 1.071,
+    "men_no_adhd": 0.979
+   },
+   "overload_calib": 1.11,
+   "restless_combined": 1.565,
+   "restless_inattentive": 0.12,
+   "restless_men_no_adhd": 0.472,
+   "restless_adhd": 0.969,
+   "restless_combined_vs_inattentive": 1.773,
+   "overload_adhd": 1.167
+  },
+  {
+   "run": 3,
+   "restless_calib": {
+    "combined": 1.275,
+    "inattentive": 1.071,
+    "men_no_adhd": 0.975
+   },
+   "overload_calib": 1.113,
+   "restless_combined": 1.618,
+   "restless_inattentive": 0.12,
+   "restless_men_no_adhd": 0.47,
+   "restless_adhd": 1.001,
+   "restless_combined_vs_inattentive": 1.876,
+   "overload_adhd": 1.169
+  },
+  {
+   "run": 4,
+   "restless_calib": {
+    "combined": 1.301,
+    "inattentive": 1.071,
+    "men_no_adhd": 0.975
+   },
+   "overload_calib": 1.114,
+   "restless_combined": 1.637,
+   "restless_inattentive": 0.12,
+   "restless_men_no_adhd": 0.47,
+   "restless_adhd": 1.012,
+   "restless_combined_vs_inattentive": 1.916,
+   "overload_adhd": 1.17
+  }
+ ],
+ "final": {
+  "restless_rating_calib": {
+   "combined": 1.301,
+   "inattentive": 1.071,
+   "men_no_adhd": 0.975
+  },
+  "overload_rating_calib": 1.114
+ }
+}

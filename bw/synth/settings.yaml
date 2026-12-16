@@ -1,0 +1,148 @@
+# Brain Weather synthetic data, settings v1.5 (3 Dec 2026): weekly rhythm added; truth gets a rating-based hard day. Previously v1.4 (3 Dec 2026). v1.4: ASRS-6, dose effect on bedtime, colour-word test and practice effect removed (no source available); partial items made experiment axes.
+# Previously: settings v1.3 (3 Dec 2026). v1.2: 17 of 36 Assume settings filled (phase 21); v1.3: more from our data (phase 22) and papers.
+# Extra tags: Calibrated = tuned so a synthetic statistic matches our real data; Design = our decision about the study; Axis = unknown, varied across versions. SYNTHETIC DATA - not real people.
+# Every number has a source:
+#   Ours   = measured in our real datasets (outputs/results/phase19_real_patterns_*.csv, phase13, phase17)
+#   Lit    = read in a paper (see the spec doc, section 7)
+#   Assume = no source yet; 'range' is what the sweep runs will vary. Replace with Lit values when read.
+# Spec: synthetic data specification (project document, not public)
+
+run:
+  n_women: {value: 2000, source: Design, note: "spec section 2"}
+  n_days: {value: 180, source: Design, note: "about 6 cycles; power check main report 5.10"}
+  seed: {value: 20261203, source: Design}
+
+population:
+  adhd_share: {value: 0.50, source: Design, note: "balanced for training; realistic variant V4 = 0.045: persistent adult ADHD in women 4.49% (95% CI 2.72-6.66), Song et al. 2021 J Glob Health 11:04009"}
+  medicated_share_adhd: {value: 0.48, range: [0.38, 0.6], source: Lit, note: "Betzler et al. 2026 Dtsch Arztebl Int 123:275-80 (German statutory insurance 2017-2023): 2023 adults with diagnosed ADHD 38.0% drugs only + 10.0% drugs plus psychotherapy; no split by sex"}
+  stimulant_share_of_medicated: {value: 0.92, source: Lit, note: "Grimmsmann & Himmel 2021 (Eur J Clin Pharmacol), German practices 2018: methylphenidate 91% of adults prescribed ADHD drugs; rest mostly atomoxetine"}
+  inattentive_share_adhd: {value: 0.45, source: Ours, note: "HYPERAKTIV: ADD (inattentive) 23 of 51 adults with ADHD; phase 21"}
+  contraception: {value: {none: 0.622, pill: 0.245, hormonal_iud: 0.0665, copper_iud: 0.0665}, source: Lit, note: "BZgA 2023 full report: women who contracept use the pill 35%, IUD 19% (copper or hormonal, not split); 70% of sexually active adults 18-49 contracept (men and women) -> pill 0.245, IUD 0.133; hormonal vs copper split not reported: experiment axis, variants all hormonal / all copper"}
+  responder_share_adhd: {value: 0.54, range: [0.44, 0.64], source: Lit, note: "Eisenlohr-Moul et al. 2026 preprint, 95% CI 44-64%"}
+  responder_share_no_adhd: {value: 0.0, range: [0.0, 0.10], source: Ours, note: "fem-state: personal mood pattern in 0 of 29 women (phase 17); 95% upper bound 0.10 used in a variant; PMDD (9.8%) is modelled separately"}
+  responder_window_probs: {value: {period_1_3: 0.43, week_before: 0.35, ovulatory: 0.22}, source: Lit, note: "Eisenlohr-Moul et al. 2026 preprint, inattention peaks among cyclical people: menstrual 43%, luteal 35%, peri-ovulatory 22%; Zaritsky et al. (J Atten Disord): highest during menstruation"}
+  responder_effect_sd: {value: [0.8, 2.0], source: Lit, note: "derived: preprint cross-validated cyclic R2 12-17% among cyclical people; a window effect covering ~15% of days needs about 1.1-1.3 SD for that; range kept wide (in-sample R2 51-52% would mean larger)"}
+  pmdd_share: {value: {adhd: 0.31, no_adhd: 0.098}, source: Lit, note: "Broughton et al. 2025 (Br J Psychiatry, 715 UK women 18-34): provisional PMDD 31.4% self-reported ADHD, 41.1% ASRS-ADHD, 9.8% no ADHD; recall-based, likely higher than prospective diagnosis"}
+  depression_share: {value: {adhd: 0.50, no_adhd: 0.113}, source: Lit, note: "Broughton et al. 2025: 77 of 102 (75%) women with self-reported ADHD had depression and/or anxiety; 0.50 + 0.50 independent gives 75% with either; split within ADHD Assume; no ADHD: 12-month unipolar depression in women 11.3% (Jacobi et al. 2014 Nervenarzt, DEGS1-MH, with 2016 erratum)"}
+  anxiety_share: {value: {adhd: 0.50, no_adhd: 0.214}, source: Lit, note: "see depression_share; no ADHD: 12-month any anxiety disorder in women 21.4% (Jacobi et al. 2014, DEGS1-MH; includes specific phobias)"}
+  watch_has_temp_share: {value: 0.60, range: [0.0, 1.0], source: Axis, note: "no public share; OpenMHC export has no wrist temperature (0 of 1,293 users), so it cannot tell us; variant V6 runs 0 and 1"}
+
+questionnaires:  # HYPERAKTIV quartiles (Ours); normal approximations, clipped to the scale
+  asrs18: {value: {adhd: [47.5, 11.0], no_adhd: [32.5, 14.0]}, source: Ours, note: "ADHD quartiles 40/48/55, other patients 23/33/42; HYPERAKTIV controls are clinic patients, not the general population"}
+  wurs: {value: {adhd: [52.0, 20.0], no_adhd: [29.0, 17.0]}, source: Ours, note: "ADHD quartiles 37/55/64, others 17/30/40"}
+
+baselines:  # between-woman distributions
+  rhr: {value: [61.0, 7.0], source: Ours, note: "levels 53-68 bpm, between SD 6.0-7.8"}
+  hrv_sdnn_median: {value: 31.0, source: Ours, note: "OpenMHC Apple Watch SDNN level 31, between SD 20"}
+  hrv_log_sd: {value: 0.55, source: Ours, note: "gives between SD about 20 ms"}
+  rhr_hrv_person_corr: {value: -0.50, range: [-0.63, -0.15], source: Ours, note: "person-mean correlation: OpenMHC -0.15 (154), LifeSnaps -0.51 (39), IFH -0.63 (21), fem-state -0.54 (41); phase 21"}
+  sleep_min: {value: [430.0, 45.0], source: Ours, note: "levels 393-498, between SD 32-64"}
+  onset_h: {value: [0.0, 1.4], source: Ours, note: "levels -1.2 to +2.4 h, between SD 1.2-1.7"}
+  sleep_eff: {value: [91.0, 3.5], source: Ours, note: "levels 87-95, between SD 1.9-5.8"}
+  steps_median: {value: 7500.0, source: Ours, note: "levels 6,100-11,800, between SD 3,000-4,000"}
+  steps_log_sd: {value: 0.45, source: Ours}
+
+within_person:  # day-to-day: [AR(1) phi, innovation SD]
+  rhr: {value: [0.70, 2.3], source: Ours, note: "within SD 2.2-4.7, lag-1 r 0.45-0.87"}
+  hrv_log: {value: [0.30, 0.27], source: Ours, note: "within SD 8-11 ms at 31-66 ms, lag-1 0.17-0.42"}
+  sleep_min: {value: [0.00, 72.0], source: Ours, note: "within SD 67-90, lag-1 about 0"}
+  onset_h: {value: [0.20, 1.15], source: Ours, note: "within SD 1.4, lag-1 0.16-0.29"}
+  sleep_eff: {value: [0.05, 2.9], source: Ours, note: "within SD 2.5-5.1, lag-1 0.02-0.11"}
+  steps_log: {value: [0.20, 0.42], source: Ours, note: "within SD 2,800-4,700, lag-1 0.09-0.34"}
+  temp: {value: [0.25, 0.25], source: Ours, note: "within SD 0.27-0.63, lag-1 0.16-0.30"}
+
+weekend:
+  sleep_min: {value: 18.0, source: Ours, note: "+0.08 to +0.31 SD"}
+  onset_h: {value: 0.45, source: Ours, note: "+0.11 to +0.67 SD"}
+  state: {value: -0.12, source: Ours, note: "ratings 0.04-0.22 SD easier on weekends"}
+
+cycle:
+  cycle_len_mean: {value: [29.0, 2.5], clip: [22, 40], source: Ours, note: "median 29, 5-95% 23-37 (fem-state); Creighton mean 30.3"}
+  cycle_len_sd: {value: [1.5, 4.0], source: Ours, note: "uniform; within-woman SD 2.2 (Creighton) - 3.2 (fem-state)"}
+  period_len: {value: [5.5, 1.0], clip: [3, 8], source: Ours, note: "median 6, 5-95% 3-8 (fem-state)"}
+  luteal_days: {value: [12.4, 2.1], clip: [8, 17], source: Lit + Ours, note: "mean: Bull et al. 2019 (612,613 cycles) 12.4 days, SD 2.4 across cycles; between-woman SD 2.1 and within-woman SD 1.4 from fem-state luteal runs (160 runs, 42 women; phase 22). Within-woman variation not yet simulated (fixed per woman)"}
+  rhr_luteal_bpm: {value: 2.5, source: Ours, note: "fem-state second vs first half; peak about 3 days before the period"}
+  rhr_luteal_between_sd: {value: 3.0, source: Ours, note: "women differ: fem-state shows the rise in 79% of women, not all"}
+  rhr_luteal_curve: {value: [0.96, 1.51, 1.92, 1.74, 1.61, 1.27, 1.46, 1.60, 1.01, 0.71, 0.53, 0.38, 0.05, -0.15], source: Ours, note: "fem-state mean RHR deviation (bpm) by days before the period, day 1 first; used as the shape of the luteal rise (scaled to mean 1); phase 22"}
+  hrv_luteal_between_sd: {value: 0.11, source: Ours, note: "fem-state per-woman HRV change, second vs first half: mean -5%, SD 11% between 39 women, lower in 82%; phase 21"}
+  hrv_luteal_rel: {value: -0.09, source: Ours, note: "fem-state -4.6 ms on about 50 ms RMSSD"}
+  temp_luteal_c: {value: 0.20, range: [0.14, 0.30], source: Ours, note: "fem-state +0.14; Maijala et al. 2019 about +0.30 (Lit)"}
+
+adhd_effects:
+  onset_shift_h: {value: 1.0, range: [0.5, 1.5], source: Lit (partial), note: "melatonin onset 1.5 h later in adults with ADHD vs controls (Van Veen et al. 2010 Biol Psychiatry, confirmed by Bijlenga 2013 and van Andel 2021, as cited in van der Ham et al. 2024); sleep onset taken as 2/3 of it (Assume); 78% have sleep-onset insomnia"}
+  sleep_eff_shift: {value: -2.4, source: Lit, note: "SMD -0.68 (Diaz-Roman 2018) x between SD 3.5"}
+  state_mean_shift: {value: 0.0, source: Lit, note: "EMA study of 98 women (2021, doi 10.1186/s40479-021-00144-y): ADHD-only vs controls higher irritability, but group effects largely disappear after adjusting for depression and anxiety -> ADHD alone adds no level; comorbidity carries it"}
+  state_noise_mult: {value: 1.20, source: Lit, note: "applied to women with depression or anxiety, not ADHD alone: in an EMA study of 98 women (Borderline Personal Disord Emot Dysregul 2021, doi 10.1186/s40479-021-00144-y) ADHD showed more unstable sad/irritable/angry mood, but not after adjusting for depression and anxiety; size 1.2 Assume"}
+  comorbid_depression_state: {value: 0.40, range: [0.0, 1.97], source: Axis, note: "bounds from Thompson et al. 2012 J Abnorm Psychol: current MDD vs controls momentary NA t(104)=10.06 -> d = 1.97 between people; women flagged here mostly not in a current episode (12-month 11.3% vs flag 50%)"}
+  comorbid_anxiety_state: {value: 0.30, range: [0.0, 1.97], source: Axis, note: "no anxiety-specific EMA level found; same bounds as depression"}
+  pmdd_week_before_state: {value: 1.3, range: [1.0, 1.7], source: Ours, note: "cpass PMDD data (20 people): premenstrual week minus post-menstrual week of the DRSP total = 1.32 of her own SD (IQR 1.04-1.68); phase 21"}
+
+medication:
+  adherence: {value: [0.75, 0.15], range: [0.55, 0.9], source: Lit (partial), note: "adults with ADHD on methylphenidate: proportion of days covered 55-58% (South African private medical-aid claims 2012-2016, 50 adults with F90; \"Assessment of Potential Factors Influencing ADHD Drug Adherence: A Database Study\", PMC12111139; women 53-65%); days covered counts supply and stops, so daily intake among women still taking it is higher (Assume)"}
+  rhr_bpm_on_dose: {value: 4.5, range: [3.0, 6.0], source: Lit, note: "FDA methylphenidate label (Ritalin 2013): stimulants raise average heart rate about 3-6 bpm and blood pressure about 2-4 mmHg"}
+  state_relief_on_dose: {value: -0.5, range: [-0.8, -0.35], source: Lit (partial), note: "Cortese et al. 2018 Lancet Psychiatry, adults at 12 weeks vs placebo: methylphenidate SMD -0.49 (-0.64 to -0.35), amphetamines -0.79; used as taken-vs-skipped day effect (transfer is Assume)"}
+  cycle_loss_in_window: {value: 0.0, source: Design, note: "OFF in all versions (3 Dec decision): medication x cycle is a later experiment, not part of the data or training"}
+  dose_changes_per_180d: {value: 1.0, range: [0.0, 2.0], source: Axis, note: "no rate found; variant runs 0 and 2"}
+
+events:  # rate per day, duration days [min,max], effects
+  illness: {rate: 0.0082, duration: [7, 14], source: Lit, note: "rate and duration: adults 2-4 colds a year, mostly over in 1-2 weeks (gesund.bund.de, German health ministry portal) -> 3 a year; effects Hunter et al. 2023: RHR +1.8 bpm peak days -2..+6; sleep +43 min peak; eff -2.3; steps -2,516 day 0; state 0.8 Assume",
+            rhr_peak: 1.8, sleep_peak: 43.0, eff_peak: -2.3, steps_day0: -2516.0, state: 0.8}
+  stress_period: {rate: 0.024, duration: [5, 20], source: Ours, note: "runs of 5+ days with stress at or above her own 80th percentile: PMData 0.026 per day, median 6 days (p10-p90 5-20), sleep -8.6 min, bedtime -0.22 h, rating +0.24 SD; fem-state 0.021 per day, median 10 days, sleep -6.4 min, HRV -3.3% (phase 22); definition of a stress period is ours",
+                  state: 0.24, sleep: -7.5, onset: -0.22, hrv_rel: -0.033}
+  travel: {rate: 0.0055, duration: [3, 7], source: Axis, note: "no rate or effect found; variant runs without travel", onset_jump_sd: 2.0, steps_rel: 0.20, wear_drop: 0.20}
+  alcohol: {rate: 0.10, range: [0.043, 0.30], duration: [1, 1], source: Lit (partial), note: "rate is an experiment axis between the GEDA bounds (30% drink at least weekly -> at least 0.043/day; at most daily -> 0.30); rate: GEDA 2014/2015-EHIS, 28-32% of women 18-44 drink weekly or more, 15-17% never (days per week Assume); effects: Pietila et al. 2018 JMIR Ment Health (4,098 employees, 56% women) first 3 h of sleep, low/moderate dose HR +1.4/+4.0 bpm, RMSSD -2.0/-5.7 ms -> n-weighted +2.8 bpm, -4.1 ms = -8% of our fem-state 50 ms; eff -2.0 Assume",
+            rhr: 2.8, hrv_rel: -0.08, eff: -2.0}
+  intense_workout: {rate: 0.21, range: [0.21, 0.59], duration: [1, 1], source: Ours, note: "days with 45+ active minutes, median person: LifeSnaps 0.21 (71), PMData 0.59 (16); vs other days steps +6,157 / +6,696, active +72 / +75 min, next-night HRV +0.6% (LifeSnaps, 36), same-day rating -0.16 SD (LifeSnaps, 23); phases 21-22",
+            steps: 6400.0, active: 26.0, hrv_rel_next: 0.0, state: -0.16}  # active 26 = real +73 min minus the 47 that +6,400 steps already give (Calibrated)
+
+links:  # hidden state (SD units) -> body, kept weak (same-day |r| about 0.0-0.15, Ours)
+  state_ar_phi: {value: 0.15, source: Ours, note: "calibrated so reported ratings' lag-1 r lands at 0.11-0.24 (v1 first run: 0.35 gave 0.39, too high)"}
+  rhr_hrv_within_log_per_bpm: {value: -0.03, source: Ours, note: "same-day RHR~HRV r -0.23 to -0.73 within person (first run without it: -0.08)"}
+  steps_log_per_sd: {value: -0.06, source: Ours}
+  sleep_min_per_sd: {value: -6.0, source: Ours}
+  rhr_per_sd: {value: 0.25, source: Ours}
+
+watch_layer:
+  wear_rate: {value: [8.0, 1.1], source: Ours, note: "Beta(a,b), mean 0.88; watch missing 3-29% of days"}
+  wear_drop_hard_day: {value: 0.02, source: Ours, note: "0-3 points in real data"}
+  sleep_bias_min: {value: 19.6, source: Lit, note: "Schyvens et al. 2025 (SLEEP Advances), Apple Watch Series 8 vs polysomnography: total sleep +19.6 min, sleep efficiency +4.4 points, wake after sleep onset -21.2 min (20-41 nights)"}
+  sleep_eff_bias: {value: 4.4, source: Lit, note: "Schyvens et al. 2025"}
+  night_wear: {value: 0.87, range: [0.41, 0.96], source: Ours, note: "share of worn days with sleep: PMData 0.96, LifeSnaps 0.87, OpenMHC Apple Watch 0.41 (charging at night); median of the three; phase 22"}
+  sleep_err_sd_min: {value: 29.6, source: Lit, note: "Schyvens et al. 2025: Apple Watch Series 8 total sleep limits of agreement -38.4 to +77.6 min -> SD 29.6"}
+  hrv_readings_mean: {value: 3.0, source: Calibrated, note: "with hrv_reading_noise_rel, sets the observed HRV day-to-day spread, which matches our real data (9-10 ms vs 8-11; phase 20)"}
+  hrv_reading_noise_rel: {value: 0.15, source: Calibrated, note: "see hrv_readings_mean"}
+
+checkin_layer:
+  checkin_rate: {value: [6.0, 2.0], source: Ours, note: "Beta(a,b), mean 0.75; real 59-75% of days; the ADHD preprint reports median 67% daily-survey completion"}
+  decline_per_week: {value: 0.01, range: [0.0, 0.02], source: Lit, note: "Tonkin et al. 2023: about 1-2 points per week"}
+  floor: {value: 0.30, source: Ours, note: "lowest 30-day check-in rate per person, 10th percentile: PMData 0.23, IFH 0.35 (phase 22)"}
+  skip_after_hard: {value: 0.05, source: Ours, note: "0-6 points more skips after hard days"}
+  streak_keep: {value: 0.15, source: Ours, note: "missed check-ins come in runs: P(check-in | yesterday yes) = rate + 0.15"}
+  restart_factor: {value: 0.5, source: Ours, note: "P(check-in | yesterday skipped) = rate x 0.5 (0.35 gave a 53% overall rate, below the real 59-75%); real: no rating after a normal day only 7-22%"}
+  narrow_scale_share: {value: 0.125, source: Ours, note: "PMData: 2 of 16 people never use 1 or 5 on mood, stress, fatigue (phase 22)"}
+  decline_sd_between: {value: 0.008, source: Ours, note: "SD of personal check-in slopes per week: PMData 0.0097, IFH 0.0074 (phase 22)"}
+  caffeine_habit: {value: [0.2, 0.6, 0.2], source: Axis, note: "share with habit none / 1-2 drinks / 3+; no German women-only figure read; variants shift it"}
+  copy_yesterday: {value: [1.0, 9.0], source: Ours, note: "Beta(a,b), mean 0.10; real 0-33%"}
+  item_noise_sd: {value: 0.95, source: Ours, note: "calibrated so items correlate like real daily items within person (|r| 0.31 PMData, 0.36-0.37 IFH PANAS; phase 21); 0.55 gave 0.59, too coherent"}
+  hard_self_answer_rate: {value: 0.7, range: [0.5, 1.0], source: Axis, note: "new app question: no data until real users"}
+  hard_self_flip: {value: 0.15, range: [0.0, 0.3], source: Axis, note: "new app question: no data until real users"}
+
+tests:
+  test_day_rate: {value: 0.15, source: Design, note: "how often the app asks for a test"}
+  sart_omission: {value: {base: 0.006, adhd: 0.009, per_state_sd: 0.003}, source: Ours, note: "HYPERAKTIV CPT-II (respond to all but X, like our tap test): omissions median 1.55% ADHD (50) vs 0.62% other patients (49); per_state Assume"}
+  sart_commission: {value: {base: 0.33, adhd: 0.24, per_state_sd: 0.03}, source: Ours, note: "HYPERAKTIV CPT-II commissions median 57% ADHD vs 33% other patients (IQR 42-72 vs 22-47); per_state Assume"}
+  sart_rt_sd_ms: {value: {base: 92.0, adhd: 23.0, per_state_sd: 6.0}, source: Ours, note: "HYPERAKTIV CPT-II: hit-time SE x sqrt(hits) = 92 ms other patients, 115 ms ADHD (phase 22); per_state Assume"}
+
+activity:
+  active_per_1000_steps: {value: 7.35, source: Ours, note: "within-person slope of active minutes on steps: PMData 7.8, LifeSnaps 6.9 min per 1,000 steps (phase 22)"}
+  active_noise_min: {value: 25.0, source: Ours, note: "residual SD: PMData 26.7, LifeSnaps 23.6 min"}
+  sedentary_offset_min: {value: 160.0, source: Calibrated, note: "sets mean sedentary minutes near the real 714-803 (PMData, LifeSnaps)"}
+
+pain:  # share of days: strong / mild cramps (fem-state symptom 4-5 / 2-3 on a 1-5 scale; phase 22)
+  value: {period_days_1_3: {strong: 0.318, mild: 0.032}, days_4_8: {strong: 0.186, mild: 0.018}, other: {strong: 0.163, mild: 0.010}}
+  source: Ours
+
+weekly_rhythm:  # share of within-person variance from a personal weekday routine (random per woman, mean 0 over the week)
+  value: {state: 0.05, rhr: 0.20, hrv: 0.10, sleep_min: 0.09, onset_h: 0.17, sleep_eff: 0.04, steps: 0.15, temp: 0.07}
+  source: Calibrated
+  note: "set so the 7-day r matches real data (phase 19 lag-7 r: RHR 0.14-0.35, HRV 0.08-0.19, sleep 0.06-0.14, bedtime 0.14-0.24, efficiency 0.02-0.07, steps 0.09-0.26, temperature 0.05-0.12, rating -0.02 to 0.11); v1.5"

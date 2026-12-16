@@ -1,0 +1,970 @@
+{
+ "settings.yaml": {
+  "entries": 99,
+  "by_tag": {
+   "Ours": 58,
+   "Lit": 18,
+   "Axis": 8,
+   "Design": 6,
+   "Lit (partial)": 4,
+   "Calibrated": 4,
+   "Lit + Ours": 1
+  },
+  "list": [
+   {
+    "setting": "run.n_women",
+    "source": "Design"
+   },
+   {
+    "setting": "run.n_days",
+    "source": "Design"
+   },
+   {
+    "setting": "run.seed",
+    "source": "Design"
+   },
+   {
+    "setting": "population.adhd_share",
+    "source": "Design"
+   },
+   {
+    "setting": "population.medicated_share_adhd",
+    "source": "Lit"
+   },
+   {
+    "setting": "population.stimulant_share_of_medicated",
+    "source": "Lit"
+   },
+   {
+    "setting": "population.inattentive_share_adhd",
+    "source": "Ours"
+   },
+   {
+    "setting": "population.contraception",
+    "source": "Lit"
+   },
+   {
+    "setting": "population.responder_share_adhd",
+    "source": "Lit"
+   },
+   {
+    "setting": "population.responder_share_no_adhd",
+    "source": "Ours"
+   },
+   {
+    "setting": "population.responder_window_probs",
+    "source": "Lit"
+   },
+   {
+    "setting": "population.responder_effect_sd",
+    "source": "Lit"
+   },
+   {
+    "setting": "population.pmdd_share",
+    "source": "Lit"
+   },
+   {
+    "setting": "population.depression_share",
+    "source": "Lit"
+   },
+   {
+    "setting": "population.anxiety_share",
+    "source": "Lit"
+   },
+   {
+    "setting": "population.watch_has_temp_share",
+    "source": "Axis"
+   },
+   {
+    "setting": "questionnaires.asrs18",
+    "source": "Ours"
+   },
+   {
+    "setting": "questionnaires.wurs",
+    "source": "Ours"
+   },
+   {
+    "setting": "baselines.rhr",
+    "source": "Ours"
+   },
+   {
+    "setting": "baselines.hrv_sdnn_median",
+    "source": "Ours"
+   },
+   {
+    "setting": "baselines.hrv_log_sd",
+    "source": "Ours"
+   },
+   {
+    "setting": "baselines.rhr_hrv_person_corr",
+    "source": "Ours"
+   },
+   {
+    "setting": "baselines.sleep_min",
+    "source": "Ours"
+   },
+   {
+    "setting": "baselines.onset_h",
+    "source": "Ours"
+   },
+   {
+    "setting": "baselines.sleep_eff",
+    "source": "Ours"
+   },
+   {
+    "setting": "baselines.steps_median",
+    "source": "Ours"
+   },
+   {
+    "setting": "baselines.steps_log_sd",
+    "source": "Ours"
+   },
+   {
+    "setting": "within_person.rhr",
+    "source": "Ours"
+   },
+   {
+    "setting": "within_person.hrv_log",
+    "source": "Ours"
+   },
+   {
+    "setting": "within_person.sleep_min",
+    "source": "Ours"
+   },
+   {
+    "setting": "within_person.onset_h",
+    "source": "Ours"
+   },
+   {
+    "setting": "within_person.sleep_eff",
+    "source": "Ours"
+   },
+   {
+    "setting": "within_person.steps_log",
+    "source": "Ours"
+   },
+   {
+    "setting": "within_person.temp",
+    "source": "Ours"
+   },
+   {
+    "setting": "weekend.sleep_min",
+    "source": "Ours"
+   },
+   {
+    "setting": "weekend.onset_h",
+    "source": "Ours"
+   },
+   {
+    "setting": "weekend.state",
+    "source": "Ours"
+   },
+   {
+    "setting": "cycle.cycle_len_mean",
+    "source": "Ours"
+   },
+   {
+    "setting": "cycle.cycle_len_sd",
+    "source": "Ours"
+   },
+   {
+    "setting": "cycle.period_len",
+    "source": "Ours"
+   },
+   {
+    "setting": "cycle.luteal_days",
+    "source": "Lit + Ours"
+   },
+   {
+    "setting": "cycle.rhr_luteal_bpm",
+    "source": "Ours"
+   },
+   {
+    "setting": "cycle.rhr_luteal_between_sd",
+    "source": "Ours"
+   },
+   {
+    "setting": "cycle.rhr_luteal_curve",
+    "source": "Ours"
+   },
+   {
+    "setting": "cycle.hrv_luteal_between_sd",
+    "source": "Ours"
+   },
+   {
+    "setting": "cycle.hrv_luteal_rel",
+    "source": "Ours"
+   },
+   {
+    "setting": "cycle.temp_luteal_c",
+    "source": "Ours"
+   },
+   {
+    "setting": "adhd_effects.onset_shift_h",
+    "source": "Lit (partial)"
+   },
+   {
+    "setting": "adhd_effects.sleep_eff_shift",
+    "source": "Lit"
+   },
+   {
+    "setting": "adhd_effects.state_mean_shift",
+    "source": "Lit"
+   },
+   {
+    "setting": "adhd_effects.state_noise_mult",
+    "source": "Lit"
+   },
+   {
+    "setting": "adhd_effects.comorbid_depression_state",
+    "source": "Axis"
+   },
+   {
+    "setting": "adhd_effects.comorbid_anxiety_state",
+    "source": "Axis"
+   },
+   {
+    "setting": "adhd_effects.pmdd_week_before_state",
+    "source": "Ours"
+   },
+   {
+    "setting": "medication.adherence",
+    "source": "Lit (partial)"
+   },
+   {
+    "setting": "medication.rhr_bpm_on_dose",
+    "source": "Lit"
+   },
+   {
+    "setting": "medication.state_relief_on_dose",
+    "source": "Lit (partial)"
+   },
+   {
+    "setting": "medication.cycle_loss_in_window",
+    "source": "Design"
+   },
+   {
+    "setting": "medication.dose_changes_per_180d",
+    "source": "Axis"
+   },
+   {
+    "setting": "events.illness",
+    "source": "Lit"
+   },
+   {
+    "setting": "events.stress_period",
+    "source": "Ours"
+   },
+   {
+    "setting": "events.travel",
+    "source": "Axis"
+   },
+   {
+    "setting": "events.alcohol",
+    "source": "Lit (partial)"
+   },
+   {
+    "setting": "events.intense_workout",
+    "source": "Ours"
+   },
+   {
+    "setting": "links.state_ar_phi",
+    "source": "Ours"
+   },
+   {
+    "setting": "links.rhr_hrv_within_log_per_bpm",
+    "source": "Ours"
+   },
+   {
+    "setting": "links.steps_log_per_sd",
+    "source": "Ours"
+   },
+   {
+    "setting": "links.sleep_min_per_sd",
+    "source": "Ours"
+   },
+   {
+    "setting": "links.rhr_per_sd",
+    "source": "Ours"
+   },
+   {
+    "setting": "watch_layer.wear_rate",
+    "source": "Ours"
+   },
+   {
+    "setting": "watch_layer.wear_drop_hard_day",
+    "source": "Ours"
+   },
+   {
+    "setting": "watch_layer.sleep_bias_min",
+    "source": "Lit"
+   },
+   {
+    "setting": "watch_layer.sleep_eff_bias",
+    "source": "Lit"
+   },
+   {
+    "setting": "watch_layer.night_wear",
+    "source": "Ours"
+   },
+   {
+    "setting": "watch_layer.sleep_err_sd_min",
+    "source": "Lit"
+   },
+   {
+    "setting": "watch_layer.hrv_readings_mean",
+    "source": "Calibrated"
+   },
+   {
+    "setting": "watch_layer.hrv_reading_noise_rel",
+    "source": "Calibrated"
+   },
+   {
+    "setting": "checkin_layer.checkin_rate",
+    "source": "Ours"
+   },
+   {
+    "setting": "checkin_layer.decline_per_week",
+    "source": "Lit"
+   },
+   {
+    "setting": "checkin_layer.floor",
+    "source": "Ours"
+   },
+   {
+    "setting": "checkin_layer.skip_after_hard",
+    "source": "Ours"
+   },
+   {
+    "setting": "checkin_layer.streak_keep",
+    "source": "Ours"
+   },
+   {
+    "setting": "checkin_layer.restart_factor",
+    "source": "Ours"
+   },
+   {
+    "setting": "checkin_layer.narrow_scale_share",
+    "source": "Ours"
+   },
+   {
+    "setting": "checkin_layer.decline_sd_between",
+    "source": "Ours"
+   },
+   {
+    "setting": "checkin_layer.caffeine_habit",
+    "source": "Axis"
+   },
+   {
+    "setting": "checkin_layer.copy_yesterday",
+    "source": "Ours"
+   },
+   {
+    "setting": "checkin_layer.item_noise_sd",
+    "source": "Ours"
+   },
+   {
+    "setting": "checkin_layer.hard_self_answer_rate",
+    "source": "Axis"
+   },
+   {
+    "setting": "checkin_layer.hard_self_flip",
+    "source": "Axis"
+   },
+   {
+    "setting": "tests.test_day_rate",
+    "source": "Design"
+   },
+   {
+    "setting": "tests.sart_omission",
+    "source": "Ours"
+   },
+   {
+    "setting": "tests.sart_commission",
+    "source": "Ours"
+   },
+   {
+    "setting": "tests.sart_rt_sd_ms",
+    "source": "Ours"
+   },
+   {
+    "setting": "activity.active_per_1000_steps",
+    "source": "Ours"
+   },
+   {
+    "setting": "activity.active_noise_min",
+    "source": "Ours"
+   },
+   {
+    "setting": "activity.sedentary_offset_min",
+    "source": "Calibrated"
+   },
+   {
+    "setting": "pain",
+    "source": "Ours"
+   },
+   {
+    "setting": "weekly_rhythm",
+    "source": "Calibrated"
+   }
+  ]
+ },
+ "settings_v1_6.yaml": {
+  "entries": 135,
+  "by_tag": {
+   "Ours": 66,
+   "Lit": 34,
+   "Design": 9,
+   "Axis": 8,
+   "Assume": 6,
+   "Calibrated": 4,
+   "Lit (partial)": 3,
+   "Lit / Assume": 2,
+   "Lit + Ours": 1,
+   "Lit (conflict)": 1,
+   "Ours + Design": 1
+  },
+  "list": [
+   {
+    "setting": "run.n_women",
+    "source": "Design"
+   },
+   {
+    "setting": "run.n_men",
+    "source": "Design"
+   },
+   {
+    "setting": "run.n_days",
+    "source": "Design"
+   },
+   {
+    "setting": "run.seed",
+    "source": "Design"
+   },
+   {
+    "setting": "population.adhd_share",
+    "source": "Design"
+   },
+   {
+    "setting": "population.medicated_share_adhd",
+    "source": "Lit"
+   },
+   {
+    "setting": "population.stimulant_share_of_medicated",
+    "source": "Lit"
+   },
+   {
+    "setting": "population.inattentive_share_adhd",
+    "source": "Ours"
+   },
+   {
+    "setting": "population.contraception",
+    "source": "Lit"
+   },
+   {
+    "setting": "population.responder_share_adhd",
+    "source": "Lit"
+   },
+   {
+    "setting": "population.responder_share_no_adhd",
+    "source": "Ours"
+   },
+   {
+    "setting": "population.responder_window_probs",
+    "source": "Lit"
+   },
+   {
+    "setting": "population.responder_effect_sd",
+    "source": "Lit"
+   },
+   {
+    "setting": "population.pmdd_share",
+    "source": "Lit"
+   },
+   {
+    "setting": "population.depression_share",
+    "source": "Lit"
+   },
+   {
+    "setting": "population.anxiety_share",
+    "source": "Lit"
+   },
+   {
+    "setting": "population.watch_has_temp_share",
+    "source": "Axis"
+   },
+   {
+    "setting": "questionnaires.asrs18",
+    "source": "Ours"
+   },
+   {
+    "setting": "questionnaires.wurs",
+    "source": "Ours"
+   },
+   {
+    "setting": "baselines.rhr",
+    "source": "Ours"
+   },
+   {
+    "setting": "baselines.hrv_sdnn_median",
+    "source": "Ours"
+   },
+   {
+    "setting": "baselines.hrv_log_sd",
+    "source": "Ours"
+   },
+   {
+    "setting": "baselines.rhr_hrv_person_corr",
+    "source": "Ours"
+   },
+   {
+    "setting": "baselines.sleep_min",
+    "source": "Ours"
+   },
+   {
+    "setting": "baselines.onset_h",
+    "source": "Ours"
+   },
+   {
+    "setting": "baselines.sleep_eff",
+    "source": "Ours"
+   },
+   {
+    "setting": "baselines.steps_median",
+    "source": "Ours"
+   },
+   {
+    "setting": "baselines.steps_log_sd",
+    "source": "Ours"
+   },
+   {
+    "setting": "within_person.rhr",
+    "source": "Ours"
+   },
+   {
+    "setting": "within_person.hrv_log",
+    "source": "Ours"
+   },
+   {
+    "setting": "within_person.sleep_min",
+    "source": "Ours"
+   },
+   {
+    "setting": "within_person.onset_h",
+    "source": "Ours"
+   },
+   {
+    "setting": "within_person.sleep_eff",
+    "source": "Ours"
+   },
+   {
+    "setting": "within_person.steps_log",
+    "source": "Ours"
+   },
+   {
+    "setting": "within_person.temp",
+    "source": "Ours"
+   },
+   {
+    "setting": "weekend.sleep_min",
+    "source": "Ours"
+   },
+   {
+    "setting": "weekend.onset_h",
+    "source": "Ours"
+   },
+   {
+    "setting": "weekend.state",
+    "source": "Ours"
+   },
+   {
+    "setting": "cycle.cycle_len_mean",
+    "source": "Ours"
+   },
+   {
+    "setting": "cycle.cycle_len_sd",
+    "source": "Ours"
+   },
+   {
+    "setting": "cycle.period_len",
+    "source": "Ours"
+   },
+   {
+    "setting": "cycle.luteal_days",
+    "source": "Lit + Ours"
+   },
+   {
+    "setting": "cycle.rhr_luteal_bpm",
+    "source": "Ours"
+   },
+   {
+    "setting": "cycle.rhr_luteal_between_sd",
+    "source": "Ours"
+   },
+   {
+    "setting": "cycle.rhr_luteal_curve",
+    "source": "Ours"
+   },
+   {
+    "setting": "cycle.hrv_luteal_between_sd",
+    "source": "Ours"
+   },
+   {
+    "setting": "cycle.hrv_luteal_rel",
+    "source": "Ours"
+   },
+   {
+    "setting": "cycle.temp_luteal_c",
+    "source": "Ours"
+   },
+   {
+    "setting": "adhd_effects.onset_shift_h",
+    "source": "Lit (conflict)"
+   },
+   {
+    "setting": "adhd_effects.sleep_eff_shift",
+    "source": "Lit"
+   },
+   {
+    "setting": "adhd_effects.state_mean_shift",
+    "source": "Lit"
+   },
+   {
+    "setting": "adhd_effects.state_noise_mult",
+    "source": "Lit"
+   },
+   {
+    "setting": "adhd_effects.comorbid_depression_state",
+    "source": "Axis"
+   },
+   {
+    "setting": "adhd_effects.comorbid_anxiety_state",
+    "source": "Axis"
+   },
+   {
+    "setting": "adhd_effects.pmdd_week_before_state",
+    "source": "Ours"
+   },
+   {
+    "setting": "medication.adherence",
+    "source": "Lit (partial)"
+   },
+   {
+    "setting": "medication.rhr_bpm_on_dose",
+    "source": "Lit"
+   },
+   {
+    "setting": "medication.state_relief_on_dose",
+    "source": "Lit (partial)"
+   },
+   {
+    "setting": "medication.cycle_loss_in_window",
+    "source": "Design"
+   },
+   {
+    "setting": "medication.dose_changes_per_180d",
+    "source": "Axis"
+   },
+   {
+    "setting": "events.illness",
+    "source": "Lit"
+   },
+   {
+    "setting": "events.stress_period",
+    "source": "Ours"
+   },
+   {
+    "setting": "events.travel",
+    "source": "Axis"
+   },
+   {
+    "setting": "events.alcohol",
+    "source": "Lit (partial)"
+   },
+   {
+    "setting": "events.intense_workout",
+    "source": "Ours"
+   },
+   {
+    "setting": "links.state_ar_phi",
+    "source": "Ours"
+   },
+   {
+    "setting": "links.rhr_hrv_within_log_per_bpm",
+    "source": "Ours"
+   },
+   {
+    "setting": "links.steps_log_per_sd",
+    "source": "Ours"
+   },
+   {
+    "setting": "links.sleep_min_per_sd",
+    "source": "Ours"
+   },
+   {
+    "setting": "links.rhr_per_sd",
+    "source": "Ours"
+   },
+   {
+    "setting": "watch_layer.wear_rate",
+    "source": "Ours"
+   },
+   {
+    "setting": "watch_layer.wear_drop_hard_day",
+    "source": "Ours"
+   },
+   {
+    "setting": "watch_layer.sleep_bias_min",
+    "source": "Lit"
+   },
+   {
+    "setting": "watch_layer.sleep_eff_bias",
+    "source": "Lit"
+   },
+   {
+    "setting": "watch_layer.night_wear",
+    "source": "Ours"
+   },
+   {
+    "setting": "watch_layer.sleep_err_sd_min",
+    "source": "Lit"
+   },
+   {
+    "setting": "watch_layer.hrv_readings_mean",
+    "source": "Calibrated"
+   },
+   {
+    "setting": "watch_layer.hrv_reading_noise_rel",
+    "source": "Calibrated"
+   },
+   {
+    "setting": "checkin_layer.checkin_rate",
+    "source": "Ours"
+   },
+   {
+    "setting": "checkin_layer.decline_per_week",
+    "source": "Lit"
+   },
+   {
+    "setting": "checkin_layer.floor",
+    "source": "Ours"
+   },
+   {
+    "setting": "checkin_layer.skip_after_hard",
+    "source": "Ours"
+   },
+   {
+    "setting": "checkin_layer.streak_keep",
+    "source": "Ours"
+   },
+   {
+    "setting": "checkin_layer.restart_factor",
+    "source": "Ours"
+   },
+   {
+    "setting": "checkin_layer.narrow_scale_share",
+    "source": "Ours"
+   },
+   {
+    "setting": "checkin_layer.decline_sd_between",
+    "source": "Ours"
+   },
+   {
+    "setting": "checkin_layer.caffeine_habit",
+    "source": "Axis"
+   },
+   {
+    "setting": "checkin_layer.copy_yesterday",
+    "source": "Ours"
+   },
+   {
+    "setting": "checkin_layer.item_noise_sd",
+    "source": "Ours"
+   },
+   {
+    "setting": "checkin_layer.hard_self_answer_rate",
+    "source": "Axis"
+   },
+   {
+    "setting": "checkin_layer.hard_self_flip",
+    "source": "Axis"
+   },
+   {
+    "setting": "tests.test_day_rate",
+    "source": "Design"
+   },
+   {
+    "setting": "tests.sart_omission",
+    "source": "Ours"
+   },
+   {
+    "setting": "tests.sart_commission",
+    "source": "Ours"
+   },
+   {
+    "setting": "tests.sart_rt_sd_ms",
+    "source": "Ours"
+   },
+   {
+    "setting": "activity.active_per_1000_steps",
+    "source": "Ours"
+   },
+   {
+    "setting": "activity.active_noise_min",
+    "source": "Ours"
+   },
+   {
+    "setting": "activity.sedentary_offset_min",
+    "source": "Calibrated"
+   },
+   {
+    "setting": "pain",
+    "source": "Ours"
+   },
+   {
+    "setting": "weekly_rhythm",
+    "source": "Calibrated"
+   },
+   {
+    "setting": "men.adhd_share",
+    "source": "Design"
+   },
+   {
+    "setting": "men.rhr_bpm",
+    "source": "Ours"
+   },
+   {
+    "setting": "men.hrv_sdnn_rel",
+    "source": "Ours"
+   },
+   {
+    "setting": "men.sleep_min",
+    "source": "Ours"
+   },
+   {
+    "setting": "men.inattention_items_sd_adhd",
+    "source": "Lit"
+   },
+   {
+    "setting": "men.restless_sd_no_adhd",
+    "source": "Lit"
+   },
+   {
+    "setting": "men.depression_share",
+    "source": "Lit"
+   },
+   {
+    "setting": "men.anxiety_share",
+    "source": "Lit"
+   },
+   {
+    "setting": "sleep_adhd.spread_mult",
+    "source": "Lit"
+   },
+   {
+    "setting": "sleep_adhd.latency_min",
+    "source": "Lit"
+   },
+   {
+    "setting": "sleep_adhd.latency_adhd_sd",
+    "source": "Lit"
+   },
+   {
+    "setting": "sleep_adhd.wakeups",
+    "source": "Lit"
+   },
+   {
+    "setting": "sleep_adhd.wakeups_adhd_sd",
+    "source": "Lit / Assume"
+   },
+   {
+    "setting": "new_signals.resp_rate",
+    "source": "Ours"
+   },
+   {
+    "setting": "new_signals.resp_rhr_within_r",
+    "source": "Ours"
+   },
+   {
+    "setting": "new_signals.resp_illness_sd",
+    "source": "Lit"
+   },
+   {
+    "setting": "new_signals.walking_hr",
+    "source": "Ours"
+   },
+   {
+    "setting": "new_signals.walking_rhr_within_r",
+    "source": "Ours"
+   },
+   {
+    "setting": "new_signals.stand_time",
+    "source": "Ours"
+   },
+   {
+    "setting": "new_signals.noise_dba",
+    "source": "Lit"
+   },
+   {
+    "setting": "new_signals.noise_icc",
+    "source": "Lit"
+   },
+   {
+    "setting": "new_items.restless_icc",
+    "source": "Lit"
+   },
+   {
+    "setting": "new_items.restless_state_link",
+    "source": "Assume"
+   },
+   {
+    "setting": "new_items.restless_adhd_sd",
+    "source": "Lit"
+   },
+   {
+    "setting": "new_items.restless_adhd_scale",
+    "source": "Lit / Assume"
+   },
+   {
+    "setting": "new_items.overload_day_share",
+    "source": "Assume"
+   },
+   {
+    "setting": "new_items.overload_state_link",
+    "source": "Assume"
+   },
+   {
+    "setting": "new_items.overload_adhd_sd",
+    "source": "Lit"
+   },
+   {
+    "setting": "new_links.noise_to_overload",
+    "source": "Assume"
+   },
+   {
+    "setting": "new_links.response_state_link",
+    "source": "Assume"
+   },
+   {
+    "setting": "app.reminder_median_min",
+    "source": "Assume"
+   },
+   {
+    "setting": "app.reminder_adhd_mult",
+    "source": "Lit"
+   },
+   {
+    "setting": "app.reminder_log_sd",
+    "source": "Lit"
+   },
+   {
+    "setting": "checkin_formats.shares",
+    "source": "Ours + Design"
+   },
+   {
+    "setting": "randomise.keys",
+    "source": "Design"
+   }
+  ]
+ }
+}

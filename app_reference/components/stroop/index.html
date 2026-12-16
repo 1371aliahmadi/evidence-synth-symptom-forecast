@@ -1,0 +1,90 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Brain Weather colour-word test: an open, short version of the Stroop interference task (Stroop 1935,
+     J. Exp. Psychol. 18:643-662). A colour word (RED, BLUE, GREEN, YELLOW) appears in an ink colour; tap the button for
+     the INK colour, not the word. Half the trials match (congruent), half do not (incongruent). 4 practice trials, then
+     40 scored trials (about 60 s). Output: accuracy and mean reaction time for each kind, and the interference cost
+     (incongruent minus congruent RT). Our own implementation, no norms; compared only with the same person's earlier
+     days. Not suitable for people with colour-vision deficiency (the app says so). -->
+<style>
+  body { margin:0; font-family: Arial, sans-serif; background:#f7f5f0; color:#18213b; }
+  #box { height:360px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:14px; }
+  #word { font-size:64px; font-weight:700; height:80px; line-height:80px; letter-spacing:2px; }
+  .row { display:flex; gap:10px; }
+  .c { font-size:16px; padding:14px 18px; border-radius:10px; border:2px solid #18213b; background:#fff; color:#18213b; cursor:pointer; min-width:90px; }
+  #start { font-size:20px; padding:12px 32px; border-radius:12px; border:2px solid #2f5fd0; background:#2f5fd0; color:#fff; cursor:pointer; }
+  p { margin:0; font-size:15px; max-width:620px; text-align:center; line-height:1.4; }
+  .small { font-size:12px; color:#4a5263; }
+</style></head>
+<body><div id="box">
+  <p id="msg"><b>Colour-word test (about 1 minute).</b> A word appears in a colour. Tap the button for the
+  <b>colour of the ink</b>, not the word. Example: <span style="color:#1f6fd1;font-weight:700">RED</span> → tap BLUE.
+  First 4 are practice.</p>
+  <div id="word"></div>
+  <div class="row" id="btns" style="display:none"></div>
+  <button id="start">Start</button>
+  <p class="small">Research version of the Stroop task (Stroop 1935). Not a diagnosis. Not suitable for colour blindness.</p>
+</div>
+<script>
+function send(type, data) { window.parent.postMessage(Object.assign({isStreamlitMessage: true, type: type}, data || {}), "*"); }
+send("streamlit:componentReady", {apiVersion: 1});
+send("streamlit:setFrameHeight", {height: 370});
+
+const COLORS = {RED: "#c62828", BLUE: "#1f6fd1", GREEN: "#2e7d32", YELLOW: "#c9a400"};
+const NAMES = Object.keys(COLORS);
+function shuffle(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+let trials = [], idx = -1, onset = 0, log = [], busy = false;
+const wordEl = document.getElementById("word"), btns = document.getElementById("btns"), startBtn = document.getElementById("start"), msg = document.getElementById("msg");
+shuffle(NAMES.slice()).forEach(function (n) {
+  const b = document.createElement("button"); b.className = "c"; b.textContent = n; b.dataset.c = n;
+  b.addEventListener("pointerdown", function (e) { e.preventDefault(); answer(n); }); btns.appendChild(b);
+});
+
+function makeTrials(n, practice) {
+  const out = [];
+  for (let i = 0; i < n; i++) {
+    const ink = NAMES[i % 4];
+    const congruent = Math.floor(i / 4) % 2 === 0;      // each ink colour appears equally often in both kinds
+    let word = ink;
+    if (!congruent) { const others = NAMES.filter(x => x !== ink); word = others[Math.floor(Math.random() * 3)]; }
+    out.push({word: word, ink: ink, congruent: congruent, practice: practice});
+  }
+  return shuffle(out);
+}
+function next() {
+  idx += 1; busy = false;
+  if (idx >= trials.length) return finish();
+  const t = trials[idx];
+  wordEl.textContent = "";
+  setTimeout(function () { wordEl.textContent = t.word; wordEl.style.color = COLORS[t.ink]; onset = performance.now(); }, 350);
+}
+function answer(c) {
+  if (busy || idx < 0 || idx >= trials.length || !wordEl.textContent) return;
+  busy = true;
+  const t = trials[idx];
+  log.push({practice: t.practice, congruent: t.congruent, correct: c === t.ink, rt: performance.now() - onset});
+  next();
+}
+function mean(a) { return a.length ? a.reduce((x, y) => x + y, 0) / a.length : null; }
+function finish() {
+  wordEl.textContent = ""; btns.style.display = "none";
+  const s = log.filter(r => !r.practice);
+  const con = s.filter(r => r.congruent), inc = s.filter(r => !r.congruent);
+  const rtc = mean(con.filter(r => r.correct && r.rt > 200).map(r => r.rt)), rti = mean(inc.filter(r => r.correct && r.rt > 200).map(r => r.rt));
+  const res = {version: "BW-STROOP-40 v1", finished_at: new Date().toISOString(), trials: s.length,
+    accuracy_congruent: con.length ? Math.round(1000 * con.filter(r => r.correct).length / con.length) / 1000 : null,
+    accuracy_incongruent: inc.length ? Math.round(1000 * inc.filter(r => r.correct).length / inc.length) / 1000 : null,
+    mean_rt_congruent_ms: rtc === null ? null : Math.round(rtc), mean_rt_incongruent_ms: rti === null ? null : Math.round(rti),
+    interference_ms: (rtc === null || rti === null) ? null : Math.round(rti - rtc)};
+  msg.innerHTML = "<b>Done.</b> Correct: " + Math.round(100 * (res.accuracy_congruent + res.accuracy_incongruent) / 2) +
+    "% · " + (res.interference_ms === null ? "too few valid answers to measure slowing (answers faster than 0.2 s are not counted)." : "slowing on mismatched words: " + res.interference_ms + " ms.");
+  startBtn.textContent = "Do it again"; startBtn.style.display = "inline-block";
+  send("streamlit:setComponentValue", {value: res, dataType: "json"});
+}
+startBtn.addEventListener("click", function () {
+  trials = makeTrials(8, true).slice(0, 4).concat(makeTrials(40, false)); idx = -1; log = [];
+  startBtn.style.display = "none"; btns.style.display = "flex";
+  msg.textContent = "Tap the INK colour.";
+  setTimeout(next, 500);
+});
+</script></body></html>

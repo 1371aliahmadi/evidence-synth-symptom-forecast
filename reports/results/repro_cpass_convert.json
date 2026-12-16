@@ -1,0 +1,22 @@
+{
+ "files": [
+  "LICENSE.md",
+  "PMDD_data.csv",
+  "README.txt",
+  "dsm5_dict.csv"
+ ],
+ "PMDD_data.csv": {
+  "rows": 12432,
+  "columns": 6,
+  "column_names": [
+   "subject",
+   "cycle",
+   "phase",
+   "day",
+   "item",
+   "drsp_score"
+  ],
+  "subjects": 20
+ },
+ "pyreadr": "not installed: conversion not rerun (pip install pyreadr to rerun)"
+}

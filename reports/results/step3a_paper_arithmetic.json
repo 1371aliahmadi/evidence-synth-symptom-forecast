@@ -1,0 +1,44 @@
+{
+ "restless_adhd_d_by_item": {
+  "fidget or squirm": 1.04,
+  "feel restless or fidgety": 1.16,
+  "feel overly active/compelled": 0.95,
+  "leave your seat": 1.05,
+  "talking too much": 0.97,
+  "finishing sentences": 0.89,
+  "difficulty waiting turn": 0.95,
+  "interrupt others": 0.91
+ },
+ "restless_adhd_d_median": 0.96,
+ "restless_combined_minus_inattentive_sd": 1.53,
+ "restless_shift": {
+  "combined": 1.65,
+  "inattentive": 0.12,
+  "check_average": 0.96
+ },
+ "restless_adhd_scale_range": [
+  0.83,
+  1.3
+ ],
+ "latency_adhd_extra_min": 20.8,
+ "latency_gamma": {
+  "shape": 0.428,
+  "scale_min": 39.8
+ },
+ "wakeups_negbin": {
+  "p": 0.359,
+  "n": 1.065
+ },
+ "noise_within_sd_db": {
+  "0.25": 10.4,
+  "0.375": 7.7,
+  "0.5": 6.0
+ },
+ "reminder_adhd_mult_mean": 1.64,
+ "reminder_adhd_mult_spread": 1.77,
+ "reminder_lognormal_sigma": {
+  "no_adhd": 0.68,
+  "adhd": 0.72
+ },
+ "noise_annoyance_latent_sd_per_db": 0.101
+}

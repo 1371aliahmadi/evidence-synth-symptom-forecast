@@ -1,0 +1,4 @@
+dataset,persons,person_days,women,men,median_days_per_person,persons_with_>=20_labelled_days,cover_rhr,cover_hrv,cover_sleep_min,cover_sleep_onset_h,cover_steps,cover_active_min,cover_temp_night,cover_badness
+pmdata,16,2398,3,13,152.0,16,0.691,0.0,0.784,0.784,0.908,0.999,0.0,0.721
+lifesnaps,71,7410,27,42,88.0,43,0.597,0.334,0.479,0.0,0.645,0.956,0.453,0.309
+openmhc,3703,2132738,976,2520,65.0,437,0.615,0.573,0.0,0.0,0.0,0.0,0.0,0.012

@@ -1,0 +1,13 @@
+dataset,pair,people,median_r,share_positive
+synth,badness~rhr,1999,0.056,0.662
+synth,badness~hrv,1998,-0.007,0.474
+synth,badness~sleep_min,1996,-0.055,0.318
+synth,badness~sleep_onset_h,1996,-0.013,0.455
+synth,badness~sleep_eff,1994,-0.009,0.469
+synth,badness~steps,1999,-0.109,0.174
+synth,badness~active_min,1999,-0.086,0.236
+synth,badness~sedentary_min,1999,0.083,0.795
+synth,badness~temp_night,1209,0.017,0.547
+synth,rhr~hrv,2000,-0.283,0.02
+synth,sleep_min~rhr,2000,-0.004,0.48
+synth,sleep_min~steps,2000,0.003,0.518

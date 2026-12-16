@@ -1,0 +1,21 @@
+scenario,cycle,variant,pp_auroc_responders,n
+"real: 35% respond, cycle SD 3.2",3,A cycle-blind,0.594,2
+"real: 35% respond, cycle SD 3.2",3,C smooth cycle features,0.625,2
+"real: 35% respond, cycle SD 3.2",3,D personal cycle map,0.625,2
+"real: 35% respond, cycle SD 3.2",3,E smooth + personal map,0.625,2
+"real: 35% respond, cycle SD 3.2",4,A cycle-blind,0.633,13
+"real: 35% respond, cycle SD 3.2",4,C smooth cycle features,0.611,13
+"real: 35% respond, cycle SD 3.2",4,D personal cycle map,0.6,13
+"real: 35% respond, cycle SD 3.2",4,E smooth + personal map,0.622,13
+"real: 35% respond, cycle SD 3.2",5,A cycle-blind,0.617,70
+"real: 35% respond, cycle SD 3.2",5,C smooth cycle features,0.636,70
+"real: 35% respond, cycle SD 3.2",5,D personal cycle map,0.631,70
+"real: 35% respond, cycle SD 3.2",5,E smooth + personal map,0.629,70
+"real: 35% respond, cycle SD 3.2",6,A cycle-blind,0.646,106
+"real: 35% respond, cycle SD 3.2",6,C smooth cycle features,0.66,106
+"real: 35% respond, cycle SD 3.2",6,D personal cycle map,0.665,106
+"real: 35% respond, cycle SD 3.2",6,E smooth + personal map,0.676,106
+"real: 35% respond, cycle SD 3.2",7,A cycle-blind,0.656,108
+"real: 35% respond, cycle SD 3.2",7,C smooth cycle features,0.668,108
+"real: 35% respond, cycle SD 3.2",7,D personal cycle map,0.666,108
+"real: 35% respond, cycle SD 3.2",7,E smooth + personal map,0.675,108

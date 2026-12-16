@@ -1,0 +1,12 @@
+{
+ "dataset": "relax",
+ "people": 31,
+ "labels": [
+  "badness"
+ ],
+ "signals": [
+  "rhr",
+  "hrv"
+ ],
+ "tests": 4
+}

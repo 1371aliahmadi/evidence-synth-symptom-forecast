@@ -1,0 +1,30 @@
+{
+ "false alarm | cycle-adjusted": {
+  "all": 0.011,
+  "checks_moving_into_luteal": 0.006,
+  "checks_moving_out_of_luteal": 0.022,
+  "n": 705,
+  "n_into_luteal": 171
+ },
+ "false alarm | unadjusted": {
+  "all": 0.018,
+  "checks_moving_into_luteal": 0.0,
+  "checks_moving_out_of_luteal": 0.022,
+  "n": 705,
+  "n_into_luteal": 171
+ },
+ "detects +5 bpm | cycle-adjusted": {
+  "all": 0.277,
+  "checks_moving_into_luteal": 0.287,
+  "checks_moving_out_of_luteal": 0.326,
+  "n": 705,
+  "n_into_luteal": 171
+ },
+ "detects +5 bpm | unadjusted": {
+  "all": 0.291,
+  "checks_moving_into_luteal": 0.439,
+  "checks_moving_out_of_luteal": 0.174,
+  "n": 705,
+  "n_into_luteal": 171
+ }
+}

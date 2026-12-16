@@ -1,0 +1,19 @@
+{
+ "signals_off": 0,
+ "signals_checked": 8,
+ "max_abs_median_r": 0.299,
+ "cycle": {
+  "rhr": {
+   "median_diff": 2.481,
+   "share_positive": 0.773
+  },
+  "hrv": {
+   "median_diff": -2.743,
+   "share_positive": 0.217
+  },
+  "temp": {
+   "median_diff": 0.19,
+   "share_positive": 0.608
+  }
+ }
+}

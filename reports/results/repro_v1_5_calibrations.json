@@ -1,0 +1,30 @@
+{
+ "final v1.5": {
+  "checkin_rate": 0.575,
+  "rating_lag1_median": 0.187,
+  "inter_item_abs_r_median": 0.387
+ },
+ "restart_factor 0.35": {
+  "checkin_rate": 0.518,
+  "rating_lag1_median": 0.2,
+  "inter_item_abs_r_median": 0.384
+ },
+ "state_ar_phi 0.35": {
+  "checkin_rate": 0.575,
+  "rating_lag1_median": 0.327,
+  "inter_item_abs_r_median": 0.387
+ },
+ "item_noise_sd 0.55": {
+  "checkin_rate": 0.575,
+  "rating_lag1_median": 0.203,
+  "inter_item_abs_r_median": 0.619
+ },
+ "active_26_arithmetic": {
+  "real_extra_active_min": 73,
+  "steps_extra": 6400.0,
+  "active_per_1000_steps": 7.35,
+  "explained_by_steps": 47.0,
+  "remaining": 26.0,
+  "setting": 26.0
+ }
+}

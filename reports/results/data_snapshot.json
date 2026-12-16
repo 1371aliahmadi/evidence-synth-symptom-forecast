@@ -1,0 +1,127 @@
+{
+ "note": "Aggregates of the harmonised daily tables (phase 24); % = share of days with a value",
+ "datasets": [
+  {
+   "dataset": "PMData",
+   "device": "Fitbit Versa 2",
+   "original labels": "mood, stress, fatigue, readiness, sleep quality",
+   "people": 16,
+   "days": 2398,
+   "days with a hard-day label": 1556,
+   "hard-day rate": 0.242
+  },
+  {
+   "dataset": "LifeSnaps",
+   "device": "Fitbit Sense",
+   "original labels": "sad, tense, tired, happy, rested, alert",
+   "people": 43,
+   "days": 4674,
+   "days with a hard-day label": 1692,
+   "hard-day rate": 0.315
+  },
+  {
+   "dataset": "IFH Affect",
+   "device": "Oura ring",
+   "original labels": "PANAS positive / negative (0-100)",
+   "people": 21,
+   "days": 5173,
+   "days with a hard-day label": 3323,
+   "hard-day rate": 0.243
+  },
+  {
+   "dataset": "OpenMHC",
+   "device": "Apple Watch",
+   "original labels": "happiness 0-10",
+   "people": 437,
+   "days": 552925,
+   "days with a hard-day label": 7958,
+   "hard-day rate": 0.189
+  },
+  {
+   "dataset": "fem-state",
+   "device": "Fitbit",
+   "original labels": "11 symptoms 0-6",
+   "people": 43,
+   "days": 3916,
+   "days with a hard-day label": 2714,
+   "hard-day rate": 0.264
+  },
+  {
+   "dataset": "RELAX",
+   "device": "HR / HRV sensor",
+   "original labels": "overall rating",
+   "people": 29,
+   "days": 1819,
+   "days with a hard-day label": 439,
+   "hard-day rate": 0.187
+  }
+ ],
+ "coverage_pct": {
+  "PMData": {
+   "Check-in score": 72.1,
+   "Resting HR": 64.8,
+   "HRV": 0.0,
+   "Sleep length": 73.4,
+   "Sleep onset": 73.4,
+   "Sleep efficiency": 73.4,
+   "Steps": 85.7,
+   "Wrist temperature": 0.0,
+   "Period log (cycle)": 0.0
+  },
+  "LifeSnaps": {
+   "Check-in score": 45.7,
+   "Resting HR": 53.0,
+   "HRV": 31.8,
+   "Sleep length": 45.4,
+   "Sleep onset": 0.0,
+   "Sleep efficiency": 45.4,
+   "Steps": 56.6,
+   "Wrist temperature": 43.9,
+   "Period log (cycle)": 0.0
+  },
+  "IFH Affect": {
+   "Check-in score": 68.5,
+   "Resting HR": 73.7,
+   "HRV": 73.7,
+   "Sleep length": 73.8,
+   "Sleep onset": 73.8,
+   "Sleep efficiency": 73.8,
+   "Steps": 76.8,
+   "Wrist temperature": 73.6,
+   "Period log (cycle)": 0.0
+  },
+  "OpenMHC": {
+   "Check-in score": 2.6,
+   "Resting HR": 39.8,
+   "HRV": 37.1,
+   "Sleep length": 19.4,
+   "Sleep onset": 19.4,
+   "Sleep efficiency": 0.0,
+   "Steps": 36.3,
+   "Wrist temperature": 0.0,
+   "Period log (cycle)": 0.0
+  },
+  "fem-state": {
+   "Check-in score": 80.7,
+   "Resting HR": 72.6,
+   "HRV": 82.4,
+   "Sleep length": 92.2,
+   "Sleep onset": 0.0,
+   "Sleep efficiency": 92.2,
+   "Steps": 92.2,
+   "Wrist temperature": 91.9,
+   "Period log (cycle)": 88.1
+  },
+  "RELAX": {
+   "Check-in score": 55.6,
+   "Resting HR": 18.1,
+   "HRV": 16.5,
+   "Sleep length": 0.0,
+   "Sleep onset": 0.0,
+   "Sleep efficiency": 0.0,
+   "Steps": 0.0,
+   "Wrist temperature": 0.0,
+   "Period log (cycle)": 0.0
+  }
+ }
+}

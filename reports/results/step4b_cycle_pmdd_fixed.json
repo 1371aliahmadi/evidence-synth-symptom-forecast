@@ -1,0 +1,65 @@
+{
+ "q3": {
+  "engine_test": {
+   "val": {
+    "found_in_pattern_women": 0.3898305084745763,
+    "false_finds": 0.04310344827586207,
+    "right_window_when_found": 0.8695652173913043,
+    "n_pattern_women": 59,
+    "n_no_pattern_no_pmdd": 116
+   },
+   "bench": {
+    "found_in_pattern_women": 0.36065573770491804,
+    "false_finds": 0.056074766355140186,
+    "right_window_when_found": 0.7727272727272727,
+    "n_pattern_women": 61,
+    "n_no_pattern_no_pmdd": 107
+   }
+  },
+  "model_logistic": {
+   "val": {
+    "found_in_pattern_women": 0.4745762711864407,
+    "false_finds": 0.05172413793103448,
+    "right_window_when_found": 0.7857142857142857,
+    "n_pattern_women": 59,
+    "n_no_pattern_no_pmdd": 116
+   },
+   "bench": {
+    "found_in_pattern_women": 0.4262295081967213,
+    "false_finds": 0.028037383177570093,
+    "right_window_when_found": 0.8076923076923077,
+    "n_pattern_women": 61,
+    "n_no_pattern_no_pmdd": 107
+   },
+   "threshold": 0.6673200812348378,
+   "C": 1.0
+  },
+  "winner": "model_logistic"
+ },
+ "q4": {
+  "logistic": {
+   "val_auroc": 0.8975035161744023,
+   "bench_auroc": 0.864031007751938,
+   "bench_pr_auc": 0.6242451858642459,
+   "bench_base_rate": 0.22279792746113988
+  },
+  "lightgbm": {
+   "val_auroc": 0.8989099859353024,
+   "bench_auroc": 0.865891472868217,
+   "bench_pr_auc": 0.6431027828779432,
+   "bench_base_rate": 0.22279792746113988
+  },
+  "rule_week_before": {
+   "val_auroc": 0.8531118143459916,
+   "bench_auroc": 0.8034883720930233,
+   "bench_pr_auc": 0.5402792076392537,
+   "bench_base_rate": 0.22279792746113988
+  },
+  "winner": "lightgbm"
+ },
+ "women": {
+  "train": 932,
+  "val": 194,
+  "bench": 193
+ }
+}

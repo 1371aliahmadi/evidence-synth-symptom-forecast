@@ -1,0 +1,24 @@
+{
+ "dataset": "openmhc_hourly",
+ "people": 437,
+ "labels": [
+  "lab_happiness",
+  "badness"
+ ],
+ "signals": [
+  "rhr",
+  "hrv",
+  "sleep_min",
+  "sleep_onset_h",
+  "steps",
+  "active_min",
+  "hr_night",
+  "lab_watch_walkingheartrateaverage",
+  "lab_watch_respiratoryrate",
+  "lab_watch_standtime",
+  "sleep_sd7",
+  "onset_sd7",
+  "onset_dev"
+ ],
+ "tests": 52
+}

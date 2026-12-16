@@ -1,0 +1,30 @@
+{
+ "people": 39,
+ "rows": 1762,
+ "activity_minutes_set_missing_for": [
+  "Participant_26",
+  "Participant_28",
+  "Participant_45"
+ ],
+ "non_missing": {
+  "sedentary_min": 1103,
+  "steps": 1494,
+  "oura_readiness": 1292,
+  "sleep_onset_h": 1298,
+  "resp_rate": 1298,
+  "sleep_eff": 1298,
+  "rhr": 1298,
+  "sleep_latency_min": 1298,
+  "hrv": 1297,
+  "temp_night": 927,
+  "sleep_min": 1298,
+  "wakeups": 927,
+  "active_min": 1103,
+  "lab_lonely": 861,
+  "lab_connect": 844,
+  "lab_positive": 841,
+  "lab_negative": 812,
+  "screen_unlocks": 804,
+  "screen_on_min": 804
+ }
+}

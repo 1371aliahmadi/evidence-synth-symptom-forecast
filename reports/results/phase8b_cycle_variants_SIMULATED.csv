@@ -1,0 +1,5 @@
+data,variant,per_person_auroc_median,pooled_auroc,false_alarms_per_week_luteal,false_alarms_per_week_follicular,precision
+"SIMULATED (rr 3.72, luteal shift 0.5 SD)",A cycle-blind,0.634,0.633,0.823,0.376,0.395
+"SIMULATED (rr 3.72, luteal shift 0.5 SD)",B phase as a feature,0.753,0.752,0.402,0.359,0.616
+"SIMULATED (rr 3.72, luteal shift 0.5 SD)",C phase-specific baseline,0.632,0.629,0.571,0.617,0.385
+"SIMULATED (rr 3.72, luteal shift 0.5 SD)",D both,0.755,0.753,0.409,0.356,0.615

@@ -1,0 +1,41 @@
+dataset,inputs,block,model,days,people,brier_skill,pp_brier_skill_median,pp_auroc_median,auroc_ci95
+lifesnaps,C,1,static,264,43,0.0633,-0.0088,,
+lifesnaps,C,1,retrained,264,43,0.0633,-0.0088,,
+lifesnaps,C,1,recal,264,43,0.0635,-0.0088,,
+lifesnaps,C,1,bias,264,43,0.0634,-0.0088,,
+lifesnaps,C,2,static,251,43,-0.0205,-0.0378,,
+lifesnaps,C,2,retrained,251,43,-0.0283,-0.0389,,
+lifesnaps,C,2,recal,251,43,-0.0272,-0.0492,,
+lifesnaps,C,2,bias,251,43,-0.0276,-0.04,,
+lifesnaps,C,3,static,261,43,0.0955,0.08,,
+lifesnaps,C,3,retrained,261,43,0.0805,0.0271,,
+lifesnaps,C,3,recal,261,43,0.068,0.0288,,
+lifesnaps,C,3,bias,261,43,0.0749,0.0298,,
+lifesnaps,C,4,static,232,43,0.0275,0.0318,,
+lifesnaps,C,4,retrained,232,43,0.0439,-0.0014,,
+lifesnaps,C,4,recal,232,43,0.0467,0.0398,,
+lifesnaps,C,4,bias,232,43,0.0527,0.04,,
+lifesnaps,C,all,static,1008,36,,,0.595,"[0.512, 0.65]"
+lifesnaps,C,all,retrained,1008,36,,,0.571,"[0.509, 0.643]"
+lifesnaps,C,all,recal,1008,36,,,0.54,"[0.487, 0.629]"
+lifesnaps,C,all,bias,1008,36,,,0.552,"[0.514, 0.637]"
+lifesnaps,WC,1,static,264,43,0.011,0.0463,,
+lifesnaps,WC,1,retrained,264,43,0.011,0.0463,,
+lifesnaps,WC,1,recal,264,43,0.0108,0.0463,,
+lifesnaps,WC,1,bias,264,43,0.0109,0.0463,,
+lifesnaps,WC,2,static,251,43,-0.0813,-0.0286,,
+lifesnaps,WC,2,retrained,251,43,-0.0627,-0.007,,
+lifesnaps,WC,2,recal,251,43,-0.0603,-0.0269,,
+lifesnaps,WC,2,bias,251,43,-0.062,-0.0287,,
+lifesnaps,WC,3,static,261,43,0.0684,0.0515,,
+lifesnaps,WC,3,retrained,261,43,0.0614,0.0453,,
+lifesnaps,WC,3,recal,261,43,0.0482,0.0447,,
+lifesnaps,WC,3,bias,261,43,0.0557,0.0206,,
+lifesnaps,WC,4,static,232,43,-0.0263,-0.0561,,
+lifesnaps,WC,4,retrained,232,43,0.0487,0.0098,,
+lifesnaps,WC,4,recal,232,43,0.048,0.0341,,
+lifesnaps,WC,4,bias,232,43,0.0582,0.0341,,
+lifesnaps,WC,all,static,1008,36,,,0.519,"[0.486, 0.607]"
+lifesnaps,WC,all,retrained,1008,36,,,0.538,"[0.504, 0.591]"
+lifesnaps,WC,all,recal,1008,36,,,0.509,"[0.467, 0.559]"
+lifesnaps,WC,all,bias,1008,36,,,0.532,"[0.496, 0.583]"

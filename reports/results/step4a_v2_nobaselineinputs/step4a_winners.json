@@ -1,0 +1,16 @@
+{
+ "tests_run": 1524,
+ "not_testable": 156,
+ "winners_on_A": 0,
+ "by_dataset": {
+  "femstate": 360,
+  "finnish": 72,
+  "hrv_diary": 150,
+  "ifh": 330,
+  "lifesnaps": 216,
+  "openmhc_hourly": 120,
+  "pmdata": 210,
+  "relax": 66
+ },
+ "winners": []
+}

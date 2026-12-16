@@ -1,0 +1,306 @@
+{
+ "tests": 411,
+ "robust": 241,
+ "clusters_same_day_r_ge_0.40": {
+  "femstate": [
+   [
+    "bloating",
+    "indigestion"
+   ]
+  ],
+  "finnish": [
+   [
+    "lab_connect",
+    "lab_lonely",
+    "lab_negative",
+    "lab_positive"
+   ]
+  ],
+  "hrv_diary": [
+   [
+    "diary_wakeups_night",
+    "diary_waso"
+   ],
+   [
+    "diary_sleep_efficiency",
+    "diary_sleep_latency"
+   ]
+  ],
+  "ifh": [
+   [
+    "lab_irritable",
+    "lab_na",
+    "lab_nervous",
+    "lab_upset"
+   ],
+   [
+    "lab_attentive",
+    "lab_determined",
+    "lab_pa"
+   ]
+  ],
+  "lifesnaps": [],
+  "pmdata": [
+   [
+    "lab_mood",
+    "lab_stress"
+   ],
+   [
+    "lab_fatigue",
+    "lab_readiness"
+   ]
+  ]
+ },
+ "top_next_day_links": [
+  {
+   "dataset": "femstate",
+   "x": "indigestion",
+   "y": "bloating",
+   "r_within": 0.3538,
+   "ci_low": 0.222,
+   "ci_high": 0.4646,
+   "n_people": 32,
+   "q": 0.0
+  },
+  {
+   "dataset": "femstate",
+   "x": "bloating",
+   "y": "indigestion",
+   "r_within": 0.3534,
+   "ci_low": 0.2572,
+   "ci_high": 0.4503,
+   "n_people": 33,
+   "q": 0.0
+  },
+  {
+   "dataset": "ifh",
+   "x": "lab_na",
+   "y": "lab_nervous",
+   "r_within": 0.2896,
+   "ci_low": 0.2318,
+   "ci_high": 0.3426,
+   "n_people": 21,
+   "q": 0.0
+  },
+  {
+   "dataset": "femstate",
+   "x": "sorebreasts",
+   "y": "cramps",
+   "r_within": 0.289,
+   "ci_low": 0.1354,
+   "ci_high": 0.4349,
+   "n_people": 29,
+   "q": 0.0
+  },
+  {
+   "dataset": "finnish",
+   "x": "lab_positive",
+   "y": "lab_connect",
+   "r_within": 0.2787,
+   "ci_low": 0.159,
+   "ci_high": 0.3865,
+   "n_people": 24,
+   "q": 0.0
+  },
+  {
+   "dataset": "ifh",
+   "x": "lab_determined",
+   "y": "lab_pa",
+   "r_within": 0.2768,
+   "ci_low": 0.224,
+   "ci_high": 0.3306,
+   "n_people": 21,
+   "q": 0.0
+  },
+  {
+   "dataset": "finnish",
+   "x": "lab_negative",
+   "y": "lab_positive",
+   "r_within": 0.2679,
+   "ci_low": 0.1204,
+   "ci_high": 0.4031,
+   "n_people": 23,
+   "q": 0.0
+  },
+  {
+   "dataset": "ifh",
+   "x": "lab_nervous",
+   "y": "lab_na",
+   "r_within": 0.2635,
+   "ci_low": 0.1804,
+   "ci_high": 0.3303,
+   "n_people": 21,
+   "q": 0.0
+  },
+  {
+   "dataset": "ifh",
+   "x": "lab_attentive",
+   "y": "lab_pa",
+   "r_within": 0.2608,
+   "ci_low": 0.2041,
+   "ci_high": 0.3058,
+   "n_people": 21,
+   "q": 0.0
+  },
+  {
+   "dataset": "ifh",
+   "x": "lab_irritable",
+   "y": "lab_na",
+   "r_within": 0.2585,
+   "ci_low": 0.1801,
+   "ci_high": 0.3394,
+   "n_people": 21,
+   "q": 0.0
+  },
+  {
+   "dataset": "ifh",
+   "x": "lab_pa",
+   "y": "lab_determined",
+   "r_within": 0.2448,
+   "ci_low": 0.1953,
+   "ci_high": 0.2967,
+   "n_people": 21,
+   "q": 0.0
+  },
+  {
+   "dataset": "ifh",
+   "x": "lab_pa",
+   "y": "lab_attentive",
+   "r_within": 0.2435,
+   "ci_low": 0.2021,
+   "ci_high": 0.2835,
+   "n_people": 21,
+   "q": 0.0
+  },
+  {
+   "dataset": "ifh",
+   "x": "lab_na",
+   "y": "lab_upset",
+   "r_within": 0.2387,
+   "ci_low": 0.1721,
+   "ci_high": 0.3022,
+   "n_people": 21,
+   "q": 0.0
+  },
+  {
+   "dataset": "femstate",
+   "x": "sorebreasts",
+   "y": "moodswing",
+   "r_within": 0.238,
+   "ci_low": 0.0956,
+   "ci_high": 0.3489,
+   "n_people": 27,
+   "q": 0.0
+  },
+  {
+   "dataset": "femstate",
+   "x": "bloating",
+   "y": "cramps",
+   "r_within": 0.2336,
+   "ci_low": 0.154,
+   "ci_high": 0.3159,
+   "n_people": 37,
+   "q": 0.0
+  },
+  {
+   "dataset": "ifh",
+   "x": "lab_upset",
+   "y": "lab_na",
+   "r_within": 0.2295,
+   "ci_low": 0.1622,
+   "ci_high": 0.2904,
+   "n_people": 21,
+   "q": 0.0
+  },
+  {
+   "dataset": "finnish",
+   "x": "lab_negative",
+   "y": "lab_connect",
+   "r_within": 0.223,
+   "ci_low": 0.0976,
+   "ci_high": 0.3257,
+   "n_people": 23,
+   "q": 0.0
+  },
+  {
+   "dataset": "femstate",
+   "x": "sorebreasts",
+   "y": "stress",
+   "r_within": 0.2159,
+   "ci_low": 0.1129,
+   "ci_high": 0.3064,
+   "n_people": 27,
+   "q": 0.0
+  },
+  {
+   "dataset": "finnish",
+   "x": "lab_negative",
+   "y": "lab_lonely",
+   "r_within": 0.2121,
+   "ci_low": 0.0853,
+   "ci_high": 0.3163,
+   "n_people": 24,
+   "q": 0.0
+  },
+  {
+   "dataset": "ifh",
+   "x": "lab_pa",
+   "y": "lab_alert",
+   "r_within": 0.2111,
+   "ci_low": 0.1149,
+   "ci_high": 0.2908,
+   "n_people": 21,
+   "q": 0.0
+  },
+  {
+   "dataset": "ifh",
+   "x": "lab_irritable",
+   "y": "lab_upset",
+   "r_within": 0.2107,
+   "ci_low": 0.1484,
+   "ci_high": 0.2721,
+   "n_people": 21,
+   "q": 0.0
+  },
+  {
+   "dataset": "femstate",
+   "x": "cramps",
+   "y": "bloating",
+   "r_within": 0.2095,
+   "ci_low": 0.1416,
+   "ci_high": 0.2917,
+   "n_people": 35,
+   "q": 0.0
+  },
+  {
+   "dataset": "ifh",
+   "x": "lab_na",
+   "y": "lab_irritable",
+   "r_within": 0.2079,
+   "ci_low": 0.1285,
+   "ci_high": 0.2946,
+   "n_people": 21,
+   "q": 0.0
+  },
+  {
+   "dataset": "ifh",
+   "x": "lab_alert",
+   "y": "lab_na",
+   "r_within": -0.2079,
+   "ci_low": -0.2736,
+   "ci_high": -0.1392,
+   "n_people": 21,
+   "q": 0.0
+  },
+  {
+   "dataset": "finnish",
+   "x": "lab_positive",
+   "y": "lab_lonely",
+   "r_within": 0.2078,
+   "ci_low": 0.09,
+   "ci_high": 0.3055,
+   "n_people": 24,
+   "q": 0.0
+  }
+ ]
+}

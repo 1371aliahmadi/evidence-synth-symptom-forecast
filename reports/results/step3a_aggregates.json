@@ -1,0 +1,263 @@
+{
+ "note": "aggregates of real datasets; people with >= 14 days per signal",
+ "by_dataset": {
+  "lifesnaps": {
+   "female": {
+    "rhr": {
+     "people": 26,
+     "days": 1576,
+     "mean_of_person_means": 66.851,
+     "sd_between_people": 6.168,
+     "median_within_sd": 2.275,
+     "median_lag1_autocorr": 0.871
+    },
+    "sleep_min": {
+     "people": 23,
+     "days": 1282,
+     "mean_of_person_means": 400.012,
+     "sd_between_people": 34.97,
+     "median_within_sd": 89.888,
+     "median_lag1_autocorr": -0.036,
+     "median_7night_sd": 75.01
+    },
+    "steps": {
+     "people": 27,
+     "days": 1736,
+     "mean_of_person_means": 8782.726,
+     "sd_between_people": 3594.875,
+     "median_within_sd": 3997.572,
+     "median_lag1_autocorr": 0.119
+    },
+    "hrv_rmssd": {
+     "people": 15,
+     "days": 886,
+     "mean_of_person_means": 35.408,
+     "sd_between_people": 15.493,
+     "median_within_sd": 6.104,
+     "median_lag1_autocorr": 0.266
+    }
+   },
+   "male": {
+    "rhr": {
+     "people": 38,
+     "days": 2507,
+     "mean_of_person_means": 65.075,
+     "sd_between_people": 7.082,
+     "median_within_sd": 2.173,
+     "median_lag1_autocorr": 0.848
+    },
+    "sleep_min": {
+     "people": 33,
+     "days": 1933,
+     "mean_of_person_means": 387.278,
+     "sd_between_people": 52.908,
+     "median_within_sd": 82.616,
+     "median_lag1_autocorr": -0.065,
+     "median_7night_sd": 77.5
+    },
+    "steps": {
+     "people": 38,
+     "days": 2703,
+     "mean_of_person_means": 8579.148,
+     "sd_between_people": 2655.124,
+     "median_within_sd": 4274.551,
+     "median_lag1_autocorr": 0.136
+    },
+    "hrv_rmssd": {
+     "people": 22,
+     "days": 1293,
+     "mean_of_person_means": 44.417,
+     "sd_between_people": 18.872,
+     "median_within_sd": 8.492,
+     "median_lag1_autocorr": 0.209
+    }
+   }
+  },
+  "pmdata": {
+   "male": {
+    "rhr": {
+     "people": 11,
+     "days": 1433,
+     "mean_of_person_means": 57.375,
+     "sd_between_people": 6.334,
+     "median_within_sd": 2.088,
+     "median_lag1_autocorr": 0.864
+    },
+    "sleep_min": {
+     "people": 12,
+     "days": 1511,
+     "mean_of_person_means": 400.231,
+     "sd_between_people": 33.153,
+     "median_within_sd": 70.529,
+     "median_lag1_autocorr": -0.019,
+     "median_7night_sd": 58.6
+    },
+    "sleep_onset_h": {
+     "people": 12,
+     "days": 1511,
+     "mean_of_person_means": 0.429,
+     "sd_between_people": 1.909,
+     "median_within_sd": 1.456,
+     "median_lag1_autocorr": 0.167
+    },
+    "steps": {
+     "people": 13,
+     "days": 1795,
+     "mean_of_person_means": 11098.096,
+     "sd_between_people": 4445.265,
+     "median_within_sd": 4599.798,
+     "median_lag1_autocorr": 0.113
+    }
+   }
+  },
+  "ifh": {},
+  "openmhc_hourly": {
+   "female": {
+    "rhr": {
+     "people": 54,
+     "days": 66045,
+     "mean_of_person_means": 62.29,
+     "sd_between_people": 7.329,
+     "median_within_sd": 4.583,
+     "median_lag1_autocorr": 0.36
+    },
+    "sleep_min": {
+     "people": 43,
+     "days": 31497,
+     "mean_of_person_means": 511.225,
+     "sd_between_people": 54.604,
+     "median_within_sd": 92.243,
+     "median_lag1_autocorr": 0.103,
+     "median_7night_sd": 75.78
+    },
+    "sleep_onset_h": {
+     "people": 43,
+     "days": 31497,
+     "mean_of_person_means": -1.122,
+     "sd_between_people": 1.257,
+     "median_within_sd": 1.443,
+     "median_lag1_autocorr": 0.149
+    },
+    "steps": {
+     "people": 75,
+     "days": 57383,
+     "mean_of_person_means": 6589.456,
+     "sd_between_people": 2985.131,
+     "median_within_sd": 2704.39,
+     "median_lag1_autocorr": 0.228
+    },
+    "hrv_sdnn": {
+     "people": 53,
+     "days": 64760,
+     "mean_of_person_means": 32.126,
+     "sd_between_people": 11.332,
+     "median_within_sd": 8.331,
+     "median_lag1_autocorr": 0.201
+    }
+   },
+   "male": {
+    "rhr": {
+     "people": 111,
+     "days": 156462,
+     "mean_of_person_means": 60.354,
+     "sd_between_people": 7.984,
+     "median_within_sd": 4.846,
+     "median_lag1_autocorr": 0.482
+    },
+    "sleep_min": {
+     "people": 113,
+     "days": 80881,
+     "mean_of_person_means": 497.073,
+     "sd_between_people": 67.32,
+     "median_within_sd": 90.187,
+     "median_lag1_autocorr": 0.145,
+     "median_7night_sd": 75.21
+    },
+    "sleep_onset_h": {
+     "people": 113,
+     "days": 80881,
+     "mean_of_person_means": -1.004,
+     "sd_between_people": 1.25,
+     "median_within_sd": 1.392,
+     "median_lag1_autocorr": 0.141
+    },
+    "steps": {
+     "people": 188,
+     "days": 150116,
+     "mean_of_person_means": 6716.854,
+     "sd_between_people": 3153.717,
+     "median_within_sd": 3001.429,
+     "median_lag1_autocorr": 0.227
+    },
+    "hrv_sdnn": {
+     "people": 102,
+     "days": 142723,
+     "mean_of_person_means": 34.768,
+     "sd_between_people": 23.207,
+     "median_within_sd": 9.354,
+     "median_lag1_autocorr": 0.152
+    }
+   }
+  }
+ },
+ "openmhc_daily_watch": {
+  "female": {
+   "resp_rate": {
+    "people": 133,
+    "days": 50294,
+    "mean_of_person_means": 16.739,
+    "sd_between_people": 2.59,
+    "median_within_sd": 1.822,
+    "median_lag1_autocorr": 0.215,
+    "within_corr_with_rhr": 0.115
+   },
+   "walking_hr": {
+    "people": 289,
+    "days": 234664,
+    "mean_of_person_means": 102.197,
+    "sd_between_people": 12.424,
+    "median_within_sd": 11.234,
+    "median_lag1_autocorr": 0.162,
+    "within_corr_with_rhr": 0.254
+   },
+   "stand_time": {
+    "people": 284,
+    "days": 190935,
+    "mean_of_person_means": 1.535,
+    "sd_between_people": 0.639,
+    "median_within_sd": 0.771,
+    "median_lag1_autocorr": 0.238,
+    "within_corr_with_rhr": 0.06
+   }
+  },
+  "male": {
+   "resp_rate": {
+    "people": 390,
+    "days": 209481,
+    "mean_of_person_means": 16.162,
+    "sd_between_people": 2.695,
+    "median_within_sd": 1.53,
+    "median_lag1_autocorr": 0.26,
+    "within_corr_with_rhr": 0.12
+   },
+   "walking_hr": {
+    "people": 822,
+    "days": 799166,
+    "mean_of_person_means": 96.784,
+    "sd_between_people": 11.529,
+    "median_within_sd": 10.754,
+    "median_lag1_autocorr": 0.159,
+    "within_corr_with_rhr": 0.24
+   },
+   "stand_time": {
+    "people": 811,
+    "days": 564202,
+    "mean_of_person_means": 1.91,
+    "sd_between_people": 0.72,
+    "median_within_sd": 0.887,
+    "median_lag1_autocorr": 0.253,
+    "within_corr_with_rhr": 0.075
+   }
+  }
+ }
+}

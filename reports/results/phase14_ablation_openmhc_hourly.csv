@@ -1,0 +1,11 @@
+dataset,labels,target,model,people,test_days,base_rate,pp_auroc_median,ci95,p_vs_0.5,brier_skill_vs_own_rate,diff_vs_WC,diff_ci95,p_vs_WC
+openmhc_hourly,roll,harder day tomorrow,persistence,159,5998,0.212,0.569,"[0.541, 0.611]",0.0001,0.0845,0.0,"[-0.016, 0.013]",0.9496
+openmhc_hourly,roll,harder day tomorrow,W,159,5998,0.212,0.496,"[0.455, 0.535]",0.4417,-0.0757,-0.07,"[-0.111, 0.0]",0.0001
+openmhc_hourly,roll,harder day tomorrow,C,159,5998,0.212,0.582,"[0.538, 0.625]",0.0006,0.0869,0.0,"[0.0, 0.0]",0.3559
+openmhc_hourly,roll,harder day tomorrow,WC,159,5998,0.212,0.589,"[0.525, 0.627]",0.0005,0.0821,,,
+openmhc_hourly,roll,harder day tomorrow,SH,159,5998,0.212,0.513,"[0.458, 0.556]",0.6657,0.0758,-0.067,"[-0.083, -0.047]",0.0
+openmhc_hourly,fix,harder day tomorrow,persistence,296,8536,0.235,0.592,"[0.549, 0.628]",0.0,0.0813,-0.013,"[-0.03, 0.0]",0.1822
+openmhc_hourly,fix,harder day tomorrow,W,296,8536,0.235,0.518,"[0.482, 0.568]",0.3412,-0.1587,-0.062,"[-0.098, -0.021]",0.0
+openmhc_hourly,fix,harder day tomorrow,C,296,8536,0.235,0.602,"[0.562, 0.636]",0.0,0.0918,0.0,"[0.0, 0.0]",0.581
+openmhc_hourly,fix,harder day tomorrow,WC,296,8536,0.235,0.612,"[0.568, 0.642]",0.0,0.0903,,,
+openmhc_hourly,fix,harder day tomorrow,SH,296,8536,0.235,0.564,"[0.519, 0.6]",0.0008,0.1423,-0.034,"[-0.048, -0.0]",0.0

@@ -1,0 +1,23 @@
+comparison,feature,n_adhd,n_clinical_controls,median_adhd,median_clinical_controls,rank_biserial_r,p,p_bh,n_depression,n_controls,median_depression,median_controls
+HYPERAKTIV: ADHD vs clinical controls,mean_activity,45.0,40.0,232.5,213.071,0.108,0.3955,0.8872,,,,
+HYPERAKTIV: ADHD vs clinical controls,sd_activity,45.0,40.0,368.308,355.405,0.131,0.3009,0.8872,,,,
+HYPERAKTIV: ADHD vs clinical controls,share_zero_minutes,45.0,40.0,0.346,0.374,-0.116,0.3622,0.8872,,,,
+HYPERAKTIV: ADHD vs clinical controls,night_activity_00_06,45.0,40.0,44.359,46.578,0.019,0.8845,0.9333,,,,
+HYPERAKTIV: ADHD vs clinical controls,day_to_day_cv,45.0,40.0,0.294,0.332,-0.121,0.3394,0.8872,,,,
+HYPERAKTIV: ADHD vs clinical controls,IS,45.0,40.0,0.457,0.405,0.036,0.7815,0.9333,,,,
+HYPERAKTIV: ADHD vs clinical controls,IV,45.0,40.0,0.783,0.771,0.011,0.9333,0.9333,,,,
+HYPERAKTIV: ADHD vs clinical controls,RA,45.0,40.0,0.855,0.891,-0.082,0.5175,0.8872,,,,
+HYPERAKTIV: ADHD vs clinical controls,M10,45.0,40.0,338.761,343.525,0.096,0.4516,0.8872,,,,
+HYPERAKTIV: ADHD vs clinical controls,L5,45.0,40.0,31.763,21.804,0.169,0.1822,0.8872,,,,
+HYPERAKTIV: ADHD vs clinical controls,mean_hr,38.0,42.0,79.788,77.409,0.056,0.6681,0.9333,,,,
+HYPERAKTIV: ADHD vs clinical controls,rmssd,38.0,42.0,33.072,30.759,0.038,0.7762,0.9333,,,,
+Depresjon: depression vs controls,mean_activity,,,,,-0.321,0.045,0.1924,23.0,32.0,157.24,197.827
+Depresjon: depression vs controls,sd_activity,,,,,-0.38,0.0173,0.173,23.0,32.0,298.72,381.144
+Depresjon: depression vs controls,share_zero_minutes,,,,,0.277,0.0833,0.1924,23.0,32.0,0.437,0.381
+Depresjon: depression vs controls,night_activity_00_06,,,,,-0.003,0.9932,0.9932,23.0,32.0,41.526,33.487
+Depresjon: depression vs controls,day_to_day_cv,,,,,-0.28,0.0803,0.1924,23.0,32.0,0.518,0.602
+Depresjon: depression vs controls,IS,,,,,0.266,0.0962,0.1924,23.0,32.0,0.343,0.273
+Depresjon: depression vs controls,IV,,,,,0.149,0.3524,0.4405,23.0,32.0,0.776,0.745
+Depresjon: depression vs controls,RA,,,,,0.03,0.8578,0.9531,23.0,32.0,0.868,0.866
+Depresjon: depression vs controls,M10,,,,,-0.177,0.2711,0.4405,23.0,32.0,273.718,296.101
+Depresjon: depression vs controls,L5,,,,,-0.163,0.31,0.4405,23.0,32.0,16.884,21.554

@@ -1,0 +1,21 @@
+dataset,signal,people,level,between_sd,within_sd,icc,lag1,lag7,weekend_sd,missing,vs_real
+v1_6_random:female,rhr,2000,62.967,7.328,4.115,0.76,0.504,0.125,-0.003,0.1,within_sd ok; lag1 ok; between_sd ok; lag7 ok
+v1_6_random:female,hrv,2000,30.296,21.936,10.28,0.82,0.265,0.065,-0.009,0.144,within_sd ok; lag1 ok; between_sd ok; lag7 ok
+v1_6_random:female,sleep_min,2000,454.229,45.767,92.104,0.198,-0.013,0.064,0.207,0.411,within_sd ok; lag1 ok; between_sd ok; weekend_sd ok; lag7 ok
+v1_6_random:female,sleep_onset_h,2000,0.281,1.457,1.421,0.512,0.168,0.136,0.317,0.411,within_sd ok; lag1 ok; between_sd ok; weekend_sd ok; lag7 ok
+v1_6_random:female,sleep_eff,2000,93.792,3.334,3.358,0.496,0.025,0.012,-0.003,0.411,within_sd ok; lag1 ok; lag7 ok
+v1_6_random:female,steps,2000,10754.374,4275.07,4985.474,0.424,0.083,0.058,0.003,0.1,within_sd ok; lag1 ok; between_sd ok; lag7 ok
+v1_6_random:female,active_min,2000,90.241,31.822,51.553,0.276,0.044,0.028,0.003,0.1,
+v1_6_random:female,sedentary_min,2000,751.994,55.681,120.384,0.176,0.001,0.044,-0.159,0.1,
+v1_6_random:female,temp_night,1024,0.075,0.058,0.282,0.04,0.283,0.032,-0.003,0.406,within_sd ok; lag1 ok; lag7 OFF
+v1_6_random:female,badness,2000,-3.013,0.291,0.841,0.107,0.202,0.0,-0.087,0.411,lag1 ok; weekend_sd ok; missing ok; lag7 ok
+v1_6_random:male,rhr,1000,60.169,7.192,3.84,0.778,0.451,0.168,-0.028,0.111,within_sd ok; lag1 ok; between_sd ok; lag7 ok
+v1_6_random:male,hrv,1000,33.68,23.781,11.505,0.81,0.248,0.071,-0.011,0.156,within_sd ok; lag1 ok; between_sd ok; lag7 ok
+v1_6_random:male,sleep_min,1000,441.812,45.732,94.025,0.191,-0.01,0.073,0.18,0.417,within_sd ok; lag1 ok; between_sd ok; weekend_sd ok; lag7 ok
+v1_6_random:male,sleep_onset_h,1000,0.325,1.44,1.43,0.503,0.162,0.143,0.319,0.417,within_sd ok; lag1 ok; between_sd ok; weekend_sd ok; lag7 ok
+v1_6_random:male,sleep_eff,1000,93.516,3.376,3.401,0.496,0.02,0.019,-0.0,0.417,within_sd ok; lag1 ok; lag7 ok
+v1_6_random:male,steps,1000,10923.613,4248.274,5194.742,0.401,0.078,0.061,-0.019,0.111,within_sd ok; lag1 ok; between_sd ok; lag7 ok
+v1_6_random:male,active_min,1000,91.039,31.705,52.408,0.268,0.04,0.032,-0.008,0.111,
+v1_6_random:male,sedentary_min,1000,765.032,55.158,120.365,0.174,0.007,0.05,-0.154,0.111,
+v1_6_random:male,temp_night,502,0.015,0.033,0.268,0.015,0.229,0.048,0.005,0.394,within_sd ok; lag1 ok; lag7 ok
+v1_6_random:male,badness,1000,-2.977,0.297,0.849,0.109,0.162,0.01,-0.078,0.4,lag1 ok; weekend_sd ok; missing ok; lag7 ok

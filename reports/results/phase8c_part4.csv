@@ -1,0 +1,8 @@
+scenario,realized_rr_responders,variant,pp_auroc_responders,pp_auroc_nonresponders,brier_skill_responders,brier_skill_nonresponders,false_alarms_wk_luteal,false_alarms_wk_follicular,precision,p_vs_blind_responders
+"real: 35% respond, cycle SD 3.2",2.02,A cycle-blind,0.646,0.626,0.061,0.048,0.72,0.52,0.352,
+"real: 35% respond, cycle SD 3.2",2.02,B 2-bin phase (v1.3),0.656,0.625,0.067,0.047,0.7,0.53,0.357,0.0
+"real: 35% respond, cycle SD 3.2",2.02,C smooth cycle features,0.659,0.626,0.068,0.047,0.73,0.51,0.357,0.0
+"real: 35% respond, cycle SD 3.2",2.02,D personal cycle map,0.655,0.626,0.066,0.048,0.73,0.52,0.355,0.0
+"real: 35% respond, cycle SD 3.2",2.02,E smooth + personal map,0.664,0.626,0.071,0.047,0.75,0.52,0.356,0.0
+"real: 35% respond, cycle SD 3.2",2.02,"C* smooth, true phase",0.666,0.626,0.072,0.046,0.71,0.53,0.359,0.0
+"real: 35% respond, cycle SD 3.2",2.02,"E* smooth + map, true phase",0.669,0.624,0.076,0.046,0.73,0.54,0.359,0.0

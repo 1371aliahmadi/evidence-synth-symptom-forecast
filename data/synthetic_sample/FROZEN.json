@@ -1,0 +1,20 @@
+{
+ "label": "SYNTHETIC",
+ "version": "v1.7",
+ "frozen_on": "2026-12-10",
+ "seed": 20261209,
+ "decisions": "docs/DECISIONS.md (10 Dec), docs/STEP6_SUPPORT_EVIDENCE.md",
+ "checks": "tests/run_all.py checks 7-8",
+ "sha256": {
+  "bw/synth/generator_v1_7.py": "2967e35107d2de978c593c52a1d58f22bf17f7a406a7116abc34d7c6d6f67487",
+  "bw/synth/settings_v1_7.yaml": "051eabb16b2794ff32229ee7cf52d19245b823485c9bea064d530dbb7ba7dd1e",
+  "reports/results/step3e_femstate_sorebreasts.json": "6d1e66ca3c3e5d6113f051f0c3ae62191f3e07a40ae0a757d904ca3451c95cd3",
+  "reports/results/step3f_calibrate_v1_7.json": "31a5f9fc56bd854dfb9dcce4e663125fcb7bb7f587f213e895813c96dfc38bd1",
+  "data/synthetic/v1_7_fixed/persons.parquet": "be4dc22b664d4622b6cd73ae294031a8f4c545be21f0c6285062221cb805dee3",
+  "data/synthetic/v1_7_fixed/daily.parquet": "1a8409b387623d3f0c97d8b9bacf742d5677c741b4dc99c715484439ad457b9c",
+  "data/synthetic/v1_7_fixed/truth.parquet": "a9a1714ce83b44c869a04ac11a7cdc21c35297cf8435c35afbb4024ad339b699",
+  "data/synthetic/v1_7_random/persons.parquet": "14cbcb13bca7cae4ef688408750a55cffb294056d53e8a054bf5ac3cfd257b29",
+  "data/synthetic/v1_7_random/daily.parquet": "53fb8ac4b52f54f247e8e2f2dd4cbb978c3ce7b84629e969a6db3a37fcbee36e",
+  "data/synthetic/v1_7_random/truth.parquet": "608c6b2e4d18834c8aa0be43ed4d4768b5c54105ee965dadb88f019852a13eaf"
+ }
+}

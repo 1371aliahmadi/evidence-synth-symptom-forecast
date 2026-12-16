@@ -1,0 +1,4 @@
+stickiness (runs tested, share flagged with app rule p<0.02 and >=0.3 SD, share p<0.05, share p<0.02, share p<0.01)
+0 (500, 0.022, 0.054, 0.02, 0.014)
+0.5 (500, 0.026, 0.058, 0.024, 0.02)
+0.8 (500, 0.06, 0.076, 0.056, 0.05)

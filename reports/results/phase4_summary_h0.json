@@ -1,0 +1,97 @@
+{
+ "datasets": {
+  "pmdata": {
+   "persons": 16,
+   "days": 1678,
+   "features": [
+    "rhr_z",
+    "sleep_min_z",
+    "sleep_onset_h_z",
+    "sleep_eff_z",
+    "steps_z",
+    "active_min_z",
+    "sedentary_min_z",
+    "rhr_z_m3",
+    "sleep_min_z_m3",
+    "sleep_onset_h_z_m3",
+    "sleep_eff_z_m3",
+    "steps_z_m3",
+    "active_min_z_m3",
+    "sedentary_min_z_m3",
+    "onset_sd7",
+    "dow"
+   ]
+  },
+  "lifesnaps": {
+   "persons": 37,
+   "days": 1802,
+   "features": [
+    "rhr_z",
+    "hrv_z",
+    "sleep_min_z",
+    "sleep_eff_z",
+    "steps_z",
+    "active_min_z",
+    "sedentary_min_z",
+    "temp_night_z",
+    "rhr_z_m3",
+    "hrv_z_m3",
+    "sleep_min_z_m3",
+    "sleep_eff_z_m3",
+    "steps_z_m3",
+    "active_min_z_m3",
+    "sedentary_min_z_m3",
+    "temp_night_z_m3",
+    "onset_sd7",
+    "dow"
+   ]
+  },
+  "openmhc": {
+   "persons": 83,
+   "days": 2527,
+   "features": [
+    "rhr_z",
+    "hrv_z",
+    "rhr_z_m3",
+    "hrv_z_m3",
+    "onset_sd7",
+    "dow"
+   ]
+  }
+ },
+ "shap_top": {
+  "pmdata": {
+   "checkin_z": 3.8299,
+   "sleep_min_z": 0.2353,
+   "steps_z": 0.1982,
+   "active_min_z": 0.1958,
+   "sedentary_min_z_m3": 0.158,
+   "onset_sd7": 0.1448,
+   "sleep_onset_h_z": 0.1404,
+   "sleep_eff_z_m3": 0.1361,
+   "active_min_z_m3": 0.1131,
+   "steps_z_m3": 0.1084
+  },
+  "lifesnaps": {
+   "checkin_z": 5.3524,
+   "hrv_z_m3": 0.0998,
+   "sleep_min_z_m3": 0.094,
+   "steps_z_m3": 0.0692,
+   "hrv_z": 0.0659,
+   "sedentary_min_z_m3": 0.0629,
+   "rhr_z_m3": 0.0529,
+   "temp_night_z": 0.0507,
+   "steps_z": 0.0418,
+   "sleep_eff_z": 0.0403
+  },
+  "openmhc": {
+   "checkin_z": 4.1604,
+   "rhr_z_m3": 0.2056,
+   "hrv_z_m3": 0.1682,
+   "hrv_z": 0.16,
+   "rhr_z": 0.1522,
+   "dow": 0.0913,
+   "onset_sd7": 0.0
+  }
+ }
+}

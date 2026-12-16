@@ -1,0 +1,9 @@
+dataset,policy,model,share,draws,auroc,auroc_min,auroc_max,minus_full,brier_skill
+pmdata,full,C,1.0,1,0.61,0.61,0.61,0.0,0.094
+pmdata,full,WC,1.0,1,0.567,0.567,0.567,0.0,0.046
+pmdata,random 30%,C,0.301,5,0.555,0.517,0.581,-0.055,0.045
+pmdata,random 30%,WC,0.301,5,0.513,0.489,0.528,-0.054,-0.024
+pmdata,random 50%,C,0.503,5,0.597,0.534,0.632,-0.013,0.06
+pmdata,random 50%,WC,0.503,5,0.521,0.505,0.537,-0.046,-0.004
+pmdata,smart (watch changed),C,0.51,1,0.592,0.592,0.592,-0.018,0.061
+pmdata,smart (watch changed),WC,0.51,1,0.547,0.547,0.547,-0.02,-0.003

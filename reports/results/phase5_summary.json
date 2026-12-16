@@ -1,0 +1,49 @@
+{
+ "lifesnaps_rhythm": [
+  {
+   "signal": "temp_night",
+   "women": 16,
+   "men": 24,
+   "women_significant_21_35d": 0,
+   "men_significant_21_35d": 0,
+   "women_median_band_share": 0.0084,
+   "men_median_band_share": 0.0095,
+   "mannwhitney_women_greater_p": 0.6952
+  },
+  {
+   "signal": "temp_var",
+   "women": 16,
+   "men": 24,
+   "women_significant_21_35d": 0,
+   "men_significant_21_35d": 0,
+   "women_median_band_share": 0.006,
+   "men_median_band_share": 0.0098,
+   "mannwhitney_women_greater_p": 0.9915
+  },
+  {
+   "signal": "rhr",
+   "women": 20,
+   "men": 29,
+   "women_significant_21_35d": 2,
+   "men_significant_21_35d": 0,
+   "women_median_band_share": 0.0127,
+   "men_median_band_share": 0.0069,
+   "mannwhitney_women_greater_p": 0.0002
+  }
+ ],
+ "mpis_persons": 19,
+ "mpis_median_person_difference_menstrual_minus_not": {
+  "pain": 2.0,
+  "mood": 0.94,
+  "symptoms_count": 1.72
+ },
+ "cycle_lengths": {
+  "women": 581,
+  "cycles": 3144,
+  "mean": 30.3,
+  "median": 29.0,
+  "sd": 6.7,
+  "share_21_35": 0.886,
+  "median_within_woman_sd": 2.2
+ }
+}

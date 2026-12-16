@@ -1,0 +1,29 @@
+{
+ "dataset": "femstate",
+ "people": 62,
+ "labels": [
+  "headaches",
+  "cramps",
+  "sorebreasts",
+  "fatigue",
+  "sleepissue",
+  "moodswing",
+  "stress",
+  "foodcravings",
+  "indigestion",
+  "bloating",
+  "appetite",
+  "mood"
+ ],
+ "signals": [
+  "rhr",
+  "hrv",
+  "sleep_min",
+  "sleep_eff",
+  "steps",
+  "temp_night",
+  "fitbit_stress",
+  "sleep_sd7"
+ ],
+ "tests": 192
+}

@@ -1,0 +1,4 @@
+features,macro_f1,stress_recall,exercise_windows_called_stress,stress_windows_called_exercise
+A: heart rate only,0.522,0.785,0.397,0.215
+B: heart rate + motion (Apple Watch-like),0.654,0.86,0.126,0.14
+C: + EDA + skin temperature (E4 only),0.591,0.826,0.151,0.174

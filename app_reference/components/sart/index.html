@@ -1,0 +1,85 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Brain Weather tap test: an open, shortened version of the Sustained Attention to Response Task (SART,
+     Robertson et al. 1997, Neuropsychologia 35:747-758). Digits 1-9 appear one at a time (250 ms, then a mask
+     for 900 ms); respond to every digit except 3. Shortened to 9 practice + 72 scored trials (8 per digit, about
+     83 s). Our own implementation; not a validated or normed clinical test. Talks to Streamlit through the plain
+     component message protocol (no build step). -->
+<style>
+  body { margin:0; font-family: Arial, sans-serif; background:#f7f5f0; color:#18213b; }
+  #box { height:330px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:16px; }
+  #stim { font-size:96px; font-weight:700; height:120px; line-height:120px; }
+  button { font-size:22px; padding:14px 36px; border-radius:12px; border:2px solid #2f5fd0; background:#2f5fd0; color:#fff; cursor:pointer; }
+  #tap { width:260px; height:80px; background:#fff; color:#2f5fd0; }
+  p { margin:0; font-size:16px; max-width:620px; text-align:center; line-height:1.4; }
+  .small { font-size:13px; color:#4a5263; }
+</style></head>
+<body><div id="box">
+  <p id="msg"><b>Tap test (about 1.5 minutes).</b> Digits 1 to 9 appear one at a time. Tap the button (or press the space bar)
+  for every digit <b>except 3</b>. For 3, do nothing. Be fast and accurate. First 9 digits are practice.</p>
+  <div id="stim"></div>
+  <button id="start">Start</button>
+  <button id="tap" style="display:none">TAP</button>
+  <p class="small">Research version, shortened from the SART (Robertson et al. 1997). Not a diagnosis.</p>
+</div>
+<script>
+function send(type, data) { window.parent.postMessage(Object.assign({isStreamlitMessage: true, type: type}, data || {}), "*"); }
+send("streamlit:componentReady", {apiVersion: 1});
+send("streamlit:setFrameHeight", {height: 340});
+window.addEventListener("message", function (e) { /* render events carry no arguments we need */ });
+
+const STIM_MS = 250, MASK_MS = 900, SIZES = [48, 72, 94, 100, 120];
+function shuffle(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+let trials = [], idx = -1, onset = 0, responded = false, log = [];
+const stimEl = document.getElementById("stim"), tapBtn = document.getElementById("tap"), startBtn = document.getElementById("start"), msg = document.getElementById("msg");
+
+function respond() {
+  if (idx < 0 || idx >= trials.length || responded) return;
+  responded = true; log[idx].rt = performance.now() - onset;
+}
+tapBtn.addEventListener("pointerdown", function (e) { e.preventDefault(); respond(); });
+document.addEventListener("keydown", function (e) { if (e.code === "Space") { e.preventDefault(); respond(); } });
+
+function next() {
+  idx += 1;
+  if (idx >= trials.length) return finish();
+  responded = false;
+  const t = trials[idx];
+  log.push({digit: t.digit, practice: t.practice, rt: null});
+  stimEl.style.fontSize = SIZES[Math.floor(Math.random() * SIZES.length)] + "px";
+  stimEl.textContent = t.digit; onset = performance.now();
+  setTimeout(function () { stimEl.style.fontSize = "96px"; stimEl.textContent = "⊗"; }, STIM_MS);
+  setTimeout(next, STIM_MS + MASK_MS);
+}
+
+function finish() {
+  stimEl.textContent = ""; tapBtn.style.display = "none";
+  const s = log.filter(r => !r.practice);
+  const go = s.filter(r => r.digit !== 3), nogo = s.filter(r => r.digit === 3);
+  const hits = go.filter(r => r.rt !== null && r.rt >= 100).map(r => r.rt);
+  const mean = hits.reduce((a, b) => a + b, 0) / Math.max(hits.length, 1);
+  const sd = Math.sqrt(hits.reduce((a, b) => a + (b - mean) ** 2, 0) / Math.max(hits.length - 1, 1));
+  const res = {
+    version: "BW-SART-72 v1", finished_at: new Date().toISOString(),
+    go_trials: go.length, nogo_trials: nogo.length,
+    commission_errors: nogo.filter(r => r.rt !== null).length,
+    omission_errors: go.filter(r => r.rt === null).length,
+    anticipations: go.filter(r => r.rt !== null && r.rt < 100).length,
+    mean_rt_ms: Math.round(mean), rt_sd_ms: Math.round(sd),
+    rt_cv: hits.length ? Math.round(1000 * sd / mean) / 1000 : null
+  };
+  msg.innerHTML = "<b>Done.</b> Pressed on a 3: " + res.commission_errors + " of " + res.nogo_trials +
+    " · missed: " + res.omission_errors + " of " + res.go_trials + " · average speed " + res.mean_rt_ms + " ms.";
+  startBtn.textContent = "Do it again"; startBtn.style.display = "inline-block";
+  send("streamlit:setComponentValue", {value: res, dataType: "json"});
+}
+
+startBtn.addEventListener("click", function () {
+  const scored = []; for (let d = 1; d <= 9; d++) for (let k = 0; k < 8; k++) scored.push({digit: d, practice: false});
+  const practice = shuffle([1, 2, 3, 4, 5, 6, 7, 8, 9].map(d => ({digit: d, practice: true})));
+  trials = practice.concat(shuffle(scored)); idx = -1; log = [];
+  startBtn.style.display = "none"; tapBtn.style.display = "inline-block";
+  msg.textContent = "Tap for every digit except 3.";
+  setTimeout(next, 800);
+});
+</script></body></html>

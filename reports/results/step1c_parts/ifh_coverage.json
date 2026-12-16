@@ -1,0 +1,30 @@
+{
+ "dataset": "ifh",
+ "people": 24,
+ "labels": [
+  "lab_na",
+  "lab_pa",
+  "lab_upset",
+  "lab_nervous",
+  "lab_irritable",
+  "lab_attentive",
+  "lab_alert",
+  "lab_determined",
+  "badness"
+ ],
+ "signals": [
+  "rhr",
+  "hrv",
+  "sleep_min",
+  "sleep_onset_h",
+  "sleep_eff",
+  "steps",
+  "active_min",
+  "sedentary_min",
+  "temp_night",
+  "sleep_sd7",
+  "onset_sd7",
+  "onset_dev"
+ ],
+ "tests": 216
+}

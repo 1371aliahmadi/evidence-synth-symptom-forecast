@@ -1,0 +1,271 @@
+dataset,label,variant,horizon,inputs,model,people_A,people_both_outcomes,events,rows,status,auroc,auroc_rule,gain,gain_ci_low,gain_ci_high,p_boot,per_person_median,per_person_n,per_person_median_rule
+lifesnaps,lab_sad,q80_w28,now,watch,logistic,22,9,32,721,not testable,,,,,,,,,
+lifesnaps,lab_sad,q80_w28,now,watch,lightgbm,22,9,32,721,not testable,,,,,,,,,
+lifesnaps,lab_sad,q80_w28,now,checkin,logistic,22,9,32,721,not testable,,,,,,,,,
+lifesnaps,lab_sad,q80_w28,now,checkin,lightgbm,22,9,32,721,not testable,,,,,,,,,
+lifesnaps,lab_sad,q80_w28,now,both,logistic,22,9,32,721,not testable,,,,,,,,,
+lifesnaps,lab_sad,q80_w28,now,both,lightgbm,22,9,32,721,not testable,,,,,,,,,
+lifesnaps,lab_sad,q80_w28,+1,watch,logistic,22,9,32,721,not testable,,,,,,,,,
+lifesnaps,lab_sad,q80_w28,+1,watch,lightgbm,22,9,32,721,not testable,,,,,,,,,
+lifesnaps,lab_sad,q80_w28,+1,checkin,logistic,22,9,32,721,not testable,,,,,,,,,
+lifesnaps,lab_sad,q80_w28,+1,checkin,lightgbm,22,9,32,721,not testable,,,,,,,,,
+lifesnaps,lab_sad,q80_w28,+1,both,logistic,22,9,32,721,not testable,,,,,,,,,
+lifesnaps,lab_sad,q80_w28,+1,both,lightgbm,22,9,32,721,not testable,,,,,,,,,
+lifesnaps,lab_sad,q80_w28,+2,watch,logistic,22,9,32,721,not testable,,,,,,,,,
+lifesnaps,lab_sad,q80_w28,+2,watch,lightgbm,22,9,32,721,not testable,,,,,,,,,
+lifesnaps,lab_sad,q80_w28,+2,checkin,logistic,22,9,32,721,not testable,,,,,,,,,
+lifesnaps,lab_sad,q80_w28,+2,checkin,lightgbm,22,9,32,721,not testable,,,,,,,,,
+lifesnaps,lab_sad,q80_w28,+2,both,logistic,22,9,32,721,not testable,,,,,,,,,
+lifesnaps,lab_sad,q80_w28,+2,both,lightgbm,22,9,32,721,not testable,,,,,,,,,
+lifesnaps,lab_sad,q80_w28,+3,watch,logistic,22,9,32,721,not testable,,,,,,,,,
+lifesnaps,lab_sad,q80_w28,+3,watch,lightgbm,22,9,32,721,not testable,,,,,,,,,
+lifesnaps,lab_sad,q80_w28,+3,checkin,logistic,22,9,32,721,not testable,,,,,,,,,
+lifesnaps,lab_sad,q80_w28,+3,checkin,lightgbm,22,9,32,721,not testable,,,,,,,,,
+lifesnaps,lab_sad,q80_w28,+3,both,logistic,22,9,32,721,not testable,,,,,,,,,
+lifesnaps,lab_sad,q80_w28,+3,both,lightgbm,22,9,32,721,not testable,,,,,,,,,
+lifesnaps,lab_sad,q80_w28,any3,watch,logistic,21,9,74,735,ok,0.4456,0.551,-0.1054,-0.2866,0.1038,0.8106,0.5217,9.0,0.4535
+lifesnaps,lab_sad,q80_w28,any3,watch,lightgbm,21,9,74,735,ok,0.5794,0.551,0.0284,-0.0959,0.2065,0.3355,0.5399,9.0,0.4535
+lifesnaps,lab_sad,q80_w28,any3,checkin,logistic,21,9,74,735,ok,0.5212,0.551,-0.0298,-0.1524,0.1117,0.6047,0.5152,9.0,0.4535
+lifesnaps,lab_sad,q80_w28,any3,checkin,lightgbm,21,9,74,735,ok,0.5162,0.551,-0.0348,-0.1792,0.1327,0.6512,0.4733,9.0,0.4535
+lifesnaps,lab_sad,q80_w28,any3,both,logistic,21,9,74,735,ok,0.5196,0.551,-0.0314,-0.1947,0.1697,0.5947,0.5133,9.0,0.4535
+lifesnaps,lab_sad,q80_w28,any3,both,lightgbm,21,9,74,735,ok,0.5866,0.551,0.0357,-0.0736,0.2003,0.2957,0.4348,9.0,0.4535
+lifesnaps,lab_tense_anxious,q80_w28,now,watch,logistic,22,18,118,721,ok,0.4872,0.5878,-0.1006,-0.2317,0.0126,0.9502,0.4856,16.0,0.5468
+lifesnaps,lab_tense_anxious,q80_w28,now,watch,lightgbm,22,18,118,721,ok,0.477,0.5878,-0.1108,-0.2294,-0.0061,0.9767,0.4792,16.0,0.5468
+lifesnaps,lab_tense_anxious,q80_w28,now,checkin,logistic,22,18,118,721,ok,0.6154,0.5878,0.0276,-0.0188,0.0768,0.1296,0.6042,16.0,0.5468
+lifesnaps,lab_tense_anxious,q80_w28,now,checkin,lightgbm,22,18,118,721,ok,0.6998,0.5878,0.1121,0.0421,0.1901,0.0066,0.6667,16.0,0.5468
+lifesnaps,lab_tense_anxious,q80_w28,now,both,logistic,22,18,118,721,ok,0.5799,0.5878,-0.0079,-0.102,0.077,0.5183,0.6264,16.0,0.5468
+lifesnaps,lab_tense_anxious,q80_w28,now,both,lightgbm,22,18,118,721,ok,0.6886,0.5878,0.1008,0.0092,0.1832,0.0199,0.6654,16.0,0.5468
+lifesnaps,lab_tense_anxious,q80_w28,+1,watch,logistic,22,18,118,721,ok,0.4516,0.5878,-0.1361,-0.2641,-0.0209,0.9934,0.5415,16.0,0.5468
+lifesnaps,lab_tense_anxious,q80_w28,+1,watch,lightgbm,22,18,118,721,ok,0.4741,0.5878,-0.1136,-0.2414,-0.0085,0.9867,0.4796,16.0,0.5468
+lifesnaps,lab_tense_anxious,q80_w28,+1,checkin,logistic,22,18,118,721,ok,0.6154,0.5878,0.0276,-0.0187,0.0768,0.1296,0.6042,16.0,0.5468
+lifesnaps,lab_tense_anxious,q80_w28,+1,checkin,lightgbm,22,18,118,721,ok,0.6998,0.5878,0.1121,0.0422,0.1901,0.0066,0.6667,16.0,0.5468
+lifesnaps,lab_tense_anxious,q80_w28,+1,both,logistic,22,18,118,721,ok,0.5492,0.5878,-0.0386,-0.1463,0.0561,0.7143,0.6297,16.0,0.5468
+lifesnaps,lab_tense_anxious,q80_w28,+1,both,lightgbm,22,18,118,721,ok,0.672,0.5878,0.0842,-0.0293,0.1791,0.0797,0.6471,16.0,0.5468
+lifesnaps,lab_tense_anxious,q80_w28,+2,watch,logistic,22,18,118,721,ok,0.4891,0.554,-0.0649,-0.1702,0.0495,0.8605,0.5242,16.0,0.4988
+lifesnaps,lab_tense_anxious,q80_w28,+2,watch,lightgbm,22,18,118,721,ok,0.45,0.554,-0.104,-0.1841,-0.0075,0.9801,0.4347,16.0,0.4988
+lifesnaps,lab_tense_anxious,q80_w28,+2,checkin,logistic,22,18,118,721,ok,0.5603,0.554,0.0063,-0.0546,0.0826,0.4086,0.5365,16.0,0.4988
+lifesnaps,lab_tense_anxious,q80_w28,+2,checkin,lightgbm,22,18,118,721,ok,0.6617,0.554,0.1077,0.0303,0.1855,0.0066,0.6188,16.0,0.4988
+lifesnaps,lab_tense_anxious,q80_w28,+2,both,logistic,22,18,118,721,ok,0.5069,0.554,-0.0471,-0.1327,0.0489,0.8306,0.4951,16.0,0.4988
+lifesnaps,lab_tense_anxious,q80_w28,+2,both,lightgbm,22,18,118,721,ok,0.6384,0.554,0.0844,0.0012,0.1658,0.0266,0.6279,16.0,0.4988
+lifesnaps,lab_tense_anxious,q80_w28,+3,watch,logistic,22,18,118,721,ok,0.4879,0.5145,-0.0267,-0.1119,0.0676,0.6877,0.5088,16.0,0.4721
+lifesnaps,lab_tense_anxious,q80_w28,+3,watch,lightgbm,22,18,118,721,ok,0.5559,0.5145,0.0413,-0.0345,0.1288,0.1728,0.5724,16.0,0.4721
+lifesnaps,lab_tense_anxious,q80_w28,+3,checkin,logistic,22,18,118,721,ok,0.5662,0.5145,0.0517,-0.0123,0.1126,0.0797,0.5491,16.0,0.4721
+lifesnaps,lab_tense_anxious,q80_w28,+3,checkin,lightgbm,22,18,118,721,ok,0.5773,0.5145,0.0627,-0.0285,0.1561,0.103,0.536,16.0,0.4721
+lifesnaps,lab_tense_anxious,q80_w28,+3,both,logistic,22,18,118,721,ok,0.5249,0.5145,0.0104,-0.0526,0.0902,0.3721,0.527,16.0,0.4721
+lifesnaps,lab_tense_anxious,q80_w28,+3,both,lightgbm,22,18,118,721,ok,0.6414,0.5145,0.1268,0.0263,0.206,0.0033,0.625,16.0,0.4721
+lifesnaps,lab_tense_anxious,q80_w28,any3,watch,logistic,21,17,234,735,ok,0.4707,0.5492,-0.0785,-0.1605,0.0381,0.9037,0.5019,16.0,0.5436
+lifesnaps,lab_tense_anxious,q80_w28,any3,watch,lightgbm,21,17,234,735,ok,0.4812,0.5492,-0.068,-0.1463,0.0236,0.9369,0.4738,16.0,0.5436
+lifesnaps,lab_tense_anxious,q80_w28,any3,checkin,logistic,21,17,234,735,ok,0.5825,0.5492,0.0333,-0.0263,0.1025,0.1462,0.559,16.0,0.5436
+lifesnaps,lab_tense_anxious,q80_w28,any3,checkin,lightgbm,21,17,234,735,ok,0.6771,0.5492,0.1279,0.0614,0.1864,0.0033,0.6493,16.0,0.5436
+lifesnaps,lab_tense_anxious,q80_w28,any3,both,logistic,21,17,234,735,ok,0.5029,0.5492,-0.0463,-0.1293,0.0593,0.8306,0.5589,16.0,0.5436
+lifesnaps,lab_tense_anxious,q80_w28,any3,both,lightgbm,21,17,234,735,ok,0.6404,0.5492,0.0911,0.0305,0.155,0.0033,0.6264,16.0,0.5436
+lifesnaps,lab_tired,q80_w28,now,watch,logistic,22,19,169,721,ok,0.428,0.4974,-0.0694,-0.1728,0.0191,0.9236,0.524,16.0,0.4942
+lifesnaps,lab_tired,q80_w28,now,watch,lightgbm,22,19,169,721,ok,0.48,0.4974,-0.0174,-0.1004,0.0587,0.6777,0.5077,16.0,0.4942
+lifesnaps,lab_tired,q80_w28,now,checkin,logistic,22,19,169,721,ok,0.5014,0.4974,0.004,-0.0563,0.0606,0.4518,0.5625,16.0,0.4942
+lifesnaps,lab_tired,q80_w28,now,checkin,lightgbm,22,19,169,721,ok,0.5307,0.4974,0.0333,-0.031,0.1281,0.1694,0.5057,16.0,0.4942
+lifesnaps,lab_tired,q80_w28,now,both,logistic,22,19,169,721,ok,0.4569,0.4974,-0.0405,-0.136,0.0392,0.8272,0.5184,16.0,0.4942
+lifesnaps,lab_tired,q80_w28,now,both,lightgbm,22,19,169,721,ok,0.5331,0.4974,0.0357,-0.0496,0.1262,0.1694,0.4982,16.0,0.4942
+lifesnaps,lab_tired,q80_w28,+1,watch,logistic,22,19,169,721,ok,0.4436,0.4972,-0.0536,-0.1529,0.0346,0.8538,0.4973,16.0,0.4942
+lifesnaps,lab_tired,q80_w28,+1,watch,lightgbm,22,19,169,721,ok,0.488,0.4972,-0.0092,-0.0894,0.0648,0.5681,0.5195,16.0,0.4942
+lifesnaps,lab_tired,q80_w28,+1,checkin,logistic,22,19,169,721,ok,0.5014,0.4972,0.0042,-0.0557,0.0607,0.4485,0.5625,16.0,0.4942
+lifesnaps,lab_tired,q80_w28,+1,checkin,lightgbm,22,19,169,721,ok,0.5307,0.4972,0.0335,-0.0307,0.1281,0.1694,0.5057,16.0,0.4942
+lifesnaps,lab_tired,q80_w28,+1,both,logistic,22,19,169,721,ok,0.4763,0.4972,-0.0209,-0.106,0.0506,0.6844,0.5324,16.0,0.4942
+lifesnaps,lab_tired,q80_w28,+1,both,lightgbm,22,19,169,721,ok,0.5135,0.4972,0.0163,-0.057,0.1007,0.3322,0.4967,16.0,0.4942
+lifesnaps,lab_tired,q80_w28,+2,watch,logistic,22,19,169,721,ok,0.3906,0.5108,-0.1202,-0.2226,-0.0297,0.9967,0.4373,16.0,0.4992
+lifesnaps,lab_tired,q80_w28,+2,watch,lightgbm,22,19,169,721,ok,0.4302,0.5108,-0.0806,-0.1807,0.0088,0.9635,0.4449,16.0,0.4992
+lifesnaps,lab_tired,q80_w28,+2,checkin,logistic,22,19,169,721,ok,0.5187,0.5108,0.0079,-0.0548,0.0806,0.4086,0.5732,16.0,0.4992
+lifesnaps,lab_tired,q80_w28,+2,checkin,lightgbm,22,19,169,721,ok,0.5296,0.5108,0.0188,-0.06,0.0897,0.2392,0.5617,16.0,0.4992
+lifesnaps,lab_tired,q80_w28,+2,both,logistic,22,19,169,721,ok,0.4394,0.5108,-0.0714,-0.1673,0.0241,0.9169,0.4714,16.0,0.4992
+lifesnaps,lab_tired,q80_w28,+2,both,lightgbm,22,19,169,721,ok,0.5238,0.5108,0.013,-0.0721,0.0726,0.3555,0.5776,16.0,0.4992
+lifesnaps,lab_tired,q80_w28,+3,watch,logistic,22,19,169,721,ok,0.3845,0.4549,-0.0704,-0.1691,0.0298,0.9003,0.3989,16.0,0.4864
+lifesnaps,lab_tired,q80_w28,+3,watch,lightgbm,22,19,169,721,ok,0.4655,0.4549,0.0106,-0.0447,0.0548,0.402,0.4003,16.0,0.4864
+lifesnaps,lab_tired,q80_w28,+3,checkin,logistic,22,19,169,721,ok,0.51,0.4549,0.0552,-0.054,0.1408,0.103,0.5493,16.0,0.4864
+lifesnaps,lab_tired,q80_w28,+3,checkin,lightgbm,22,19,169,721,ok,0.5394,0.4549,0.0845,0.0008,0.1731,0.0266,0.5804,16.0,0.4864
+lifesnaps,lab_tired,q80_w28,+3,both,logistic,22,19,169,721,ok,0.4328,0.4549,-0.0221,-0.1477,0.0855,0.6246,0.5121,16.0,0.4864
+lifesnaps,lab_tired,q80_w28,+3,both,lightgbm,22,19,169,721,ok,0.5243,0.4549,0.0694,-0.0224,0.1703,0.0797,0.512,16.0,0.4864
+lifesnaps,lab_tired,q80_w28,any3,watch,logistic,21,18,342,735,ok,0.3657,0.4935,-0.1278,-0.2312,-0.0261,0.9934,0.453,15.0,0.5065
+lifesnaps,lab_tired,q80_w28,any3,watch,lightgbm,21,18,342,735,ok,0.4141,0.4935,-0.0794,-0.1451,-0.0123,0.9934,0.4774,15.0,0.5065
+lifesnaps,lab_tired,q80_w28,any3,checkin,logistic,21,18,342,735,ok,0.4927,0.4935,-0.0008,-0.079,0.0877,0.5017,0.5266,15.0,0.5065
+lifesnaps,lab_tired,q80_w28,any3,checkin,lightgbm,21,18,342,735,ok,0.6788,0.4935,0.1853,0.0429,0.3033,0.01,0.5375,15.0,0.5065
+lifesnaps,lab_tired,q80_w28,any3,both,logistic,21,18,342,735,ok,0.3973,0.4935,-0.0962,-0.1993,-0.0086,0.9867,0.5297,15.0,0.5065
+lifesnaps,lab_tired,q80_w28,any3,both,lightgbm,21,18,342,735,ok,0.5983,0.4935,0.1048,-0.0392,0.2429,0.0864,0.4848,15.0,0.5065
+lifesnaps,lab_happy,q80_w28,now,watch,logistic,22,8,66,721,ok,0.3772,0.618,-0.2408,-0.4108,-0.0933,0.9934,0.3767,8.0,0.6311
+lifesnaps,lab_happy,q80_w28,now,watch,lightgbm,22,8,66,721,ok,0.414,0.618,-0.204,-0.3778,-0.0211,0.9934,0.5051,8.0,0.6311
+lifesnaps,lab_happy,q80_w28,now,checkin,logistic,22,8,66,721,ok,0.4971,0.618,-0.1209,-0.1951,-0.0449,0.9967,0.557,8.0,0.6311
+lifesnaps,lab_happy,q80_w28,now,checkin,lightgbm,22,8,66,721,ok,0.8864,0.618,0.2684,0.1826,0.3856,0.0033,0.9095,8.0,0.6311
+lifesnaps,lab_happy,q80_w28,now,both,logistic,22,8,66,721,ok,0.4399,0.618,-0.1781,-0.331,-0.047,0.9934,0.4887,8.0,0.6311
+lifesnaps,lab_happy,q80_w28,now,both,lightgbm,22,8,66,721,ok,0.8827,0.618,0.2647,0.1979,0.3617,0.0033,0.8808,8.0,0.6311
+lifesnaps,lab_happy,q80_w28,+1,watch,logistic,22,8,66,721,ok,0.3696,0.618,-0.2484,-0.4432,-0.1026,0.9934,0.2876,8.0,0.6311
+lifesnaps,lab_happy,q80_w28,+1,watch,lightgbm,22,8,66,721,ok,0.4075,0.618,-0.2105,-0.413,-0.0505,0.9934,0.4264,8.0,0.6311
+lifesnaps,lab_happy,q80_w28,+1,checkin,logistic,22,8,66,721,ok,0.4971,0.618,-0.1209,-0.1951,-0.0449,0.9967,0.557,8.0,0.6311
+lifesnaps,lab_happy,q80_w28,+1,checkin,lightgbm,22,8,66,721,ok,0.8864,0.618,0.2684,0.1826,0.3856,0.0033,0.9095,8.0,0.6311
+lifesnaps,lab_happy,q80_w28,+1,both,logistic,22,8,66,721,ok,0.4285,0.618,-0.1895,-0.3511,-0.0597,0.9934,0.4006,8.0,0.6311
+lifesnaps,lab_happy,q80_w28,+1,both,lightgbm,22,8,66,721,ok,0.8848,0.618,0.2668,0.1985,0.3701,0.0033,0.9163,8.0,0.6311
+lifesnaps,lab_happy,q80_w28,+2,watch,logistic,22,8,66,721,ok,0.4025,0.568,-0.1655,-0.3852,-0.0113,0.99,0.4262,8.0,0.6009
+lifesnaps,lab_happy,q80_w28,+2,watch,lightgbm,22,8,66,721,ok,0.3838,0.568,-0.1843,-0.4287,-0.0373,0.9967,0.3933,8.0,0.6009
+lifesnaps,lab_happy,q80_w28,+2,checkin,logistic,22,8,66,721,ok,0.5358,0.568,-0.0322,-0.1955,0.0877,0.6545,0.5086,8.0,0.6009
+lifesnaps,lab_happy,q80_w28,+2,checkin,lightgbm,22,8,66,721,ok,0.8872,0.568,0.3191,0.2078,0.4357,0.0033,0.8592,8.0,0.6009
+lifesnaps,lab_happy,q80_w28,+2,both,logistic,22,8,66,721,ok,0.4912,0.568,-0.0768,-0.267,0.0672,0.8073,0.5158,8.0,0.6009
+lifesnaps,lab_happy,q80_w28,+2,both,lightgbm,22,8,66,721,ok,0.8508,0.568,0.2828,0.1632,0.4142,0.0033,0.8157,8.0,0.6009
+lifesnaps,lab_happy,q80_w28,+3,watch,logistic,22,8,66,721,ok,0.4064,0.5286,-0.1222,-0.2723,0.0556,0.9236,0.4468,8.0,0.5381
+lifesnaps,lab_happy,q80_w28,+3,watch,lightgbm,22,8,66,721,ok,0.3816,0.5286,-0.147,-0.275,0.0185,0.9635,0.4197,8.0,0.5381
+lifesnaps,lab_happy,q80_w28,+3,checkin,logistic,22,8,66,721,ok,0.5111,0.5286,-0.0175,-0.1132,0.0711,0.6146,0.5688,8.0,0.5381
+lifesnaps,lab_happy,q80_w28,+3,checkin,lightgbm,22,8,66,721,ok,0.856,0.5286,0.3275,0.2671,0.426,0.0033,0.8004,8.0,0.5381
+lifesnaps,lab_happy,q80_w28,+3,both,logistic,22,8,66,721,ok,0.4621,0.5286,-0.0665,-0.199,0.0772,0.8173,0.4718,8.0,0.5381
+lifesnaps,lab_happy,q80_w28,+3,both,lightgbm,22,8,66,721,ok,0.7651,0.5286,0.2365,0.1201,0.3718,0.0033,0.7841,8.0,0.5381
+lifesnaps,lab_happy,q80_w28,any3,watch,logistic,21,8,115,735,ok,0.3366,0.5759,-0.2393,-0.3856,-0.0915,1.0,0.3245,8.0,0.6176
+lifesnaps,lab_happy,q80_w28,any3,watch,lightgbm,21,8,115,735,ok,0.4219,0.5759,-0.154,-0.356,0.0199,0.9535,0.4208,8.0,0.6176
+lifesnaps,lab_happy,q80_w28,any3,checkin,logistic,21,8,115,735,ok,0.4656,0.5759,-0.1102,-0.2348,-0.0232,0.99,0.5219,8.0,0.6176
+lifesnaps,lab_happy,q80_w28,any3,checkin,lightgbm,21,8,115,735,ok,0.9416,0.5759,0.3658,0.2889,0.4306,0.0033,0.9287,8.0,0.6176
+lifesnaps,lab_happy,q80_w28,any3,both,logistic,21,8,115,735,ok,0.3857,0.5759,-0.1901,-0.3312,-0.0724,1.0,0.3393,8.0,0.6176
+lifesnaps,lab_happy,q80_w28,any3,both,lightgbm,21,8,115,735,ok,0.9196,0.5759,0.3437,0.2591,0.419,0.0033,0.9297,8.0,0.6176
+lifesnaps,lab_rested_relaxed,q80_w28,now,watch,logistic,22,13,104,721,ok,0.467,0.5094,-0.0423,-0.1791,0.0855,0.711,0.5714,11.0,0.4675
+lifesnaps,lab_rested_relaxed,q80_w28,now,watch,lightgbm,22,13,104,721,ok,0.4952,0.5094,-0.0142,-0.1544,0.1243,0.5515,0.575,11.0,0.4675
+lifesnaps,lab_rested_relaxed,q80_w28,now,checkin,logistic,22,13,104,721,ok,0.4296,0.5094,-0.0798,-0.1875,0.0268,0.9236,0.5917,11.0,0.4675
+lifesnaps,lab_rested_relaxed,q80_w28,now,checkin,lightgbm,22,13,104,721,ok,0.7703,0.5094,0.2609,0.1466,0.3909,0.0033,0.7265,11.0,0.4675
+lifesnaps,lab_rested_relaxed,q80_w28,now,both,logistic,22,13,104,721,ok,0.4735,0.5094,-0.0359,-0.1723,0.0802,0.7043,0.6116,11.0,0.4675
+lifesnaps,lab_rested_relaxed,q80_w28,now,both,lightgbm,22,13,104,721,ok,0.8126,0.5094,0.3032,0.1941,0.4076,0.0033,0.7986,11.0,0.4675
+lifesnaps,lab_rested_relaxed,q80_w28,+1,watch,logistic,22,13,104,721,ok,0.4682,0.5098,-0.0416,-0.1694,0.0725,0.6844,0.525,11.0,0.4675
+lifesnaps,lab_rested_relaxed,q80_w28,+1,watch,lightgbm,22,13,104,721,ok,0.4507,0.5098,-0.0591,-0.1915,0.0772,0.7874,0.5583,11.0,0.4675
+lifesnaps,lab_rested_relaxed,q80_w28,+1,checkin,logistic,22,13,104,721,ok,0.4296,0.5098,-0.0802,-0.1878,0.0261,0.9236,0.5917,11.0,0.4675
+lifesnaps,lab_rested_relaxed,q80_w28,+1,checkin,lightgbm,22,13,104,721,ok,0.7703,0.5098,0.2604,0.1466,0.3902,0.0033,0.7265,11.0,0.4675
+lifesnaps,lab_rested_relaxed,q80_w28,+1,both,logistic,22,13,104,721,ok,0.4782,0.5098,-0.0316,-0.1789,0.0884,0.6478,0.5132,11.0,0.4675
+lifesnaps,lab_rested_relaxed,q80_w28,+1,both,lightgbm,22,13,104,721,ok,0.8124,0.5098,0.3026,0.1909,0.4083,0.0033,0.8333,11.0,0.4675
+lifesnaps,lab_rested_relaxed,q80_w28,+2,watch,logistic,22,13,104,721,ok,0.48,0.5345,-0.0545,-0.1662,0.0644,0.814,0.5662,11.0,0.4375
+lifesnaps,lab_rested_relaxed,q80_w28,+2,watch,lightgbm,22,13,104,721,ok,0.408,0.5345,-0.1265,-0.2428,-0.0034,0.9767,0.5145,11.0,0.4375
+lifesnaps,lab_rested_relaxed,q80_w28,+2,checkin,logistic,22,13,104,721,ok,0.4135,0.5345,-0.121,-0.2325,0.0002,0.9734,0.5583,11.0,0.4375
+lifesnaps,lab_rested_relaxed,q80_w28,+2,checkin,lightgbm,22,13,104,721,ok,0.7905,0.5345,0.256,0.1334,0.375,0.0033,0.5415,11.0,0.4375
+lifesnaps,lab_rested_relaxed,q80_w28,+2,both,logistic,22,13,104,721,ok,0.4918,0.5345,-0.0427,-0.1565,0.0704,0.7774,0.5809,11.0,0.4375
+lifesnaps,lab_rested_relaxed,q80_w28,+2,both,lightgbm,22,13,104,721,ok,0.793,0.5345,0.2585,0.1422,0.3691,0.0033,0.7361,11.0,0.4375
+lifesnaps,lab_rested_relaxed,q80_w28,+3,watch,logistic,22,13,104,721,ok,0.4366,0.4973,-0.0608,-0.1512,0.0477,0.9037,0.5268,11.0,0.4756
+lifesnaps,lab_rested_relaxed,q80_w28,+3,watch,lightgbm,22,13,104,721,ok,0.3893,0.4973,-0.108,-0.2033,0.0088,0.9668,0.433,11.0,0.4756
+lifesnaps,lab_rested_relaxed,q80_w28,+3,checkin,logistic,22,13,104,721,ok,0.3762,0.4973,-0.1211,-0.2585,0.0287,0.9435,0.5176,11.0,0.4756
+lifesnaps,lab_rested_relaxed,q80_w28,+3,checkin,lightgbm,22,13,104,721,ok,0.78,0.4973,0.2827,0.1748,0.3843,0.0033,0.5333,11.0,0.4756
+lifesnaps,lab_rested_relaxed,q80_w28,+3,both,logistic,22,13,104,721,ok,0.4665,0.4973,-0.0308,-0.1345,0.0762,0.7508,0.5487,11.0,0.4756
+lifesnaps,lab_rested_relaxed,q80_w28,+3,both,lightgbm,22,13,104,721,ok,0.7456,0.4973,0.2483,0.1163,0.3602,0.0033,0.6,11.0,0.4756
+lifesnaps,lab_rested_relaxed,q80_w28,any3,watch,logistic,21,11,188,735,ok,0.4535,0.492,-0.0385,-0.1556,0.0883,0.6877,0.6032,10.0,0.5137
+lifesnaps,lab_rested_relaxed,q80_w28,any3,watch,lightgbm,21,11,188,735,ok,0.4398,0.492,-0.0522,-0.1742,0.0866,0.7575,0.5,10.0,0.5137
+lifesnaps,lab_rested_relaxed,q80_w28,any3,checkin,logistic,21,11,188,735,ok,0.4592,0.492,-0.0328,-0.1563,0.0793,0.6478,0.5545,10.0,0.5137
+lifesnaps,lab_rested_relaxed,q80_w28,any3,checkin,lightgbm,21,11,188,735,ok,0.9091,0.492,0.4171,0.2981,0.4893,0.0033,0.6652,10.0,0.5137
+lifesnaps,lab_rested_relaxed,q80_w28,any3,both,logistic,21,11,188,735,ok,0.4692,0.492,-0.0228,-0.1298,0.0904,0.608,0.5608,10.0,0.5137
+lifesnaps,lab_rested_relaxed,q80_w28,any3,both,lightgbm,21,11,188,735,ok,0.9124,0.492,0.4205,0.3189,0.4892,0.0033,0.6725,10.0,0.5137
+lifesnaps,lab_alert,q80_w28,now,watch,logistic,22,4,11,721,not testable,,,,,,,,,
+lifesnaps,lab_alert,q80_w28,now,watch,lightgbm,22,4,11,721,not testable,,,,,,,,,
+lifesnaps,lab_alert,q80_w28,now,checkin,logistic,22,4,11,721,not testable,,,,,,,,,
+lifesnaps,lab_alert,q80_w28,now,checkin,lightgbm,22,4,11,721,not testable,,,,,,,,,
+lifesnaps,lab_alert,q80_w28,now,both,logistic,22,4,11,721,not testable,,,,,,,,,
+lifesnaps,lab_alert,q80_w28,now,both,lightgbm,22,4,11,721,not testable,,,,,,,,,
+lifesnaps,lab_alert,q80_w28,+1,watch,logistic,22,4,11,721,not testable,,,,,,,,,
+lifesnaps,lab_alert,q80_w28,+1,watch,lightgbm,22,4,11,721,not testable,,,,,,,,,
+lifesnaps,lab_alert,q80_w28,+1,checkin,logistic,22,4,11,721,not testable,,,,,,,,,
+lifesnaps,lab_alert,q80_w28,+1,checkin,lightgbm,22,4,11,721,not testable,,,,,,,,,
+lifesnaps,lab_alert,q80_w28,+1,both,logistic,22,4,11,721,not testable,,,,,,,,,
+lifesnaps,lab_alert,q80_w28,+1,both,lightgbm,22,4,11,721,not testable,,,,,,,,,
+lifesnaps,lab_alert,q80_w28,+2,watch,logistic,22,4,11,721,not testable,,,,,,,,,
+lifesnaps,lab_alert,q80_w28,+2,watch,lightgbm,22,4,11,721,not testable,,,,,,,,,
+lifesnaps,lab_alert,q80_w28,+2,checkin,logistic,22,4,11,721,not testable,,,,,,,,,
+lifesnaps,lab_alert,q80_w28,+2,checkin,lightgbm,22,4,11,721,not testable,,,,,,,,,
+lifesnaps,lab_alert,q80_w28,+2,both,logistic,22,4,11,721,not testable,,,,,,,,,
+lifesnaps,lab_alert,q80_w28,+2,both,lightgbm,22,4,11,721,not testable,,,,,,,,,
+lifesnaps,lab_alert,q80_w28,+3,watch,logistic,22,4,11,721,not testable,,,,,,,,,
+lifesnaps,lab_alert,q80_w28,+3,watch,lightgbm,22,4,11,721,not testable,,,,,,,,,
+lifesnaps,lab_alert,q80_w28,+3,checkin,logistic,22,4,11,721,not testable,,,,,,,,,
+lifesnaps,lab_alert,q80_w28,+3,checkin,lightgbm,22,4,11,721,not testable,,,,,,,,,
+lifesnaps,lab_alert,q80_w28,+3,both,logistic,22,4,11,721,not testable,,,,,,,,,
+lifesnaps,lab_alert,q80_w28,+3,both,lightgbm,22,4,11,721,not testable,,,,,,,,,
+lifesnaps,lab_alert,q80_w28,any3,watch,logistic,21,4,21,735,not testable,,,,,,,,,
+lifesnaps,lab_alert,q80_w28,any3,watch,lightgbm,21,4,21,735,not testable,,,,,,,,,
+lifesnaps,lab_alert,q80_w28,any3,checkin,logistic,21,4,21,735,not testable,,,,,,,,,
+lifesnaps,lab_alert,q80_w28,any3,checkin,lightgbm,21,4,21,735,not testable,,,,,,,,,
+lifesnaps,lab_alert,q80_w28,any3,both,logistic,21,4,21,735,not testable,,,,,,,,,
+lifesnaps,lab_alert,q80_w28,any3,both,lightgbm,21,4,21,735,not testable,,,,,,,,,
+lifesnaps,badness,q80_w28,now,watch,logistic,22,21,245,721,ok,0.5085,0.5745,-0.0659,-0.1599,0.0212,0.9136,0.5082,18.0,0.5919
+lifesnaps,badness,q80_w28,now,watch,lightgbm,22,21,245,721,ok,0.4833,0.5745,-0.0911,-0.1602,-0.0169,0.9934,0.4702,18.0,0.5919
+lifesnaps,badness,q80_w28,now,checkin,logistic,22,21,245,721,ok,0.6013,0.5745,0.0268,-0.0141,0.0708,0.103,0.6373,18.0,0.5919
+lifesnaps,badness,q80_w28,now,checkin,lightgbm,22,21,245,721,ok,0.5478,0.5745,-0.0267,-0.0878,0.0333,0.7674,0.5928,18.0,0.5919
+lifesnaps,badness,q80_w28,now,both,logistic,22,21,245,721,ok,0.5816,0.5745,0.0071,-0.0609,0.0718,0.3987,0.5843,18.0,0.5919
+lifesnaps,badness,q80_w28,now,both,lightgbm,22,21,245,721,ok,0.5935,0.5745,0.0191,-0.0279,0.0726,0.1628,0.6597,18.0,0.5919
+lifesnaps,badness,q80_w28,+1,watch,logistic,22,21,245,721,ok,0.4655,0.5742,-0.1087,-0.1904,-0.0222,0.9967,0.4615,18.0,0.5919
+lifesnaps,badness,q80_w28,+1,watch,lightgbm,22,21,245,721,ok,0.467,0.5742,-0.1072,-0.1696,-0.0429,1.0,0.4734,18.0,0.5919
+lifesnaps,badness,q80_w28,+1,checkin,logistic,22,21,245,721,ok,0.6013,0.5742,0.0271,-0.0133,0.0709,0.093,0.6373,18.0,0.5919
+lifesnaps,badness,q80_w28,+1,checkin,lightgbm,22,21,245,721,ok,0.5478,0.5742,-0.0264,-0.087,0.0336,0.7641,0.5928,18.0,0.5919
+lifesnaps,badness,q80_w28,+1,both,logistic,22,21,245,721,ok,0.5571,0.5742,-0.0171,-0.0768,0.0431,0.691,0.5594,18.0,0.5919
+lifesnaps,badness,q80_w28,+1,both,lightgbm,22,21,245,721,ok,0.5587,0.5742,-0.0154,-0.0788,0.0396,0.6346,0.6159,18.0,0.5919
+lifesnaps,badness,q80_w28,+2,watch,logistic,22,21,245,721,ok,0.4414,0.554,-0.1125,-0.1758,-0.0424,1.0,0.5068,18.0,0.5467
+lifesnaps,badness,q80_w28,+2,watch,lightgbm,22,21,245,721,ok,0.4952,0.554,-0.0588,-0.1141,0.0102,0.9535,0.508,18.0,0.5467
+lifesnaps,badness,q80_w28,+2,checkin,logistic,22,21,245,721,ok,0.5647,0.554,0.0107,-0.0294,0.058,0.2924,0.5966,18.0,0.5467
+lifesnaps,badness,q80_w28,+2,checkin,lightgbm,22,21,245,721,ok,0.5325,0.554,-0.0214,-0.0699,0.0415,0.7209,0.5902,18.0,0.5467
+lifesnaps,badness,q80_w28,+2,both,logistic,22,21,245,721,ok,0.4866,0.554,-0.0674,-0.1275,0.0028,0.9668,0.5252,18.0,0.5467
+lifesnaps,badness,q80_w28,+2,both,lightgbm,22,21,245,721,ok,0.5451,0.554,-0.0089,-0.059,0.0459,0.5814,0.58,18.0,0.5467
+lifesnaps,badness,q80_w28,+3,watch,logistic,22,21,245,721,ok,0.4935,0.4617,0.0318,-0.0334,0.105,0.1728,0.5149,18.0,0.4187
+lifesnaps,badness,q80_w28,+3,watch,lightgbm,22,21,245,721,ok,0.4953,0.4617,0.0336,-0.0364,0.1041,0.1794,0.5135,18.0,0.4187
+lifesnaps,badness,q80_w28,+3,checkin,logistic,22,21,245,721,ok,0.498,0.4617,0.0363,-0.0259,0.1043,0.113,0.5035,18.0,0.4187
+lifesnaps,badness,q80_w28,+3,checkin,lightgbm,22,21,245,721,ok,0.4442,0.4617,-0.0175,-0.0801,0.0507,0.7043,0.4725,18.0,0.4187
+lifesnaps,badness,q80_w28,+3,both,logistic,22,21,245,721,ok,0.4856,0.4617,0.0239,-0.0387,0.0968,0.2093,0.5111,18.0,0.4187
+lifesnaps,badness,q80_w28,+3,both,lightgbm,22,21,245,721,ok,0.4814,0.4617,0.0197,-0.0491,0.0947,0.2824,0.5362,18.0,0.4187
+lifesnaps,badness,q80_w28,any3,watch,logistic,21,20,445,735,ok,0.4255,0.5384,-0.113,-0.1893,-0.0309,0.9967,0.462,17.0,0.543
+lifesnaps,badness,q80_w28,any3,watch,lightgbm,21,20,445,735,ok,0.4812,0.5384,-0.0572,-0.1224,0.0176,0.9302,0.5,17.0,0.543
+lifesnaps,badness,q80_w28,any3,checkin,logistic,21,20,445,735,ok,0.5269,0.5384,-0.0115,-0.0737,0.0473,0.5714,0.5094,17.0,0.543
+lifesnaps,badness,q80_w28,any3,checkin,lightgbm,21,20,445,735,ok,0.5039,0.5384,-0.0345,-0.1157,0.0499,0.7475,0.5571,17.0,0.543
+lifesnaps,badness,q80_w28,any3,both,logistic,21,20,445,735,ok,0.4527,0.5384,-0.0858,-0.1563,-0.004,0.9801,0.4711,17.0,0.543
+lifesnaps,badness,q80_w28,any3,both,lightgbm,21,20,445,735,ok,0.4709,0.5384,-0.0675,-0.1422,0.0117,0.9236,0.5282,17.0,0.543
+lifesnaps,badness,q70_w28,now,watch,logistic,22,21,269,721,ok,0.4854,0.5742,-0.0888,-0.1632,-0.0096,0.99,0.5083,18.0,0.585
+lifesnaps,badness,q70_w28,now,watch,lightgbm,22,21,269,721,ok,0.46,0.5742,-0.1142,-0.1675,-0.0585,1.0,0.4641,18.0,0.585
+lifesnaps,badness,q70_w28,now,checkin,logistic,22,21,269,721,ok,0.5725,0.5742,-0.0017,-0.0537,0.0519,0.4884,0.612,18.0,0.585
+lifesnaps,badness,q70_w28,now,checkin,lightgbm,22,21,269,721,ok,0.5653,0.5742,-0.009,-0.0576,0.0453,0.588,0.5836,18.0,0.585
+lifesnaps,badness,q70_w28,now,both,logistic,22,21,269,721,ok,0.5484,0.5742,-0.0258,-0.0835,0.0314,0.8007,0.5498,18.0,0.585
+lifesnaps,badness,q70_w28,now,both,lightgbm,22,21,269,721,ok,0.5432,0.5742,-0.0311,-0.0815,0.0205,0.8671,0.5666,18.0,0.585
+lifesnaps,badness,q70_w28,+1,watch,logistic,22,21,269,721,ok,0.4753,0.5741,-0.0988,-0.1589,-0.029,1.0,0.4678,18.0,0.585
+lifesnaps,badness,q70_w28,+1,watch,lightgbm,22,21,269,721,ok,0.4527,0.5741,-0.1214,-0.1767,-0.0732,1.0,0.4559,18.0,0.585
+lifesnaps,badness,q70_w28,+1,checkin,logistic,22,21,269,721,ok,0.5725,0.5741,-0.0016,-0.0535,0.0518,0.4884,0.612,18.0,0.585
+lifesnaps,badness,q70_w28,+1,checkin,lightgbm,22,21,269,721,ok,0.5653,0.5741,-0.0088,-0.0576,0.0455,0.588,0.5836,18.0,0.585
+lifesnaps,badness,q70_w28,+1,both,logistic,22,21,269,721,ok,0.5422,0.5741,-0.0319,-0.0862,0.0225,0.8671,0.5426,18.0,0.585
+lifesnaps,badness,q70_w28,+1,both,lightgbm,22,21,269,721,ok,0.5389,0.5741,-0.0352,-0.086,0.0115,0.9003,0.5761,18.0,0.585
+lifesnaps,badness,q70_w28,+2,watch,logistic,22,21,269,721,ok,0.4489,0.5443,-0.0953,-0.1599,-0.0301,1.0,0.4821,18.0,0.5192
+lifesnaps,badness,q70_w28,+2,watch,lightgbm,22,21,269,721,ok,0.4833,0.5443,-0.061,-0.1067,-0.0109,0.9967,0.5101,18.0,0.5192
+lifesnaps,badness,q70_w28,+2,checkin,logistic,22,21,269,721,ok,0.5509,0.5443,0.0067,-0.0413,0.0618,0.3588,0.5789,18.0,0.5192
+lifesnaps,badness,q70_w28,+2,checkin,lightgbm,22,21,269,721,ok,0.5506,0.5443,0.0063,-0.0503,0.0736,0.3887,0.5924,18.0,0.5192
+lifesnaps,badness,q70_w28,+2,both,logistic,22,21,269,721,ok,0.4742,0.5443,-0.0701,-0.1304,0.001,0.9734,0.5117,18.0,0.5192
+lifesnaps,badness,q70_w28,+2,both,lightgbm,22,21,269,721,ok,0.5402,0.5443,-0.0041,-0.0514,0.053,0.5282,0.6047,18.0,0.5192
+lifesnaps,badness,q70_w28,+3,watch,logistic,22,21,269,721,ok,0.5147,0.4417,0.0729,0.0338,0.1152,0.0033,0.5074,18.0,0.418
+lifesnaps,badness,q70_w28,+3,watch,lightgbm,22,21,269,721,ok,0.4902,0.4417,0.0485,-0.0034,0.1096,0.0399,0.4761,18.0,0.418
+lifesnaps,badness,q70_w28,+3,checkin,logistic,22,21,269,721,ok,0.5179,0.4417,0.0762,0.019,0.1428,0.01,0.5157,18.0,0.418
+lifesnaps,badness,q70_w28,+3,checkin,lightgbm,22,21,269,721,ok,0.4753,0.4417,0.0335,-0.0178,0.0814,0.0864,0.5096,18.0,0.418
+lifesnaps,badness,q70_w28,+3,both,logistic,22,21,269,721,ok,0.5136,0.4417,0.0718,0.0141,0.1326,0.01,0.5287,18.0,0.418
+lifesnaps,badness,q70_w28,+3,both,lightgbm,22,21,269,721,ok,0.4938,0.4417,0.052,-0.0136,0.1207,0.0598,0.506,18.0,0.418
+lifesnaps,badness,q70_w28,any3,watch,logistic,21,20,484,735,ok,0.4887,0.5228,-0.0341,-0.0807,0.03,0.887,0.4722,17.0,0.5333
+lifesnaps,badness,q70_w28,any3,watch,lightgbm,21,20,484,735,ok,0.4967,0.5228,-0.0261,-0.0671,0.0219,0.8472,0.5044,17.0,0.5333
+lifesnaps,badness,q70_w28,any3,checkin,logistic,21,20,484,735,ok,0.5315,0.5228,0.0086,-0.0637,0.0791,0.3887,0.5067,17.0,0.5333
+lifesnaps,badness,q70_w28,any3,checkin,lightgbm,21,20,484,735,ok,0.5435,0.5228,0.0207,-0.0404,0.0924,0.2791,0.5714,17.0,0.5333
+lifesnaps,badness,q70_w28,any3,both,logistic,21,20,484,735,ok,0.4769,0.5228,-0.0459,-0.0981,0.0215,0.887,0.4504,17.0,0.5333
+lifesnaps,badness,q70_w28,any3,both,lightgbm,21,20,484,735,ok,0.5329,0.5228,0.0101,-0.0434,0.0773,0.3621,0.5133,17.0,0.5333
+lifesnaps,badness,q80_w14,now,watch,logistic,22,21,253,767,ok,0.4765,0.5512,-0.0746,-0.1496,0.0021,0.9668,0.4843,19.0,0.5625
+lifesnaps,badness,q80_w14,now,watch,lightgbm,22,21,253,767,ok,0.4722,0.5512,-0.079,-0.13,-0.0262,0.9967,0.4652,19.0,0.5625
+lifesnaps,badness,q80_w14,now,checkin,logistic,22,21,253,767,ok,0.5451,0.5512,-0.0061,-0.056,0.0533,0.5548,0.5312,19.0,0.5625
+lifesnaps,badness,q80_w14,now,checkin,lightgbm,22,21,253,767,ok,0.5524,0.5512,0.0012,-0.0725,0.0796,0.4518,0.5868,19.0,0.5625
+lifesnaps,badness,q80_w14,now,both,logistic,22,21,253,767,ok,0.5131,0.5512,-0.0381,-0.1074,0.0347,0.8505,0.5152,19.0,0.5625
+lifesnaps,badness,q80_w14,now,both,lightgbm,22,21,253,767,ok,0.5533,0.5512,0.0021,-0.0639,0.0799,0.4651,0.55,19.0,0.5625
+lifesnaps,badness,q80_w14,+1,watch,logistic,22,21,253,767,ok,0.4522,0.5515,-0.0993,-0.1651,-0.0291,0.9967,0.4356,19.0,0.5427
+lifesnaps,badness,q80_w14,+1,watch,lightgbm,22,21,253,767,ok,0.4513,0.5515,-0.1002,-0.1631,-0.0405,1.0,0.4469,19.0,0.5427
+lifesnaps,badness,q80_w14,+1,checkin,logistic,22,21,253,767,ok,0.5451,0.5515,-0.0064,-0.0561,0.0536,0.5548,0.5312,19.0,0.5427
+lifesnaps,badness,q80_w14,+1,checkin,lightgbm,22,21,253,767,ok,0.5524,0.5515,0.0009,-0.0721,0.0801,0.4518,0.5868,19.0,0.5427
+lifesnaps,badness,q80_w14,+1,both,logistic,22,21,253,767,ok,0.4935,0.5515,-0.058,-0.1231,0.0127,0.9435,0.5,19.0,0.5427
+lifesnaps,badness,q80_w14,+1,both,lightgbm,22,21,253,767,ok,0.5296,0.5515,-0.0219,-0.0812,0.0527,0.7243,0.5596,19.0,0.5427
+lifesnaps,badness,q80_w14,+2,watch,logistic,22,21,253,767,ok,0.4491,0.5426,-0.0935,-0.1626,-0.0271,0.9867,0.4464,19.0,0.5289
+lifesnaps,badness,q80_w14,+2,watch,lightgbm,22,21,253,767,ok,0.4744,0.5426,-0.0682,-0.1337,0.0131,0.9601,0.4667,19.0,0.5289
+lifesnaps,badness,q80_w14,+2,checkin,logistic,22,21,253,767,ok,0.5485,0.5426,0.006,-0.051,0.0682,0.3987,0.5677,19.0,0.5289
+lifesnaps,badness,q80_w14,+2,checkin,lightgbm,22,21,253,767,ok,0.5381,0.5426,-0.0045,-0.0797,0.0667,0.5183,0.5914,19.0,0.5289
+lifesnaps,badness,q80_w14,+2,both,logistic,22,21,253,767,ok,0.4986,0.5426,-0.044,-0.1078,0.0301,0.897,0.5165,19.0,0.5289
+lifesnaps,badness,q80_w14,+2,both,lightgbm,22,21,253,767,ok,0.5153,0.5426,-0.0273,-0.0843,0.0399,0.7841,0.5328,19.0,0.5289
+lifesnaps,badness,q80_w14,+3,watch,logistic,22,21,253,767,ok,0.4869,0.4539,0.033,-0.0255,0.0941,0.1296,0.5,19.0,0.4469
+lifesnaps,badness,q80_w14,+3,watch,lightgbm,22,21,253,767,ok,0.4801,0.4539,0.0263,-0.0528,0.0982,0.2359,0.4587,19.0,0.4469
+lifesnaps,badness,q80_w14,+3,checkin,logistic,22,21,253,767,ok,0.5302,0.4539,0.0764,0.0151,0.1412,0.01,0.5021,19.0,0.4469
+lifesnaps,badness,q80_w14,+3,checkin,lightgbm,22,21,253,767,ok,0.4841,0.4539,0.0303,-0.0336,0.1002,0.1894,0.5099,19.0,0.4469
+lifesnaps,badness,q80_w14,+3,both,logistic,22,21,253,767,ok,0.5104,0.4539,0.0566,0.0032,0.1238,0.0233,0.5124,19.0,0.4469
+lifesnaps,badness,q80_w14,+3,both,lightgbm,22,21,253,767,ok,0.4715,0.4539,0.0176,-0.0555,0.0914,0.3023,0.4557,19.0,0.4469
+lifesnaps,badness,q80_w14,any3,watch,logistic,20,20,478,787,ok,0.4381,0.5246,-0.0865,-0.1307,-0.0383,1.0,0.4519,19.0,0.5198
+lifesnaps,badness,q80_w14,any3,watch,lightgbm,20,20,478,787,ok,0.4998,0.5246,-0.0248,-0.0644,0.01,0.8771,0.4826,19.0,0.5198
+lifesnaps,badness,q80_w14,any3,checkin,logistic,20,20,478,787,ok,0.5121,0.5246,-0.0125,-0.0624,0.0649,0.608,0.5347,19.0,0.5198
+lifesnaps,badness,q80_w14,any3,checkin,lightgbm,20,20,478,787,ok,0.4931,0.5246,-0.0314,-0.0803,0.0442,0.7674,0.4853,19.0,0.5198
+lifesnaps,badness,q80_w14,any3,both,logistic,20,20,478,787,ok,0.4543,0.5246,-0.0703,-0.1182,-0.0152,0.9967,0.4114,19.0,0.5198
+lifesnaps,badness,q80_w14,any3,both,lightgbm,20,20,478,787,ok,0.4384,0.5246,-0.0862,-0.1415,-0.0215,0.9834,0.4675,19.0,0.5198

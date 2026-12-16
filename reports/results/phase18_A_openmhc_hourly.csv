@@ -1,0 +1,41 @@
+dataset,inputs,block,model,days,people,brier_skill,pp_brier_skill_median,pp_auroc_median,auroc_ci95
+openmhc_hourly,C,1,static,1602,437,0.1035,0.115,,
+openmhc_hourly,C,1,retrained,1602,437,0.1035,0.115,,
+openmhc_hourly,C,1,recal,1602,437,0.1065,0.1163,,
+openmhc_hourly,C,1,bias,1602,437,0.1053,0.115,,
+openmhc_hourly,C,2,static,1492,437,0.0875,0.1315,,
+openmhc_hourly,C,2,retrained,1492,437,0.0919,0.1334,,
+openmhc_hourly,C,2,recal,1492,437,0.1048,0.137,,
+openmhc_hourly,C,2,bias,1492,437,0.1,0.137,,
+openmhc_hourly,C,3,static,1593,437,0.0817,0.094,,
+openmhc_hourly,C,3,retrained,1593,437,0.0856,0.1091,,
+openmhc_hourly,C,3,recal,1593,437,0.0953,0.1244,,
+openmhc_hourly,C,3,bias,1593,437,0.0919,0.1111,,
+openmhc_hourly,C,4,static,1311,437,0.0598,0.0488,,
+openmhc_hourly,C,4,retrained,1311,437,0.0593,0.0703,,
+openmhc_hourly,C,4,recal,1311,437,0.0743,0.0955,,
+openmhc_hourly,C,4,bias,1311,437,0.064,0.1037,,
+openmhc_hourly,C,all,static,5998,159,,,0.6,"[0.525, 0.632]"
+openmhc_hourly,C,all,retrained,5998,159,,,0.582,"[0.538, 0.625]"
+openmhc_hourly,C,all,recal,5998,159,,,0.527,"[0.5, 0.606]"
+openmhc_hourly,C,all,bias,5998,159,,,0.556,"[0.524, 0.617]"
+openmhc_hourly,WC,1,static,1602,437,0.1,0.1226,,
+openmhc_hourly,WC,1,retrained,1602,437,0.1,0.1226,,
+openmhc_hourly,WC,1,recal,1602,437,0.1024,0.123,,
+openmhc_hourly,WC,1,bias,1602,437,0.1015,0.1226,,
+openmhc_hourly,WC,2,static,1492,437,0.0719,0.1184,,
+openmhc_hourly,WC,2,retrained,1492,437,0.0768,0.1217,,
+openmhc_hourly,WC,2,recal,1492,437,0.0889,0.124,,
+openmhc_hourly,WC,2,bias,1492,437,0.0845,0.124,,
+openmhc_hourly,WC,3,static,1593,437,0.0754,0.1217,,
+openmhc_hourly,WC,3,retrained,1593,437,0.088,0.1263,,
+openmhc_hourly,WC,3,recal,1593,437,0.0974,0.1278,,
+openmhc_hourly,WC,3,bias,1593,437,0.0939,0.1263,,
+openmhc_hourly,WC,4,static,1311,437,0.0449,0.0675,,
+openmhc_hourly,WC,4,retrained,1311,437,0.0552,0.1029,,
+openmhc_hourly,WC,4,recal,1311,437,0.0692,0.1212,,
+openmhc_hourly,WC,4,bias,1311,437,0.06,0.1264,,
+openmhc_hourly,WC,all,static,5998,159,,,0.59,"[0.52, 0.636]"
+openmhc_hourly,WC,all,retrained,5998,159,,,0.589,"[0.525, 0.627]"
+openmhc_hourly,WC,all,recal,5998,159,,,0.556,"[0.505, 0.6]"
+openmhc_hourly,WC,all,bias,5998,159,,,0.571,"[0.502, 0.62]"

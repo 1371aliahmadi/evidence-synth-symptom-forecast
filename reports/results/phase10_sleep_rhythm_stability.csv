@@ -1,0 +1,7 @@
+first_nights,measure,persons,rank_corr_with_next_30_nights
+7,usual bedtime,134,0.811
+7,bedtime irregularity (SD),134,0.436
+7,usual sleep length,134,0.715
+14,usual bedtime,134,0.795
+14,bedtime irregularity (SD),134,0.405
+14,usual sleep length,134,0.706

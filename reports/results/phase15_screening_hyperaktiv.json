@@ -1,0 +1,266 @@
+{
+ "sample": {
+  "people_total": 103,
+  "people_common_sample": 76,
+  "adhd_in_sample": 42,
+  "controls_in_sample": 34,
+  "with_heart_data": 63
+ },
+ "models": [
+  {
+   "inputs": "age + sex",
+   "auroc": 0.375,
+   "ci95": [
+    0.247,
+    0.516
+   ],
+   "diff_ci95": [
+    -0.616,
+    -0.254
+   ],
+   "share_boot_better": 0.0,
+   "sensitivity_at_50": 0.905,
+   "specificity_at_50": 0.0
+  },
+  {
+   "inputs": "ASRS (adult questionnaire)",
+   "auroc": 0.781,
+   "ci95": [
+    0.666,
+    0.879
+   ],
+   "diff_ci95": [
+    -0.11,
+    0.024
+   ],
+   "share_boot_better": 0.112,
+   "sensitivity_at_50": 0.833,
+   "specificity_at_50": 0.618
+  },
+  {
+   "inputs": "ASRS + WURS (two questionnaires)",
+   "auroc": 0.819,
+   "ci95": [
+    0.707,
+    0.904
+   ],
+   "sensitivity_at_50": 0.786,
+   "specificity_at_50": 0.706
+  },
+  {
+   "inputs": "CPT-II attention test",
+   "auroc": 0.756,
+   "ci95": [
+    0.638,
+    0.867
+   ],
+   "diff_ci95": [
+    -0.18,
+    0.063
+   ],
+   "share_boot_better": 0.168,
+   "sensitivity_at_50": 0.69,
+   "specificity_at_50": 0.735
+  },
+  {
+   "inputs": "CPT-II own ADHD index",
+   "auroc": 0.714,
+   "ci95": [
+    0.586,
+    0.83
+   ],
+   "diff_ci95": [
+    -0.251,
+    0.038
+   ],
+   "share_boot_better": 0.083,
+   "sensitivity_at_50": 0.857,
+   "specificity_at_50": 0.471
+  },
+  {
+   "inputs": "watch only (activity + heart)",
+   "auroc": 0.367,
+   "ci95": [
+    0.245,
+    0.497
+   ],
+   "diff_ci95": [
+    -0.594,
+    -0.287
+   ],
+   "share_boot_better": 0.0,
+   "sensitivity_at_50": 0.595,
+   "specificity_at_50": 0.118
+  },
+  {
+   "inputs": "watch + age + sex",
+   "auroc": 0.331,
+   "ci95": [
+    0.214,
+    0.46
+   ],
+   "diff_ci95": [
+    -0.642,
+    -0.321
+   ],
+   "share_boot_better": 0.0,
+   "sensitivity_at_50": 0.595,
+   "specificity_at_50": 0.118
+  },
+  {
+   "inputs": "ASRS + watch",
+   "auroc": 0.725,
+   "ci95": [
+    0.597,
+    0.846
+   ],
+   "diff_ci95": [
+    -0.192,
+    -0.002
+   ],
+   "share_boot_better": 0.023,
+   "sensitivity_at_50": 0.786,
+   "specificity_at_50": 0.529
+  },
+  {
+   "inputs": "ASRS + WURS + watch",
+   "auroc": 0.773,
+   "ci95": [
+    0.655,
+    0.871
+   ],
+   "diff_ci95": [
+    -0.125,
+    0.024
+   ],
+   "share_boot_better": 0.099,
+   "sensitivity_at_50": 0.738,
+   "specificity_at_50": 0.676
+  },
+  {
+   "inputs": "ASRS + WURS + CPT-II",
+   "auroc": 0.816,
+   "ci95": [
+    0.706,
+    0.906
+   ],
+   "diff_ci95": [
+    -0.064,
+    0.059
+   ],
+   "share_boot_better": 0.484,
+   "sensitivity_at_50": 0.81,
+   "specificity_at_50": 0.735
+  },
+  {
+   "inputs": "ASRS + WURS + CPT-II + watch",
+   "auroc": 0.786,
+   "ci95": [
+    0.668,
+    0.887
+   ],
+   "diff_ci95": [
+    -0.127,
+    0.047
+   ],
+   "share_boot_better": 0.249,
+   "sensitivity_at_50": 0.81,
+   "specificity_at_50": 0.676
+  }
+ ],
+ "calibration": [
+  {
+   "inputs": "ASRS + WURS (two questionnaires)",
+   "group": 1,
+   "mean_predicted": 0.191,
+   "observed_adhd": 0.188,
+   "n": 16
+  },
+  {
+   "inputs": "ASRS + WURS (two questionnaires)",
+   "group": 2,
+   "mean_predicted": 0.388,
+   "observed_adhd": 0.267,
+   "n": 15
+  },
+  {
+   "inputs": "ASRS + WURS (two questionnaires)",
+   "group": 3,
+   "mean_predicted": 0.568,
+   "observed_adhd": 0.8,
+   "n": 15
+  },
+  {
+   "inputs": "ASRS + WURS (two questionnaires)",
+   "group": 4,
+   "mean_predicted": 0.755,
+   "observed_adhd": 0.533,
+   "n": 15
+  },
+  {
+   "inputs": "ASRS + WURS (two questionnaires)",
+   "group": 5,
+   "mean_predicted": 0.888,
+   "observed_adhd": 1.0,
+   "n": 15
+  },
+  {
+   "inputs": "ASRS + WURS + CPT-II + watch",
+   "group": 1,
+   "mean_predicted": 0.14,
+   "observed_adhd": 0.125,
+   "n": 16
+  },
+  {
+   "inputs": "ASRS + WURS + CPT-II + watch",
+   "group": 2,
+   "mean_predicted": 0.345,
+   "observed_adhd": 0.4,
+   "n": 15
+  },
+  {
+   "inputs": "ASRS + WURS + CPT-II + watch",
+   "group": 3,
+   "mean_predicted": 0.613,
+   "observed_adhd": 0.667,
+   "n": 15
+  },
+  {
+   "inputs": "ASRS + WURS + CPT-II + watch",
+   "group": 4,
+   "mean_predicted": 0.806,
+   "observed_adhd": 0.733,
+   "n": 15
+  },
+  {
+   "inputs": "ASRS + WURS + CPT-II + watch",
+   "group": 5,
+   "mean_predicted": 0.955,
+   "observed_adhd": 0.867,
+   "n": 15
+  }
+ ],
+ "full_model_std_coefficients": {
+  "WURS": 0.834,
+  "ASRS": 0.758,
+  "w_rmssd": -0.632,
+  "w_sd_activity": 0.579,
+  "cpt_variability": 0.525,
+  "w_share_zero_minutes": -0.499,
+  "w_L5": -0.429,
+  "cpt_perseverations": 0.374,
+  "cpt_commissions": 0.263,
+  "w_day_to_day_cv": 0.254,
+  "w_IV": 0.25,
+  "w_night_activity": 0.243,
+  "w_mean_hr": -0.241,
+  "cpt_omissions": -0.219,
+  "cpt_dprime": -0.212,
+  "w_IS": -0.192,
+  "cpt_hit_rt_se": 0.115,
+  "cpt_hit_rt": -0.104,
+  "w_M10": -0.09,
+  "w_mean_activity": 0.078,
+  "w_RA": -0.049
+ }
+}

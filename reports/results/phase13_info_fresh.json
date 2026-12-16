@@ -1,0 +1,59 @@
+{
+ "people": 43,
+ "stretches": 62,
+ "days": 5665,
+ "days_with_mood_score": 3181,
+ "share_symptom_values_imputed_by_uploader": 0.507,
+ "share_days_all_11_symptoms_same_as_yesterday": 0.386,
+ "fresh_only": true,
+ "completed_cycles": 118,
+ "cycle_len_pct_5_25_50_75_95": [
+  22.0,
+  27.0,
+  29.0,
+  32.0,
+  37.14999999999999
+ ],
+ "within_woman_cycle_sd_median": 3.21,
+ "women_with_2plus_cycles": 35,
+ "raw_units_luteal_minus_follicular": {
+  "temp": {
+   "median_luteal_minus_follicular": 0.136,
+   "ci95_mean": [
+    0.068,
+    0.308
+   ],
+   "share_people_higher_in_luteal": 0.667,
+   "people": 42
+  },
+  "rhr": {
+   "median_luteal_minus_follicular": 2.472,
+   "ci95_mean": [
+    1.142,
+    2.924
+   ],
+   "share_people_higher_in_luteal": 0.786,
+   "people": 42
+  },
+  "hrv": {
+   "median_luteal_minus_follicular": -4.582,
+   "ci95_mean": [
+    -6.281,
+    -2.436
+   ],
+   "share_people_higher_in_luteal": 0.15,
+   "people": 40
+  }
+ },
+ "premenstrual_mood_change_per_woman": {
+  "women": 40,
+  "median_sd": 0.128,
+  "ci95_mean": [
+   -0.158,
+   0.188
+  ],
+  "share_worse_before_period": 0.6,
+  "share_change_over_0.5sd": 0.125,
+  "share_change_over_0.3sd": 0.35
+ }
+}

@@ -1,0 +1,6 @@
+[     0s] best sequence config on validation: gru64x2_L28
+[   545s] gru64x2_L28_5seeds 0.657 0.676
+[   545s] gru64_L28_transfer_5seeds 0.657 0.676
+[   554s] FINAL Q1 model (chosen on validation): gru64x2_L28_5seeds
+[   578s] bootstrap {"rule": {"auroc": 0.5775, "ci95": [0.5373, 0.6145]}, "logistic_full": {"auroc": 0.6413, "ci95": [0.6069, 0.6745]}, "lightgbm_full": {"auroc": 0.6463, "ci95": [0.6102, 0.6819]}, "gru64_L28_transfer_5seeds": {"auroc": 0.676, "ci95": [0.6388, 0.7121]}, "gru64x2_L28_5seeds": {"auroc": 0.676, "ci95": [0.6388, 0.7121]}, "diff_gru64x2_L28_5seeds_minus_lightgbm_full": {"diff": 0.0298, "ci95": [0.0078, 0.0517]}, "diff_gru64x2_L28_5seeds_minus_rule": {"diff": 0.0986, "ci95": [0.0606, 0.1385]}}
+[   579s] done

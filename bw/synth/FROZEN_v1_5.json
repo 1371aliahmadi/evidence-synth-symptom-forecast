@@ -1,0 +1,9 @@
+{
+ "version": "v1.5",
+ "frozen": "2026-12-03 (before any model training)",
+ "sha256": {
+  "bw/synth/generator.py": "fbf9169d252fa06a6812a6657365fa2f6535b646263e59c04e0b0e267a7d6bd0",
+  "bw/synth/settings.yaml": "a0ecc911a79521114c746848332b025fdf04d43703063b5d96030c2189f2d437"
+ },
+ "rule": "No change to generator or settings after this point without a new version number; all results are rerun on any new version."
+}

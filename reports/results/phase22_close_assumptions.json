@@ -1,0 +1,204 @@
+{
+ "femstate_luteal_len": {
+  "runs": 160,
+  "women": 42,
+  "mean": 9.76,
+  "sd_all": 3.26,
+  "sd_between_women_of_means": 2.11,
+  "within_woman_sd_median": 1.414,
+  "p5_p95": [
+   2.95,
+   13.05
+  ],
+  "note": "phase labels inferred in the dataset (Fertility = ovulation window)"
+ },
+ "femstate_rhr_by_days_before_period": {
+  "1": 0.96,
+  "2": 1.51,
+  "3": 1.92,
+  "4": 1.74,
+  "5": 1.61,
+  "6": 1.27,
+  "7": 1.46,
+  "8": 1.6,
+  "9": 1.01,
+  "10": 0.71,
+  "11": 0.53,
+  "12": 0.38,
+  "13": 0.05,
+  "14": -0.15,
+  "15": 0.03,
+  "16": 0.01,
+  "17": -0.41,
+  "18": -0.28,
+  "19": -0.02,
+  "20": 0.05
+ },
+ "femstate_cramps": {
+  "period_days_1_3": {
+   "n": 466,
+   "none": 0.65,
+   "mild": 0.032,
+   "strong": 0.318
+  },
+  "days_4_8": {
+   "n": 704,
+   "none": 0.795,
+   "mild": 0.018,
+   "strong": 0.186
+  },
+  "other": {
+   "n": 3518,
+   "none": 0.827,
+   "mild": 0.01,
+   "strong": 0.163
+  }
+ },
+ "stress_periods": {
+  "pmdata": {
+   "people": 16,
+   "episodes": 45,
+   "rate_per_day": 0.026,
+   "people_with_any": 13,
+   "length_median": 6.0,
+   "length_p10_p90": [
+    5.0,
+    20.2
+   ],
+   "effects_median": {
+    "sleep_min": -8.611,
+    "sleep_onset_h": -0.222,
+    "badness": 0.238
+   },
+   "people_with_effects": 13,
+   "definition": "run of 5+ days with PMData stress (inverted, 5 = most stressed) >= her own 80th percentile"
+  },
+  "femstate": {
+   "people": 57,
+   "episodes": 105,
+   "rate_per_day": 0.0214,
+   "people_with_any": 52,
+   "length_median": 10.0,
+   "length_p10_p90": [
+    5.0,
+    100.0
+   ],
+   "effects_median": {
+    "sleep_min": -6.388,
+    "hrv": -0.033
+   },
+   "people_with_effects": 52,
+   "definition": "run of 5+ days with fem-state stress symptom >= her own 80th percentile"
+  }
+ },
+ "checkin": {
+  "pmdata": {
+   "people": 16,
+   "lowest_30d_rate_median": 0.6,
+   "lowest_30d_rate_p10": 0.233,
+   "slope_per_week_median": -0.0019,
+   "slope_per_week_sd": 0.0097,
+   "lag1_people": 16,
+   "lag1_median": 0.222,
+   "lag1_sd_between_people": 0.207
+  },
+  "ifh": {
+   "people": 18,
+   "lowest_30d_rate_median": 0.633,
+   "lowest_30d_rate_p10": 0.353,
+   "slope_per_week_median": -0.0024,
+   "slope_per_week_sd": 0.0074,
+   "lag1_people": 18,
+   "lag1_median": 0.228,
+   "lag1_sd_between_people": 0.161
+  },
+  "lifesnaps": {
+   "people": 34,
+   "lowest_30d_rate_median": 0.0,
+   "lowest_30d_rate_p10": 0.0,
+   "slope_per_week_median": 0.0,
+   "slope_per_week_sd": 0.0445,
+   "lag1_people": 13,
+   "lag1_median": 0.08,
+   "lag1_sd_between_people": 0.155
+  }
+ },
+ "scale_use_pmdata": {
+  "people": 16,
+  "share_never_using_1_or_5": 0.125
+ },
+ "active_from_steps": {
+  "pmdata": {
+   "people": 16,
+   "active_min_per_1000_steps_median": 7.787,
+   "residual_sd_median": 26.653,
+   "sedentary_min_mean_median": 713.583
+  },
+  "lifesnaps": {
+   "people": 63,
+   "active_min_per_1000_steps_median": 6.917,
+   "residual_sd_median": 23.641,
+   "sedentary_min_mean_median": 803.203
+  }
+ },
+ "night_wear": {
+  "pmdata": {
+   "people": 16,
+   "share_worn_days_with_sleep_median": 0.958,
+   "p25_p75": [
+    0.856,
+    0.976
+   ]
+  },
+  "lifesnaps": {
+   "people": 63,
+   "share_worn_days_with_sleep_median": 0.867,
+   "p25_p75": [
+    0.671,
+    0.939
+   ]
+  },
+  "openmhc_hourly": {
+   "people": 221,
+   "share_worn_days_with_sleep_median": 0.409,
+   "p25_p75": [
+    0.022,
+    0.724
+   ]
+  }
+ },
+ "openmhc_temp_sensor": {
+  "people_with_20plus_rhr_days": 1293,
+  "share_with_any_wrist_temp": 0.0,
+  "share_with_20plus_temp_days": 0.0
+ },
+ "workout": {
+  "pmdata": {
+   "people_hrv": 0,
+   "next_night_hrv_rel_median": NaN,
+   "people_rating": 0,
+   "same_day_rating_sd_median": NaN,
+   "steps_diff_median": 6695.672,
+   "active_diff_median": 74.994,
+   "people_steps": 15
+  },
+  "lifesnaps": {
+   "people_hrv": 36,
+   "next_night_hrv_rel_median": 0.006,
+   "people_rating": 23,
+   "same_day_rating_sd_median": -0.158,
+   "steps_diff_median": 6156.885,
+   "active_diff_median": 71.852,
+   "people_steps": 63
+  }
+ },
+ "cpt_rt_sd_ms": {
+  "adhd_median": 115.228,
+  "other_median": 91.95,
+  "n": [
+   50,
+   49
+  ],
+  "note": "SD = hit-time SE x sqrt(hits); CPT-II has 324 targets; assumes Hit SE is SD/sqrt(n)"
+ }
+}

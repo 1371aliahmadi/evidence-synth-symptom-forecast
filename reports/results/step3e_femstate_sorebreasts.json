@@ -1,0 +1,84 @@
+{
+ "note": "fem-state, values 1..5 (1 = none); mild = 2-3, strong = 4-5; windows by days since period start (dsl) and days to the next start",
+ "people": 43,
+ "sorebreasts_by_window": {
+  "period_days_1_3": {
+   "n": 478,
+   "none": 0.889,
+   "mild": 0.01,
+   "strong": 0.1
+  },
+  "days_4_8": {
+   "n": 743,
+   "none": 0.954,
+   "mild": 0.007,
+   "strong": 0.039
+  },
+  "week_before": {
+   "n": 992,
+   "none": 0.893,
+   "mild": 0.005,
+   "strong": 0.102
+  },
+  "other": {
+   "n": 2691,
+   "none": 0.941,
+   "mild": 0.007,
+   "strong": 0.052
+  }
+ },
+ "cramps_by_window": {
+  "period_days_1_3": {
+   "n": 466,
+   "none": 0.65,
+   "mild": 0.032,
+   "strong": 0.318
+  },
+  "days_4_8": {
+   "n": 704,
+   "none": 0.795,
+   "mild": 0.018,
+   "strong": 0.186
+  },
+  "week_before": {
+   "n": 925,
+   "none": 0.762,
+   "mild": 0.027,
+   "strong": 0.211
+  },
+  "other": {
+   "n": 2593,
+   "none": 0.85,
+   "mild": 0.004,
+   "strong": 0.147
+  }
+ },
+ "links": {
+  "sorebreasts_lag1_autocorr": {
+   "r_within": 0.849,
+   "people": 27,
+   "pairs": 1909
+  },
+  "cramps_lag1_autocorr": {
+   "r_within": 0.699,
+   "people": 41,
+   "pairs": 2510
+  },
+  "sorebreasts_cramps_same_day": {
+   "r_within": 0.253,
+   "people": 30,
+   "pairs": 1836
+  },
+  "sorebreasts_today_cramps_tomorrow": {
+   "r_within": 0.223,
+   "people": 29,
+   "pairs": 1770
+  },
+  "cramps_today_sorebreasts_tomorrow": {
+   "r_within": 0.151,
+   "people": 31,
+   "pairs": 1872
+  }
+ },
+ "share_people_ever_sorebreasts_over_1": 0.442
+}

@@ -1,0 +1,11 @@
+dataset,labels,target,model,people,test_days,base_rate,pp_auroc_median,ci95,p_vs_0.5,brier_skill_vs_own_rate,diff_vs_WC,diff_ci95,p_vs_WC
+synth,roll,harder day tomorrow,persistence,300,17212,0.252,0.579,"[0.567, 0.588]",0.0,0.0438,-0.023,"[-0.032, -0.015]",0.0
+synth,roll,harder day tomorrow,W,300,17212,0.252,0.521,"[0.501, 0.536]",0.003,0.0179,-0.075,"[-0.087, -0.062]",0.0
+synth,roll,harder day tomorrow,C,300,17212,0.252,0.608,"[0.59, 0.618]",0.0,0.0468,0.011,"[0.004, 0.02]",0.0089
+synth,roll,harder day tomorrow,WC,300,17212,0.252,0.6,"[0.586, 0.615]",0.0,0.0451,,,
+synth,roll,harder day tomorrow,SH,300,17212,0.252,0.516,"[0.5, 0.528]",0.0081,-0.0841,-0.072,"[-0.088, -0.057]",0.0
+synth,fix,harder day tomorrow,persistence,299,18838,0.246,0.564,"[0.549, 0.584]",0.0,0.0152,-0.02,"[-0.032, -0.009]",0.0001
+synth,fix,harder day tomorrow,W,299,18838,0.246,0.512,"[0.494, 0.529]",0.0428,-0.0127,-0.067,"[-0.084, -0.051]",0.0
+synth,fix,harder day tomorrow,C,299,18838,0.246,0.593,"[0.581, 0.608]",0.0,0.0195,0.008,"[0.001, 0.015]",0.0021
+synth,fix,harder day tomorrow,WC,299,18838,0.246,0.588,"[0.566, 0.603]",0.0,0.0182,,,
+synth,fix,harder day tomorrow,SH,299,18838,0.246,0.513,"[0.5, 0.526]",0.0989,-0.0974,-0.071,"[-0.088, -0.054]",0.0

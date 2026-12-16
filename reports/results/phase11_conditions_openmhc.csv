@@ -1,0 +1,11 @@
+target,persons,cases,metric,age_sex,watch,age_sex_watch,age_sex_watch_vo2,gain_watch,gain_ci95
+Hypertension,468,156.0,AUROC,0.687,0.684,0.727,0.772,0.04,"[0.001, 0.086]"
+Diabetes,468,40.0,AUROC,0.625,0.692,0.714,0.683,0.089,"[-0.002, 0.187]"
+Sleep disorder diagnosed,946,197.0,AUROC,0.581,0.663,0.667,0.692,0.086,"[0.037, 0.131]"
+Cardiovascular disease,825,138.0,AUROC,0.658,0.626,0.672,0.707,0.014,"[-0.025, 0.05]"
+Heart condition (self-report),967,76.0,AUROC,0.619,0.586,0.595,0.638,-0.024,"[-0.09, 0.039]"
+Obesity (BMI >= 30),1082,306.0,AUROC,0.494,0.651,0.65,0.828,0.156,"[0.105, 0.207]"
+High systolic BP (>= 130),464,103.0,AUROC,0.5,0.559,0.588,0.58,0.088,"[0.014, 0.153]"
+Low life satisfaction,819,219.0,AUROC,0.623,0.667,0.678,0.667,0.055,"[0.017, 0.1]"
+BMI (continuous),1082,,R2,0.001,0.069,0.081,0.375,0.08,"[0.044, 0.116]"
+Systolic BP (continuous),464,,R2,0.019,-0.042,-0.005,0.006,-0.024,"[-0.077, 0.018]"

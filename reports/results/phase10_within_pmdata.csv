@@ -1,0 +1,36 @@
+dataset,item,signal,persons,median_within_r,share_same_sign,p,persons_auroc,flag_auroc_median,p_bh
+pmdata,sleep quality (worse),sleep_min,15,-0.257,0.933,0.00262,14,0.637,0.0188
+pmdata,sleep quality (worse),sleep_eff,15,-0.218,1.0,6e-05,14,0.667,0.00214
+pmdata,readiness (lower),rhr,14,0.166,0.643,0.07849,14,0.563,0.18315
+pmdata,readiness (lower),steps,16,-0.162,0.812,0.00269,16,0.627,0.0188
+pmdata,readiness (lower),active_min,16,-0.146,0.812,0.00418,16,0.627,0.0209
+pmdata,sleep quality (worse),sedentary_min,16,0.143,0.75,0.00168,16,0.579,0.0188
+pmdata,readiness (lower),sleep_onset_h,15,0.138,0.8,0.13538,14,0.561,0.27895
+pmdata,readiness (lower),sleep_eff,15,-0.137,0.667,0.02155,14,0.585,0.06855
+pmdata,fatigue (worse),sleep_eff,15,-0.119,0.867,0.00201,15,0.572,0.0188
+pmdata,fatigue (worse),sleep_min,15,-0.119,0.733,0.01508,15,0.592,0.05863
+pmdata,readiness (lower),sedentary_min,16,0.095,0.75,0.00418,16,0.579,0.0209
+pmdata,mood (worse),sedentary_min,16,0.086,0.75,0.02139,14,0.523,0.06855
+pmdata,fatigue (worse),sedentary_min,16,0.08,0.75,0.01099,16,0.583,0.04807
+pmdata,fatigue (worse),sleep_onset_h,15,0.07,0.733,0.15143,15,0.509,0.27895
+pmdata,fatigue (worse),steps,16,-0.066,0.625,0.25223,16,0.593,0.38382
+pmdata,sleep quality (worse),sleep_onset_h,15,0.063,0.8,0.04126,14,0.505,0.12034
+pmdata,mood (worse),sleep_eff,15,-0.061,0.733,0.15143,14,0.566,0.27895
+pmdata,fatigue (worse),active_min,16,-0.059,0.562,0.52817,16,0.581,0.68466
+pmdata,stress (worse),sedentary_min,16,0.056,0.625,0.27444,15,0.582,0.40023
+pmdata,stress (worse),sleep_min,15,-0.055,0.667,0.073,13,0.558,0.1825
+pmdata,stress (worse),sleep_onset_h,15,-0.055,0.8,0.06372,13,0.55,0.17156
+pmdata,mood (worse),sleep_min,15,-0.052,0.733,0.15143,14,0.495,0.27895
+pmdata,readiness (lower),sleep_min,15,-0.047,0.667,0.22931,14,0.546,0.36481
+pmdata,mood (worse),steps,16,-0.042,0.625,0.17535,14,0.493,0.30687
+pmdata,stress (worse),steps,16,-0.038,0.688,0.29785,15,0.532,0.41699
+pmdata,fatigue (worse),rhr,14,0.036,0.643,0.19605,14,0.583,0.32675
+pmdata,mood (worse),rhr,14,-0.031,0.714,0.46313,13,0.419,0.62345
+pmdata,sleep quality (worse),steps,16,0.028,0.562,1.0,15,0.446,1.0
+pmdata,stress (worse),active_min,16,0.028,0.562,0.59659,15,0.504,0.69602
+pmdata,mood (worse),active_min,16,0.021,0.562,0.89993,14,0.52,0.9264
+pmdata,mood (worse),sleep_onset_h,15,-0.017,0.6,0.5614,14,0.477,0.69602
+pmdata,stress (worse),rhr,14,-0.011,0.571,0.58301,13,0.481,0.69602
+pmdata,stress (worse),sleep_eff,15,0.01,0.533,0.67877,13,0.525,0.74241
+pmdata,sleep quality (worse),rhr,14,-0.005,0.5,0.6698,13,0.519,0.74241
+pmdata,sleep quality (worse),active_min,16,-0.005,0.5,0.78195,16,0.529,0.82934

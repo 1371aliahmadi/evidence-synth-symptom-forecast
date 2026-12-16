@@ -1,0 +1,25 @@
+{
+ "dataset": "lifesnaps",
+ "people": 71,
+ "labels": [
+  "lab_sad",
+  "lab_tense_anxious",
+  "lab_tired",
+  "lab_happy",
+  "lab_rested_relaxed",
+  "lab_alert",
+  "badness"
+ ],
+ "signals": [
+  "rhr",
+  "hrv",
+  "sleep_min",
+  "sleep_eff",
+  "steps",
+  "active_min",
+  "sedentary_min",
+  "temp_night",
+  "sleep_sd7"
+ ],
+ "tests": 126
+}

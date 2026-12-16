@@ -1,0 +1,117 @@
+scenario,cycle,variant,pp_auroc_responders,n
+"main: 65% of women respond, moderate effect",3,A cycle-blind,0.143,1
+"main: 65% of women respond, moderate effect",3,C smooth cycle features,0.357,1
+"main: 65% of women respond, moderate effect",3,D personal cycle map,0.286,1
+"main: 65% of women respond, moderate effect",3,E smooth + personal map,0.357,1
+"main: 65% of women respond, moderate effect",4,A cycle-blind,0.572,28
+"main: 65% of women respond, moderate effect",4,C smooth cycle features,0.604,28
+"main: 65% of women respond, moderate effect",4,D personal cycle map,0.586,28
+"main: 65% of women respond, moderate effect",4,E smooth + personal map,0.604,28
+"main: 65% of women respond, moderate effect",5,A cycle-blind,0.65,135
+"main: 65% of women respond, moderate effect",5,C smooth cycle features,0.63,135
+"main: 65% of women respond, moderate effect",5,D personal cycle map,0.636,135
+"main: 65% of women respond, moderate effect",5,E smooth + personal map,0.636,135
+"main: 65% of women respond, moderate effect",6,A cycle-blind,0.642,184
+"main: 65% of women respond, moderate effect",6,C smooth cycle features,0.67,184
+"main: 65% of women respond, moderate effect",6,D personal cycle map,0.657,184
+"main: 65% of women respond, moderate effect",6,E smooth + personal map,0.673,184
+"main: 65% of women respond, moderate effect",7,A cycle-blind,0.658,184
+"main: 65% of women respond, moderate effect",7,C smooth cycle features,0.675,184
+"main: 65% of women respond, moderate effect",7,D personal cycle map,0.668,184
+"main: 65% of women respond, moderate effect",7,E smooth + personal map,0.68,184
+few responders: 35% respond,4,A cycle-blind,0.69,15
+few responders: 35% respond,4,C smooth cycle features,0.69,15
+few responders: 35% respond,4,D personal cycle map,0.66,15
+few responders: 35% respond,4,E smooth + personal map,0.667,15
+few responders: 35% respond,5,A cycle-blind,0.682,66
+few responders: 35% respond,5,C smooth cycle features,0.698,66
+few responders: 35% respond,5,D personal cycle map,0.699,66
+few responders: 35% respond,5,E smooth + personal map,0.697,66
+few responders: 35% respond,6,A cycle-blind,0.662,85
+few responders: 35% respond,6,C smooth cycle features,0.67,85
+few responders: 35% respond,6,D personal cycle map,0.657,85
+few responders: 35% respond,6,E smooth + personal map,0.667,85
+few responders: 35% respond,7,A cycle-blind,0.647,87
+few responders: 35% respond,7,C smooth cycle features,0.652,87
+few responders: 35% respond,7,D personal cycle map,0.651,87
+few responders: 35% respond,7,E smooth + personal map,0.654,87
+"strong (PMDD-like) effect, 65% respond",3,A cycle-blind,,0
+"strong (PMDD-like) effect, 65% respond",3,C smooth cycle features,,0
+"strong (PMDD-like) effect, 65% respond",3,D personal cycle map,,0
+"strong (PMDD-like) effect, 65% respond",3,E smooth + personal map,,0
+"strong (PMDD-like) effect, 65% respond",4,A cycle-blind,0.687,34
+"strong (PMDD-like) effect, 65% respond",4,C smooth cycle features,0.73,34
+"strong (PMDD-like) effect, 65% respond",4,D personal cycle map,0.693,34
+"strong (PMDD-like) effect, 65% respond",4,E smooth + personal map,0.74,34
+"strong (PMDD-like) effect, 65% respond",5,A cycle-blind,0.697,160
+"strong (PMDD-like) effect, 65% respond",5,C smooth cycle features,0.749,160
+"strong (PMDD-like) effect, 65% respond",5,D personal cycle map,0.73,160
+"strong (PMDD-like) effect, 65% respond",5,E smooth + personal map,0.75,160
+"strong (PMDD-like) effect, 65% respond",6,A cycle-blind,0.701,203
+"strong (PMDD-like) effect, 65% respond",6,C smooth cycle features,0.762,203
+"strong (PMDD-like) effect, 65% respond",6,D personal cycle map,0.745,203
+"strong (PMDD-like) effect, 65% respond",6,E smooth + personal map,0.771,203
+"strong (PMDD-like) effect, 65% respond",7,A cycle-blind,0.734,207
+"strong (PMDD-like) effect, 65% respond",7,C smooth cycle features,0.776,207
+"strong (PMDD-like) effect, 65% respond",7,D personal cycle map,0.77,207
+"strong (PMDD-like) effect, 65% respond",7,E smooth + personal map,0.783,207
+"real: 15% respond, cycle SD 3.2",3,A cycle-blind,,0
+"real: 15% respond, cycle SD 3.2",3,C smooth cycle features,,0
+"real: 15% respond, cycle SD 3.2",3,D personal cycle map,,0
+"real: 15% respond, cycle SD 3.2",3,E smooth + personal map,,0
+"real: 15% respond, cycle SD 3.2",4,A cycle-blind,0.569,8
+"real: 15% respond, cycle SD 3.2",4,C smooth cycle features,0.556,8
+"real: 15% respond, cycle SD 3.2",4,D personal cycle map,0.569,8
+"real: 15% respond, cycle SD 3.2",4,E smooth + personal map,0.556,8
+"real: 15% respond, cycle SD 3.2",5,A cycle-blind,0.676,41
+"real: 15% respond, cycle SD 3.2",5,C smooth cycle features,0.667,41
+"real: 15% respond, cycle SD 3.2",5,D personal cycle map,0.694,41
+"real: 15% respond, cycle SD 3.2",5,E smooth + personal map,0.684,41
+"real: 15% respond, cycle SD 3.2",6,A cycle-blind,0.662,51
+"real: 15% respond, cycle SD 3.2",6,C smooth cycle features,0.658,51
+"real: 15% respond, cycle SD 3.2",6,D personal cycle map,0.66,51
+"real: 15% respond, cycle SD 3.2",6,E smooth + personal map,0.66,51
+"real: 15% respond, cycle SD 3.2",7,A cycle-blind,0.654,51
+"real: 15% respond, cycle SD 3.2",7,C smooth cycle features,0.665,51
+"real: 15% respond, cycle SD 3.2",7,D personal cycle map,0.655,51
+"real: 15% respond, cycle SD 3.2",7,E smooth + personal map,0.667,51
+"real: 35% respond, cycle SD 3.2",3,A cycle-blind,0.594,2
+"real: 35% respond, cycle SD 3.2",3,C smooth cycle features,0.625,2
+"real: 35% respond, cycle SD 3.2",3,D personal cycle map,0.625,2
+"real: 35% respond, cycle SD 3.2",3,E smooth + personal map,0.625,2
+"real: 35% respond, cycle SD 3.2",4,A cycle-blind,0.633,13
+"real: 35% respond, cycle SD 3.2",4,C smooth cycle features,0.611,13
+"real: 35% respond, cycle SD 3.2",4,D personal cycle map,0.6,13
+"real: 35% respond, cycle SD 3.2",4,E smooth + personal map,0.622,13
+"real: 35% respond, cycle SD 3.2",5,A cycle-blind,0.617,70
+"real: 35% respond, cycle SD 3.2",5,C smooth cycle features,0.636,70
+"real: 35% respond, cycle SD 3.2",5,D personal cycle map,0.631,70
+"real: 35% respond, cycle SD 3.2",5,E smooth + personal map,0.629,70
+"real: 35% respond, cycle SD 3.2",6,A cycle-blind,0.646,106
+"real: 35% respond, cycle SD 3.2",6,C smooth cycle features,0.66,106
+"real: 35% respond, cycle SD 3.2",6,D personal cycle map,0.665,106
+"real: 35% respond, cycle SD 3.2",6,E smooth + personal map,0.676,106
+"real: 35% respond, cycle SD 3.2",7,A cycle-blind,0.656,108
+"real: 35% respond, cycle SD 3.2",7,C smooth cycle features,0.668,108
+"real: 35% respond, cycle SD 3.2",7,D personal cycle map,0.666,108
+"real: 35% respond, cycle SD 3.2",7,E smooth + personal map,0.675,108
+"real: 15% respond, strong effect, cycle SD 3.2",3,A cycle-blind,,0
+"real: 15% respond, strong effect, cycle SD 3.2",3,C smooth cycle features,,0
+"real: 15% respond, strong effect, cycle SD 3.2",3,D personal cycle map,,0
+"real: 15% respond, strong effect, cycle SD 3.2",3,E smooth + personal map,,0
+"real: 15% respond, strong effect, cycle SD 3.2",4,A cycle-blind,0.661,8
+"real: 15% respond, strong effect, cycle SD 3.2",4,C smooth cycle features,0.705,8
+"real: 15% respond, strong effect, cycle SD 3.2",4,D personal cycle map,0.714,8
+"real: 15% respond, strong effect, cycle SD 3.2",4,E smooth + personal map,0.714,8
+"real: 15% respond, strong effect, cycle SD 3.2",5,A cycle-blind,0.707,42
+"real: 15% respond, strong effect, cycle SD 3.2",5,C smooth cycle features,0.742,42
+"real: 15% respond, strong effect, cycle SD 3.2",5,D personal cycle map,0.75,42
+"real: 15% respond, strong effect, cycle SD 3.2",5,E smooth + personal map,0.757,42
+"real: 15% respond, strong effect, cycle SD 3.2",6,A cycle-blind,0.735,60
+"real: 15% respond, strong effect, cycle SD 3.2",6,C smooth cycle features,0.753,60
+"real: 15% respond, strong effect, cycle SD 3.2",6,D personal cycle map,0.748,60
+"real: 15% respond, strong effect, cycle SD 3.2",6,E smooth + personal map,0.777,60
+"real: 15% respond, strong effect, cycle SD 3.2",7,A cycle-blind,0.716,61
+"real: 15% respond, strong effect, cycle SD 3.2",7,C smooth cycle features,0.734,61
+"real: 15% respond, strong effect, cycle SD 3.2",7,D personal cycle map,0.75,61
+"real: 15% respond, strong effect, cycle SD 3.2",7,E smooth + personal map,0.756,61

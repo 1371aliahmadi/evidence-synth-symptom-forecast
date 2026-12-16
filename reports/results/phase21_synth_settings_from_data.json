@@ -1,0 +1,136 @@
+{
+ "hyperaktiv": {
+  "adhd_n": 51,
+  "inattentive_ADD_share_of_adhd": 0.451,
+  "stimulants_share_of_adhd": 0.02,
+  "sex_counts_adhd": {
+   "1": 28,
+   "0": 23
+  },
+  "Percent Omissions": {
+   "adhd_median": 1.55,
+   "other_median": 0.62,
+   "adhd_iqr": [
+    0.62,
+    4.95
+   ],
+   "other_iqr": [
+    0.0,
+    1.24
+   ],
+   "n": [
+    50,
+    49
+   ]
+  },
+  "Percent Commissions": {
+   "adhd_median": 56.94,
+   "other_median": 33.33,
+   "adhd_iqr": [
+    42.36,
+    72.22
+   ],
+   "other_iqr": [
+    22.22,
+    47.22
+   ],
+   "n": [
+    50,
+    49
+   ]
+  },
+  "Raw Score HitRT": {
+   "adhd_median": 353.19,
+   "other_median": 362.99,
+   "adhd_iqr": [
+    324.61,
+    414.48
+   ],
+   "other_iqr": [
+    342.34,
+    423.5
+   ],
+   "n": [
+    50,
+    49
+   ]
+  },
+  "Raw Score HitSE": {
+   "adhd_median": 6.46,
+   "other_median": 5.11,
+   "adhd_iqr": [
+    5.26,
+    8.82
+   ],
+   "other_iqr": [
+    3.84,
+    6.28
+   ],
+   "n": [
+    50,
+    49
+   ]
+  }
+ },
+ "cpass_pmdd": {
+  "subjects": 20,
+  "pre_minus_post_in_own_sd_median": 1.32,
+  "iqr": [
+   1.04,
+   1.68
+  ],
+  "note": "PMDD-assessment sample (not all meet PMDD); 'pre' = 7 days before menses, 'post' = days after menses as coded in the data"
+ },
+ "rhr_hrv_between_person_r": {
+  "openmhc_hourly": [
+   -0.15,
+   154
+  ],
+  "lifesnaps": [
+   -0.514,
+   39
+  ],
+  "ifh": [
+   -0.625,
+   21
+  ],
+  "femstate": [
+   -0.539,
+   41
+  ]
+ },
+ "femstate_hrv_second_half_rel": {
+  "women": 39,
+  "mean": -0.05,
+  "sd_between_women": 0.11,
+  "share_lower": 0.821
+ },
+ "inter_item_abs_r_within_person": {
+  "pmdata": [
+   0.308,
+   16
+  ],
+  "ifh_negative_items": [
+   0.362,
+   21
+  ],
+  "ifh_positive_items": [
+   0.37,
+   21
+  ]
+ },
+ "share_days_active_45min": {
+  "pmdata": {
+   "median_person_share": 0.589,
+   "people": 16
+  },
+  "lifesnaps": {
+   "median_person_share": 0.21,
+   "people": 71
+  },
+  "ifh": {
+   "median_person_share": 0.994,
+   "people": 21
+  }
+ }
+}

@@ -1,0 +1,43 @@
+scenario,realized_rr_responders,variant,pp_auroc_responders,pp_auroc_nonresponders,brier_skill_responders,brier_skill_nonresponders,false_alarms_wk_luteal,false_alarms_wk_follicular,precision,p_vs_blind_responders
+"main: 65% of women respond, moderate effect",2.0,A cycle-blind,0.659,0.639,0.064,0.048,0.71,0.53,0.357,
+"main: 65% of women respond, moderate effect",2.0,B 2-bin phase (v1.3),0.673,0.628,0.074,0.043,0.71,0.5,0.371,0.0
+"main: 65% of women respond, moderate effect",2.0,C smooth cycle features,0.677,0.624,0.076,0.042,0.72,0.5,0.371,0.0
+"main: 65% of women respond, moderate effect",2.0,D personal cycle map,0.663,0.633,0.07,0.046,0.74,0.52,0.364,0.0
+"main: 65% of women respond, moderate effect",2.0,E smooth + personal map,0.677,0.625,0.078,0.042,0.73,0.52,0.37,0.0
+"main: 65% of women respond, moderate effect",2.0,"C* smooth, true phase",0.678,0.625,0.078,0.042,0.71,0.53,0.372,0.0
+"main: 65% of women respond, moderate effect",2.0,"E* smooth + map, true phase",0.678,0.624,0.081,0.042,0.73,0.54,0.374,0.0
+few responders: 35% respond,1.96,A cycle-blind,0.657,0.633,0.064,0.05,0.73,0.53,0.353,
+few responders: 35% respond,1.96,B 2-bin phase (v1.3),0.669,0.632,0.07,0.049,0.71,0.54,0.352,0.0
+few responders: 35% respond,1.96,C smooth cycle features,0.668,0.632,0.07,0.049,0.74,0.52,0.352,0.0
+few responders: 35% respond,1.96,D personal cycle map,0.659,0.63,0.068,0.05,0.74,0.52,0.354,0.0002
+few responders: 35% respond,1.96,E smooth + personal map,0.668,0.628,0.073,0.049,0.74,0.52,0.354,0.0
+few responders: 35% respond,1.96,"C* smooth, true phase",0.668,0.632,0.072,0.049,0.74,0.54,0.352,0.0
+few responders: 35% respond,1.96,"E* smooth + map, true phase",0.671,0.633,0.075,0.049,0.73,0.54,0.353,0.0
+"strong (PMDD-like) effect, 65% respond",3.45,A cycle-blind,0.724,0.639,0.117,0.045,0.64,0.48,0.428,
+"strong (PMDD-like) effect, 65% respond",3.45,B 2-bin phase (v1.3),0.763,0.612,0.156,0.028,0.69,0.41,0.457,0.0
+"strong (PMDD-like) effect, 65% respond",3.45,C smooth cycle features,0.768,0.606,0.161,0.025,0.67,0.43,0.458,0.0
+"strong (PMDD-like) effect, 65% respond",3.45,D personal cycle map,0.761,0.631,0.158,0.039,0.73,0.49,0.45,0.0
+"strong (PMDD-like) effect, 65% respond",3.45,E smooth + personal map,0.771,0.612,0.173,0.03,0.72,0.46,0.461,0.0
+"strong (PMDD-like) effect, 65% respond",3.45,"C* smooth, true phase",0.777,0.601,0.174,0.018,0.62,0.48,0.47,0.0
+"strong (PMDD-like) effect, 65% respond",3.45,"E* smooth + map, true phase",0.783,0.604,0.19,0.023,0.71,0.51,0.469,0.0
+"real: 15% respond, cycle SD 3.2",2.01,A cycle-blind,0.655,0.63,0.065,0.048,0.72,0.54,0.346,
+"real: 15% respond, cycle SD 3.2",2.01,B 2-bin phase (v1.3),0.66,0.63,0.067,0.048,0.67,0.58,0.35,0.0017
+"real: 15% respond, cycle SD 3.2",2.01,C smooth cycle features,0.659,0.626,0.067,0.048,0.7,0.57,0.347,0.0009
+"real: 15% respond, cycle SD 3.2",2.01,D personal cycle map,0.656,0.631,0.066,0.048,0.73,0.55,0.347,0.0025
+"real: 15% respond, cycle SD 3.2",2.01,E smooth + personal map,0.663,0.628,0.068,0.048,0.69,0.57,0.348,0.0002
+"real: 15% respond, cycle SD 3.2",2.01,"C* smooth, true phase",0.66,0.627,0.07,0.048,0.67,0.59,0.348,0.0
+"real: 15% respond, cycle SD 3.2",2.01,"E* smooth + map, true phase",0.671,0.628,0.071,0.048,0.67,0.59,0.349,0.0
+"real: 35% respond, cycle SD 3.2",2.02,A cycle-blind,0.646,0.626,0.061,0.048,0.72,0.52,0.352,
+"real: 35% respond, cycle SD 3.2",2.02,B 2-bin phase (v1.3),0.656,0.625,0.067,0.047,0.7,0.53,0.357,0.0
+"real: 35% respond, cycle SD 3.2",2.02,C smooth cycle features,0.659,0.626,0.068,0.047,0.73,0.51,0.357,0.0
+"real: 35% respond, cycle SD 3.2",2.02,D personal cycle map,0.655,0.626,0.066,0.048,0.73,0.52,0.355,0.0
+"real: 35% respond, cycle SD 3.2",2.02,E smooth + personal map,0.664,0.626,0.071,0.047,0.75,0.52,0.356,0.0
+"real: 35% respond, cycle SD 3.2",2.02,"C* smooth, true phase",0.666,0.626,0.072,0.046,0.71,0.53,0.359,0.0
+"real: 35% respond, cycle SD 3.2",2.02,"E* smooth + map, true phase",0.669,0.624,0.076,0.046,0.73,0.54,0.359,0.0
+"real: 15% respond, strong effect, cycle SD 3.2",3.65,A cycle-blind,0.704,0.632,0.098,0.05,0.72,0.53,0.363,
+"real: 15% respond, strong effect, cycle SD 3.2",3.65,B 2-bin phase (v1.3),0.727,0.63,0.112,0.049,0.69,0.53,0.366,0.0
+"real: 15% respond, strong effect, cycle SD 3.2",3.65,C smooth cycle features,0.734,0.629,0.114,0.048,0.72,0.52,0.366,0.0
+"real: 15% respond, strong effect, cycle SD 3.2",3.65,D personal cycle map,0.737,0.631,0.123,0.048,0.73,0.53,0.37,0.0
+"real: 15% respond, strong effect, cycle SD 3.2",3.65,E smooth + personal map,0.746,0.629,0.133,0.047,0.72,0.52,0.375,0.0
+"real: 15% respond, strong effect, cycle SD 3.2",3.65,"C* smooth, true phase",0.739,0.626,0.124,0.047,0.68,0.55,0.372,0.0
+"real: 15% respond, strong effect, cycle SD 3.2",3.65,"E* smooth + map, true phase",0.765,0.626,0.156,0.046,0.69,0.57,0.38,0.0

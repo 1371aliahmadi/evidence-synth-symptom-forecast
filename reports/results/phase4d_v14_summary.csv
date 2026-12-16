@@ -1,0 +1,40 @@
+dataset,labels,target,model,test_days,persons_brier,persons_auroc,base_rate,brier_skill_within,share_persons_better_than_own_rate,wilcoxon_p_brier,pp_auroc_median,pp_auroc_iqr,wilcoxon_p_auroc,pooled_auroc,persons,r2_skill_vs_usual_within,share_persons_better_than_usual,wilcoxon_p,pp_spearman_median
+pmdata,fix,hard day tomorrow,persist,1028,16.0,15.0,0.19,0.0138,0.625,0.2744,0.563,"[0.472, 0.655]",0.1514,0.629,,,,,
+pmdata,fix,hard day tomorrow,logistic,1028,16.0,15.0,0.19,-0.0235,0.438,0.6322,0.542,"[0.509, 0.615]",0.0303,0.64,,,,,
+pmdata,fix,hard day tomorrow,gboost,1028,16.0,15.0,0.19,-0.0009,0.562,0.9799,0.545,"[0.476, 0.597]",0.0637,0.648,,,,,
+pmdata,fix,hard day today (wearables only),logistic,1000,16.0,15.0,0.183,-0.0865,0.312,0.029,0.552,"[0.464, 0.613]",0.1688,0.581,,,,,
+pmdata,fix,hard day today (wearables only),gboost,1000,16.0,15.0,0.183,-0.0542,0.312,0.2114,0.554,"[0.466, 0.636]",0.0833,0.634,,,,,
+pmdata,roll,hard day tomorrow,persist,934,16.0,16.0,0.232,0.0811,1.0,0.0,0.521,"[0.489, 0.595]",0.0934,0.546,,,,,
+pmdata,roll,hard day tomorrow,logistic,934,16.0,16.0,0.232,0.046,0.812,0.0131,0.567,"[0.533, 0.604]",0.0063,0.578,,,,,
+pmdata,roll,hard day tomorrow,gboost,934,16.0,16.0,0.232,0.0172,0.562,0.6322,0.508,"[0.47, 0.638]",0.2522,0.566,,,,,
+pmdata,roll,hard day today (wearables only),logistic,934,16.0,16.0,0.232,-0.0295,0.312,0.1754,0.536,"[0.476, 0.593]",0.3225,0.495,,,,,
+pmdata,roll,hard day today (wearables only),gboost,934,16.0,16.0,0.232,-0.0313,0.375,0.2312,0.494,"[0.444, 0.643]",0.6322,0.516,,,,,
+pmdata,roll,how much worse than usual tomorrow (z),persist,934,,,,,,,,,,,16.0,-0.0166,0.375,0.4954,0.145
+pmdata,roll,how much worse than usual tomorrow (z),ridge,934,,,,,,,,,,,16.0,0.0109,0.625,0.8209,0.148
+pmdata,roll,how much worse than usual tomorrow (z),gboost,934,,,,,,,,,,,16.0,0.0274,0.5,0.2522,0.139
+lifesnaps,fix,hard day tomorrow,persist,1263,43.0,43.0,0.325,-0.0318,0.372,0.0375,0.492,"[0.386, 0.603]",0.9352,0.614,,,,,
+lifesnaps,fix,hard day tomorrow,logistic,1263,43.0,43.0,0.325,-0.0552,0.395,0.0125,0.543,"[0.497, 0.639]",0.0143,0.604,,,,,
+lifesnaps,fix,hard day tomorrow,gboost,1263,43.0,43.0,0.325,-0.0418,0.395,0.0476,0.524,"[0.45, 0.608]",0.2112,0.621,,,,,
+lifesnaps,fix,hard day today (wearables only),logistic,1114,41.0,42.0,0.333,-0.0698,0.317,0.0025,0.548,"[0.429, 0.675]",0.0736,0.581,,,,,
+lifesnaps,fix,hard day today (wearables only),gboost,1114,41.0,42.0,0.333,-0.045,0.366,0.058,0.554,"[0.467, 0.633]",0.2064,0.625,,,,,
+lifesnaps,roll,hard day tomorrow,persist,1008,36.0,41.0,0.313,0.0493,0.611,0.0168,0.533,"[0.39, 0.662]",0.309,0.58,,,,,
+lifesnaps,roll,hard day tomorrow,logistic,1008,36.0,41.0,0.313,0.0273,0.583,0.2716,0.533,"[0.432, 0.643]",0.3038,0.591,,,,,
+lifesnaps,roll,hard day tomorrow,gboost,1008,36.0,41.0,0.313,0.0171,0.556,0.4697,0.522,"[0.391, 0.617]",0.6818,0.576,,,,,
+lifesnaps,roll,hard day today (wearables only),logistic,958,35.0,40.0,0.314,0.0295,0.6,0.0475,0.578,"[0.441, 0.686]",0.0599,0.582,,,,,
+lifesnaps,roll,hard day today (wearables only),gboost,958,35.0,40.0,0.314,0.0106,0.514,0.802,0.562,"[0.448, 0.612]",0.0831,0.572,,,,,
+lifesnaps,roll,how much worse than usual tomorrow (z),persist,1003,,,,,,,,,,,36.0,-0.0892,0.333,0.0082,0.098
+lifesnaps,roll,how much worse than usual tomorrow (z),ridge,1003,,,,,,,,,,,36.0,-0.0149,0.528,0.8828,0.047
+lifesnaps,roll,how much worse than usual tomorrow (z),gboost,1003,,,,,,,,,,,36.0,-0.0051,0.5,0.8951,0.099
+openmhc_hourly,fix,hard day tomorrow,persist,8536,437.0,296.0,0.235,0.0813,0.476,0.1023,0.592,"[0.428, 0.77]",0.0,0.769,,,,,
+openmhc_hourly,fix,hard day tomorrow,logistic,8536,437.0,296.0,0.235,0.0903,0.51,0.0892,0.612,"[0.436, 0.759]",0.0,0.771,,,,,
+openmhc_hourly,fix,hard day tomorrow,gboost,8536,437.0,296.0,0.235,0.1194,0.54,0.0019,0.579,"[0.415, 0.749]",0.0,0.8,,,,,
+openmhc_hourly,fix,hard day today (wearables only),logistic,2820,143.0,103.0,0.216,-0.2464,0.28,0.0,0.545,"[0.4, 0.703]",0.0844,0.542,,,,,
+openmhc_hourly,fix,hard day today (wearables only),gboost,2820,143.0,103.0,0.216,-0.0761,0.364,0.0,0.5,"[0.282, 0.662]",0.6944,0.694,,,,,
+openmhc_hourly,roll,hard day tomorrow,persist,5998,229.0,275.0,0.212,0.1085,0.524,0.0686,0.542,"[0.357, 0.691]",0.095,0.707,,,,,
+openmhc_hourly,roll,hard day tomorrow,logistic,5998,229.0,275.0,0.212,0.1068,0.52,0.0976,0.516,"[0.333, 0.717]",0.1364,0.716,,,,,
+openmhc_hourly,roll,hard day tomorrow,gboost,5998,229.0,275.0,0.212,0.123,0.59,0.0019,0.556,"[0.333, 0.714]",0.0781,0.748,,,,,
+openmhc_hourly,roll,hard day today (wearables only),logistic,2068,76.0,93.0,0.186,-0.0902,0.289,0.0,0.444,"[0.273, 0.6]",0.0879,0.479,,,,,
+openmhc_hourly,roll,hard day today (wearables only),gboost,2068,76.0,93.0,0.186,-0.0375,0.342,0.0066,0.452,"[0.315, 0.65]",0.2749,0.582,,,,,
+openmhc_hourly,roll,how much worse than usual tomorrow (z),persist,5427,,,,,,,,,,,208.0,0.1388,0.673,0.0,0.288
+openmhc_hourly,roll,how much worse than usual tomorrow (z),ridge,5427,,,,,,,,,,,208.0,0.1306,0.692,0.0,0.149
+openmhc_hourly,roll,how much worse than usual tomorrow (z),gboost,5427,,,,,,,,,,,208.0,0.1364,0.663,0.0,0.164

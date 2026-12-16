@@ -1,0 +1,6 @@
+dataset,label,variant,horizon,inputs,model,people_B,auroc_B,auroc_rule_B,gain_B,gain_B_ci_low,gain_B_ci_high,per_person_median_B,confirmed
+openmhc_hourly,badness,q70_w28,now,checkin,lightgbm,218,0.7135,0.672,0.0415,0.0218,0.0597,0.5546,True
+openmhc_hourly,badness,q70_w28,+1,checkin,lightgbm,218,0.7135,0.6721,0.0414,0.0217,0.0596,0.5546,True
+openmhc_hourly,badness,q70_w28,any3,checkin,logistic,217,0.6935,0.6532,0.0404,0.0276,0.0508,0.4722,True
+openmhc_hourly,lab_happiness,q80_w28,any3,checkin,logistic,217,0.6849,0.6436,0.0413,0.0283,0.0532,0.4857,True
+openmhc_hourly,badness,q80_w28,any3,checkin,logistic,217,0.6849,0.6436,0.0413,0.0283,0.0532,0.4857,True

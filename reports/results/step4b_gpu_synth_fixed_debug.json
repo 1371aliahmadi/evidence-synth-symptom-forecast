@@ -1,0 +1,57 @@
+{
+ "q4": {
+  "women": {
+   "train": 93,
+   "val": 18,
+   "bench": 20
+  },
+  "models": {
+   "lightgbm": {
+    "val_auroc": 0.8923076923076922,
+    "bench_auroc": 0.6666666666666667,
+    "bench_pr_auc": 0.2159090909090909,
+    "bench_base_rate": 0.1
+   },
+   "logistic": {
+    "val_auroc": 0.9384615384615385,
+    "bench_auroc": 0.5,
+    "bench_pr_auc": 0.55,
+    "bench_base_rate": 0.1
+   },
+   "tabpfn_v3": {
+    "val_auroc": 0.9384615384615385,
+    "bench_auroc": 0.6388888888888888,
+    "bench_pr_auc": 0.3214285714285714,
+    "bench_base_rate": 0.1
+   },
+   "tabiclv2": {
+    "val_auroc": 0.9076923076923076,
+    "bench_auroc": 0.7777777777777779,
+    "bench_pr_auc": 0.3611111111111111,
+    "bench_base_rate": 0.1
+   },
+   "autogluon": {
+    "val_auroc": 0.9384615384615385,
+    "bench_auroc": 0.6666666666666666,
+    "bench_pr_auc": 0.3269230769230769,
+    "bench_base_rate": 0.1
+   },
+   "hyb_stack": {
+    "val_auroc": 0.9076923076923076,
+    "bench_auroc": 0.638888888888889,
+    "bench_pr_auc": 0.3214285714285714,
+    "bench_base_rate": 0.1
+   }
+  },
+  "repro_lightgbm_val_diff": 0.006602293627610112,
+  "overall_winner": "logistic"
+ },
+ "_status": {
+  "lightgbm": "ok",
+  "logistic": "ok",
+  "tabpfn_v3": "ok",
+  "tabiclv2": "ok",
+  "autogluon": "ok"
+ },
+ "_fake_models": false
+}

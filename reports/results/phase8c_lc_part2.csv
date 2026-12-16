@@ -1,0 +1,21 @@
+scenario,cycle,variant,pp_auroc_responders,n
+"strong (PMDD-like) effect, 65% respond",3,A cycle-blind,,0
+"strong (PMDD-like) effect, 65% respond",3,C smooth cycle features,,0
+"strong (PMDD-like) effect, 65% respond",3,D personal cycle map,,0
+"strong (PMDD-like) effect, 65% respond",3,E smooth + personal map,,0
+"strong (PMDD-like) effect, 65% respond",4,A cycle-blind,0.687,34
+"strong (PMDD-like) effect, 65% respond",4,C smooth cycle features,0.73,34
+"strong (PMDD-like) effect, 65% respond",4,D personal cycle map,0.693,34
+"strong (PMDD-like) effect, 65% respond",4,E smooth + personal map,0.74,34
+"strong (PMDD-like) effect, 65% respond",5,A cycle-blind,0.697,160
+"strong (PMDD-like) effect, 65% respond",5,C smooth cycle features,0.749,160
+"strong (PMDD-like) effect, 65% respond",5,D personal cycle map,0.73,160
+"strong (PMDD-like) effect, 65% respond",5,E smooth + personal map,0.75,160
+"strong (PMDD-like) effect, 65% respond",6,A cycle-blind,0.701,203
+"strong (PMDD-like) effect, 65% respond",6,C smooth cycle features,0.762,203
+"strong (PMDD-like) effect, 65% respond",6,D personal cycle map,0.745,203
+"strong (PMDD-like) effect, 65% respond",6,E smooth + personal map,0.771,203
+"strong (PMDD-like) effect, 65% respond",7,A cycle-blind,0.734,207
+"strong (PMDD-like) effect, 65% respond",7,C smooth cycle features,0.776,207
+"strong (PMDD-like) effect, 65% respond",7,D personal cycle map,0.77,207
+"strong (PMDD-like) effect, 65% respond",7,E smooth + personal map,0.783,207

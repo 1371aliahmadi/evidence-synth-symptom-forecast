@@ -1,0 +1,24 @@
+dataset,labels,target,model,people,test_days,base_rate,pp_auroc_median,ci95,p_vs_0.5,brier_skill_vs_own_rate,diff_vs_WC,diff_ci95,p_vs_WC
+femstate,roll,harder day tomorrow,persistence,38,1610,0.275,0.738,"[0.698, 0.804]",0.0,0.3137,-0.041,"[-0.053, -0.017]",0.0183
+femstate,roll,harder day tomorrow,W,38,1610,0.275,0.479,"[0.44, 0.534]",0.5716,0.0003,-0.284,"[-0.334, -0.229]",0.0
+femstate,roll,harder day tomorrow,C,38,1610,0.275,0.81,"[0.761, 0.861]",0.0,0.3265,0.014,"[0.0, 0.029]",0.0059
+femstate,roll,harder day tomorrow,WC,38,1610,0.275,0.783,"[0.724, 0.851]",0.0,0.3072,,,
+femstate,roll,harder day tomorrow,SH,38,1610,0.275,0.717,"[0.657, 0.787]",0.0,0.213,-0.034,"[-0.072, -0.015]",0.001
+femstate,roll,harder day tomorrow,W+cyc,38,1610,0.275,0.491,"[0.446, 0.534]",0.5563,-0.011,-0.296,"[-0.355, -0.233]",0.0
+femstate,roll,harder day tomorrow,WC+cyc,38,1610,0.275,0.758,"[0.731, 0.833]",0.0,0.3029,-0.008,"[-0.015, 0.003]",0.0925
+femstate,fix,harder day tomorrow,persistence,36,1837,0.331,0.776,"[0.696, 0.817]",0.0,0.301,-0.028,"[-0.058, 0.004]",0.032
+femstate,fix,harder day tomorrow,W,36,1837,0.331,0.521,"[0.458, 0.629]",0.414,-0.0263,-0.217,"[-0.268, -0.175]",0.0
+femstate,fix,harder day tomorrow,C,36,1837,0.331,0.804,"[0.782, 0.859]",0.0,0.3018,0.007,"[-0.003, 0.043]",0.1099
+femstate,fix,harder day tomorrow,WC,36,1837,0.331,0.801,"[0.748, 0.846]",0.0,0.3081,,,
+femstate,fix,harder day tomorrow,SH,36,1837,0.331,0.753,"[0.635, 0.801]",0.0,0.1939,-0.048,"[-0.097, -0.024]",0.0005
+femstate,fix,harder day tomorrow,W+cyc,36,1837,0.331,0.54,"[0.472, 0.61]",0.0978,-0.0367,-0.216,"[-0.288, -0.14]",0.0
+femstate,fix,harder day tomorrow,WC+cyc,36,1837,0.331,0.772,"[0.724, 0.816]",0.0,0.2951,-0.014,"[-0.026, -0.007]",0.004
+femstate,roll,moodswing tomorrow,persistence,28,1492,0.201,0.855,"[0.801, 0.902]",0.0,0.4073,0.119,"[0.055, 0.184]",0.0001
+femstate,roll,moodswing tomorrow,WC,28,1492,0.201,0.709,"[0.592, 0.781]",0.0004,-0.0083,,,
+femstate,roll,moodswing tomorrow,WC+item,28,1492,0.201,0.827,"[0.796, 0.874]",0.0,0.3556,0.119,"[0.063, 0.169]",0.0
+femstate,roll,stress tomorrow,persistence,36,1437,0.182,0.863,"[0.782, 0.909]",0.0,0.3947,0.064,"[-0.003, 0.157]",0.0086
+femstate,roll,stress tomorrow,WC,36,1437,0.182,0.704,"[0.613, 0.795]",0.0,0.1033,,,
+femstate,roll,stress tomorrow,WC+item,36,1437,0.182,0.785,"[0.732, 0.853]",0.0,0.3651,0.066,"[0.024, 0.109]",0.0009
+femstate,roll,fatigue tomorrow,persistence,34,1398,0.231,0.83,"[0.773, 0.872]",0.0,0.3689,0.178,"[0.092, 0.273]",0.0
+femstate,roll,fatigue tomorrow,WC,34,1398,0.231,0.641,"[0.544, 0.67]",0.0011,0.0879,,,
+femstate,roll,fatigue tomorrow,WC+item,34,1398,0.231,0.794,"[0.733, 0.828]",0.0,0.2987,0.098,"[0.052, 0.16]",0.0

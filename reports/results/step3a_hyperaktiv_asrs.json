@@ -1,0 +1,31 @@
+{
+ "note": "ASRS total only (single items not in the dataset); controls are clinic patients without ADHD",
+ "item_columns_available": [
+  "ASRS"
+ ],
+ "adhd_vs_other": {
+  "n": [
+   49,
+   47
+  ],
+  "mean": [
+   47.5,
+   32.7
+  ],
+  "smd": 1.25
+ },
+ "within_adhd_by_type": {
+  "combined": {
+   "n": 26,
+   "mean": 50.3
+  },
+  "inattentive_only": {
+   "n": 23,
+   "mean": 44.3
+  }
+ },
+ "sex_codes_counts": {
+  "1": 53,
+  "0": 50
+ }
+}

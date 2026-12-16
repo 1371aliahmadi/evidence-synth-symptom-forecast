@@ -1,0 +1,8 @@
+dataset,item,signal,persons,median_within_r,share_same_sign,p,persons_auroc,flag_auroc_median,p_bh
+openmhc_hourly,unhappy,sleep_onset_h,36,-0.066,0.611,0.05327,23,0.467,0.37288
+openmhc_hourly,unhappy,hr_night,46,0.046,0.609,0.34518,23,0.469,0.60407
+openmhc_hourly,unhappy,active_min,95,-0.037,0.537,0.4772,54,0.513,0.66807
+openmhc_hourly,unhappy,hrv,82,0.034,0.561,0.27223,44,0.539,0.60407
+openmhc_hourly,unhappy,steps,96,-0.03,0.542,0.12991,54,0.484,0.4547
+openmhc_hourly,unhappy,rhr,89,0.017,0.517,0.98672,49,0.512,0.98672
+openmhc_hourly,unhappy,sleep_min,36,0.008,0.5,0.89575,23,0.53,0.98672

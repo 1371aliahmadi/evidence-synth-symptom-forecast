@@ -1,0 +1,4 @@
+dataset,model,n_days,base_rate,auroc,pr_auc,auroc_ci95,per_person_auroc_median,persons_scored
+pmdata,global: wearable only,512,0.199,0.553,0.226,"[0.507, 0.611]",0.55,15
+lifesnaps,global: wearable only,557,0.312,0.574,0.37,"[0.517, 0.631]",0.556,35
+openmhc,global: wearable only,800,0.219,0.527,0.234,"[0.491, 0.564]",0.549,34

@@ -1,0 +1,41 @@
+dataset,inputs,block,model,days,people,brier_skill,pp_brier_skill_median,pp_auroc_median,auroc_ci95
+ifh,C,1,static,503,21,0.033,0.0554,,
+ifh,C,1,retrained,503,21,0.033,0.0554,,
+ifh,C,1,recal,503,21,0.0335,0.0466,,
+ifh,C,1,bias,503,21,0.0341,0.0397,,
+ifh,C,2,static,501,21,0.0915,0.0736,,
+ifh,C,2,retrained,501,21,0.0847,0.084,,
+ifh,C,2,recal,501,21,0.0561,0.026,,
+ifh,C,2,bias,501,21,0.0714,0.0759,,
+ifh,C,3,static,501,21,0.025,0.0228,,
+ifh,C,3,retrained,501,21,0.0304,0.0204,,
+ifh,C,3,recal,501,21,0.0095,0.0097,,
+ifh,C,3,bias,501,21,0.0162,0.0122,,
+ifh,C,4,static,488,21,0.0619,0.0574,,
+ifh,C,4,retrained,488,21,0.0739,0.0846,,
+ifh,C,4,recal,488,21,0.0695,0.0667,,
+ifh,C,4,bias,488,21,0.0699,0.0716,,
+ifh,C,all,static,1993,20,,,0.61,"[0.593, 0.664]"
+ifh,C,all,retrained,1993,20,,,0.61,"[0.589, 0.666]"
+ifh,C,all,recal,1993,20,,,0.57,"[0.53, 0.636]"
+ifh,C,all,bias,1993,20,,,0.589,"[0.561, 0.641]"
+ifh,WC,1,static,503,21,0.004,0.0178,,
+ifh,WC,1,retrained,503,21,0.004,0.0178,,
+ifh,WC,1,recal,503,21,0.0132,0.0055,,
+ifh,WC,1,bias,503,21,0.0123,0.0068,,
+ifh,WC,2,static,501,21,0.0701,0.0503,,
+ifh,WC,2,retrained,501,21,0.076,0.0536,,
+ifh,WC,2,recal,501,21,0.0389,0.0312,,
+ifh,WC,2,bias,501,21,0.0565,0.0383,,
+ifh,WC,3,static,501,21,0.0228,0.0205,,
+ifh,WC,3,retrained,501,21,0.0205,0.0309,,
+ifh,WC,3,recal,501,21,0.0013,-0.0032,,
+ifh,WC,3,bias,501,21,0.0079,0.0056,,
+ifh,WC,4,static,488,21,0.0083,0.0124,,
+ifh,WC,4,retrained,488,21,0.0434,0.0269,,
+ifh,WC,4,recal,488,21,0.0458,0.0171,,
+ifh,WC,4,bias,488,21,0.0478,0.0421,,
+ifh,WC,all,static,1993,20,,,0.572,"[0.536, 0.621]"
+ifh,WC,all,retrained,1993,20,,,0.58,"[0.543, 0.605]"
+ifh,WC,all,recal,1993,20,,,0.551,"[0.517, 0.578]"
+ifh,WC,all,bias,1993,20,,,0.565,"[0.531, 0.583]"

@@ -1,0 +1,238 @@
+[
+ {
+  "dataset": "pmdata",
+  "labels": "fix",
+  "target": "hard day tomorrow",
+  "model": "persist",
+  "test_days": 1028,
+  "persons_brier": 16,
+  "persons_auroc": 15,
+  "base_rate": 0.19,
+  "brier_skill_within": 0.0138,
+  "share_persons_better_than_own_rate": 0.625,
+  "wilcoxon_p_brier": 0.2744,
+  "pp_auroc_median": 0.563,
+  "pp_auroc_iqr": [
+   0.472,
+   0.655
+  ],
+  "wilcoxon_p_auroc": 0.1514,
+  "pooled_auroc": 0.629
+ },
+ {
+  "dataset": "pmdata",
+  "labels": "fix",
+  "target": "hard day tomorrow",
+  "model": "logistic",
+  "test_days": 1028,
+  "persons_brier": 16,
+  "persons_auroc": 15,
+  "base_rate": 0.19,
+  "brier_skill_within": -0.0235,
+  "share_persons_better_than_own_rate": 0.438,
+  "wilcoxon_p_brier": 0.6322,
+  "pp_auroc_median": 0.542,
+  "pp_auroc_iqr": [
+   0.509,
+   0.615
+  ],
+  "wilcoxon_p_auroc": 0.0303,
+  "pooled_auroc": 0.64
+ },
+ {
+  "dataset": "pmdata",
+  "labels": "fix",
+  "target": "hard day tomorrow",
+  "model": "gboost",
+  "test_days": 1028,
+  "persons_brier": 16,
+  "persons_auroc": 15,
+  "base_rate": 0.19,
+  "brier_skill_within": -0.0009,
+  "share_persons_better_than_own_rate": 0.562,
+  "wilcoxon_p_brier": 0.9799,
+  "pp_auroc_median": 0.545,
+  "pp_auroc_iqr": [
+   0.476,
+   0.597
+  ],
+  "wilcoxon_p_auroc": 0.0637,
+  "pooled_auroc": 0.648
+ },
+ {
+  "dataset": "pmdata",
+  "labels": "fix",
+  "target": "hard day today (wearables only)",
+  "model": "logistic",
+  "test_days": 1000,
+  "persons_brier": 16,
+  "persons_auroc": 15,
+  "base_rate": 0.183,
+  "brier_skill_within": -0.0865,
+  "share_persons_better_than_own_rate": 0.312,
+  "wilcoxon_p_brier": 0.029,
+  "pp_auroc_median": 0.552,
+  "pp_auroc_iqr": [
+   0.464,
+   0.613
+  ],
+  "wilcoxon_p_auroc": 0.1688,
+  "pooled_auroc": 0.581
+ },
+ {
+  "dataset": "pmdata",
+  "labels": "fix",
+  "target": "hard day today (wearables only)",
+  "model": "gboost",
+  "test_days": 1000,
+  "persons_brier": 16,
+  "persons_auroc": 15,
+  "base_rate": 0.183,
+  "brier_skill_within": -0.0542,
+  "share_persons_better_than_own_rate": 0.312,
+  "wilcoxon_p_brier": 0.2114,
+  "pp_auroc_median": 0.554,
+  "pp_auroc_iqr": [
+   0.466,
+   0.636
+  ],
+  "wilcoxon_p_auroc": 0.0833,
+  "pooled_auroc": 0.634
+ },
+ {
+  "dataset": "pmdata",
+  "labels": "roll",
+  "target": "hard day tomorrow",
+  "model": "persist",
+  "test_days": 934,
+  "persons_brier": 16,
+  "persons_auroc": 16,
+  "base_rate": 0.232,
+  "brier_skill_within": 0.0811,
+  "share_persons_better_than_own_rate": 1.0,
+  "wilcoxon_p_brier": 0.0,
+  "pp_auroc_median": 0.521,
+  "pp_auroc_iqr": [
+   0.489,
+   0.595
+  ],
+  "wilcoxon_p_auroc": 0.0934,
+  "pooled_auroc": 0.546
+ },
+ {
+  "dataset": "pmdata",
+  "labels": "roll",
+  "target": "hard day tomorrow",
+  "model": "logistic",
+  "test_days": 934,
+  "persons_brier": 16,
+  "persons_auroc": 16,
+  "base_rate": 0.232,
+  "brier_skill_within": 0.046,
+  "share_persons_better_than_own_rate": 0.812,
+  "wilcoxon_p_brier": 0.0131,
+  "pp_auroc_median": 0.567,
+  "pp_auroc_iqr": [
+   0.533,
+   0.604
+  ],
+  "wilcoxon_p_auroc": 0.0063,
+  "pooled_auroc": 0.578
+ },
+ {
+  "dataset": "pmdata",
+  "labels": "roll",
+  "target": "hard day tomorrow",
+  "model": "gboost",
+  "test_days": 934,
+  "persons_brier": 16,
+  "persons_auroc": 16,
+  "base_rate": 0.232,
+  "brier_skill_within": 0.0172,
+  "share_persons_better_than_own_rate": 0.562,
+  "wilcoxon_p_brier": 0.6322,
+  "pp_auroc_median": 0.508,
+  "pp_auroc_iqr": [
+   0.47,
+   0.638
+  ],
+  "wilcoxon_p_auroc": 0.2522,
+  "pooled_auroc": 0.566
+ },
+ {
+  "dataset": "pmdata",
+  "labels": "roll",
+  "target": "hard day today (wearables only)",
+  "model": "logistic",
+  "test_days": 934,
+  "persons_brier": 16,
+  "persons_auroc": 16,
+  "base_rate": 0.232,
+  "brier_skill_within": -0.0295,
+  "share_persons_better_than_own_rate": 0.312,
+  "wilcoxon_p_brier": 0.1754,
+  "pp_auroc_median": 0.536,
+  "pp_auroc_iqr": [
+   0.476,
+   0.593
+  ],
+  "wilcoxon_p_auroc": 0.3225,
+  "pooled_auroc": 0.495
+ },
+ {
+  "dataset": "pmdata",
+  "labels": "roll",
+  "target": "hard day today (wearables only)",
+  "model": "gboost",
+  "test_days": 934,
+  "persons_brier": 16,
+  "persons_auroc": 16,
+  "base_rate": 0.232,
+  "brier_skill_within": -0.0313,
+  "share_persons_better_than_own_rate": 0.375,
+  "wilcoxon_p_brier": 0.2312,
+  "pp_auroc_median": 0.494,
+  "pp_auroc_iqr": [
+   0.444,
+   0.643
+  ],
+  "wilcoxon_p_auroc": 0.6322,
+  "pooled_auroc": 0.516
+ },
+ {
+  "dataset": "pmdata",
+  "labels": "roll",
+  "target": "how much worse than usual tomorrow (z)",
+  "model": "persist",
+  "test_days": 934,
+  "persons": 16,
+  "r2_skill_vs_usual_within": -0.0166,
+  "share_persons_better_than_usual": 0.375,
+  "wilcoxon_p": 0.4954,
+  "pp_spearman_median": 0.145
+ },
+ {
+  "dataset": "pmdata",
+  "labels": "roll",
+  "target": "how much worse than usual tomorrow (z)",
+  "model": "ridge",
+  "test_days": 934,
+  "persons": 16,
+  "r2_skill_vs_usual_within": 0.0109,
+  "share_persons_better_than_usual": 0.625,
+  "wilcoxon_p": 0.8209,
+  "pp_spearman_median": 0.148
+ },
+ {
+  "dataset": "pmdata",
+  "labels": "roll",
+  "target": "how much worse than usual tomorrow (z)",
+  "model": "gboost",
+  "test_days": 934,
+  "persons": 16,
+  "r2_skill_vs_usual_within": 0.0274,
+  "share_persons_better_than_usual": 0.5,
+  "wilcoxon_p": 0.2522,
+  "pp_spearman_median": 0.139
+ }
+]

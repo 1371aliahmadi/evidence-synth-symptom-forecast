@@ -1,0 +1,14 @@
+features,chosen,val_auroc,test_auroc,test_auroc_ci95,per_person_auroc_median,brier,brier_baseline,alerts_per_week,alert_precision,base_rate,walk_forward_auroc,walk_forward_ci95,walk_forward_per_person_median,dataset,persons
+check-in only,"lgb {'n': 100, 'leaves': 7, 'mcs': 60}",0.627,0.648,"[np.float64(0.555), np.float64(0.729)]",0.524,0.167,0.172,0.16,0.5,0.221,0.625,"[np.float64(0.541), np.float64(0.703)]",0.617,pmdata,16
+wearable only,"lgb {'n': 250, 'leaves': 15, 'mcs': 25}",0.508,0.445,"[np.float64(0.365), np.float64(0.535)]",0.46,0.177,0.172,0.16,0.0,0.221,0.515,"[np.float64(0.456), np.float64(0.563)]",0.489,pmdata,16
+wearable + check-in,"lgb {'n': 250, 'leaves': 7, 'mcs': 60}",0.603,0.634,"[np.float64(0.541), np.float64(0.713)]",0.556,0.1714,0.172,0.41,0.3,0.221,0.593,"[np.float64(0.512), np.float64(0.652)]",0.553,pmdata,16
+check-in only,"lgb {'n': 100, 'leaves': 7, 'mcs': 60}",0.609,0.58,"[np.float64(0.504), np.float64(0.647)]",0.471,0.2126,0.2162,0.17,0.667,0.316,0.579,"[np.float64(0.523), np.float64(0.631)]",0.429,lifesnaps,36
+wearable only,lr {'C': 3.0},0.565,0.543,"[np.float64(0.482), np.float64(0.607)]",0.516,0.2154,0.2162,1.11,0.333,0.316,0.568,"[np.float64(0.524), np.float64(0.609)]",0.591,lifesnaps,36
+wearable + check-in,lr {'C': 3.0},0.582,0.555,"[np.float64(0.489), np.float64(0.61)]",0.533,0.2149,0.2162,1.34,0.362,0.316,0.582,"[np.float64(0.541), np.float64(0.622)]",0.571,lifesnaps,36
+check-in only,"lgb {'n': 100, 'leaves': 15, 'mcs': 60}",0.741,0.761,"[np.float64(0.695), np.float64(0.827)]",0.424,0.1682,0.2031,0.19,0.643,0.279,0.77,"[np.float64(0.711), np.float64(0.821)]",0.534,openmhc,81
+wearable only,lr {'C': 0.03},0.536,0.489,"[np.float64(0.436), np.float64(0.543)]",0.56,0.2014,0.2031,0.11,0.375,0.279,0.519,"[np.float64(0.486), np.float64(0.552)]",0.547,openmhc,81
+wearable + check-in,lr {'C': 3.0},0.722,0.732,"[np.float64(0.643), np.float64(0.814)]",0.423,0.1692,0.2031,0.19,1.0,0.279,0.724,"[np.float64(0.665), np.float64(0.78)]",0.559,openmhc,81
+check-in only,"lgb {'n': 100, 'leaves': 7, 'mcs': 60}",0.783,0.734,"[np.float64(0.663), np.float64(0.811)]",0.433,0.1575,0.1802,0.3,0.552,0.236,0.767,"[np.float64(0.715), np.float64(0.806)]",0.525,openmhc_hourly,101
+wearable only,"lgb {'n': 100, 'leaves': 7, 'mcs': 25}",0.56,0.547,"[np.float64(0.495), np.float64(0.595)]",0.613,0.1797,0.1802,0.11,0.273,0.236,0.567,"[np.float64(0.515), np.float64(0.614)]",0.533,openmhc_hourly,101
+wearable + check-in,"lgb {'n': 100, 'leaves': 7, 'mcs': 60}",0.769,0.724,"[np.float64(0.662), np.float64(0.794)]",0.528,0.1592,0.1802,0.22,0.5,0.236,0.745,"[np.float64(0.702), np.float64(0.792)]",0.615,openmhc_hourly,101
+APP feature set,"lgb {'n': 100, 'leaves': 15, 'mcs': 60}",0.59,0.594,"[np.float64(0.537), np.float64(0.647)]",0.5,0.1946,0.197,0.15,0.467,0.27,0.592,"[np.float64(0.545), np.float64(0.632)]",0.512,pmdata+lifesnaps,52

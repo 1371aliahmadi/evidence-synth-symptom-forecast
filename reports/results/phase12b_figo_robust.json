@@ -1,0 +1,32 @@
+{
+ "creighton": {
+  "women": 409,
+  "FIGO spread rule (as before)": {
+   "worth_checking": 108,
+   "share_worth_checking": 0.264,
+   "keep_an_eye_on": 56,
+   "share_keep_an_eye_on": 0.137
+  },
+  "robust: one outlier cycle ignored": {
+   "worth_checking": 58,
+   "share_worth_checking": 0.142,
+   "keep_an_eye_on": 62,
+   "share_keep_an_eye_on": 0.152
+  }
+ },
+ "menstruationdata": {
+  "women": 198,
+  "FIGO spread rule (as before)": {
+   "worth_checking": 93,
+   "share_worth_checking": 0.47,
+   "keep_an_eye_on": 17,
+   "share_keep_an_eye_on": 0.086
+  },
+  "robust: one outlier cycle ignored": {
+   "worth_checking": 56,
+   "share_worth_checking": 0.283,
+   "keep_an_eye_on": 39,
+   "share_keep_an_eye_on": 0.197
+  }
+ }
+}

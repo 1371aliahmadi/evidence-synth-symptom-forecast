@@ -1,0 +1,110 @@
+[
+ {
+  "dataset": "pmdata",
+  "target": "T1",
+  "model": "persist",
+  "persons": 16,
+  "test_days": 757,
+  "r2_skill_vs_usual": 0.026,
+  "r2_skill_vs_persistence": 0.0,
+  "share_persons_better_than_usual": 0.625,
+  "wilcoxon_p": 0.3484,
+  "pp_spearman_median": -0.016
+ },
+ {
+  "dataset": "pmdata",
+  "target": "T1",
+  "model": "ridge",
+  "persons": 16,
+  "test_days": 757,
+  "r2_skill_vs_usual": 0.011,
+  "r2_skill_vs_persistence": -0.015,
+  "share_persons_better_than_usual": 0.5,
+  "wilcoxon_p": 0.8603,
+  "pp_spearman_median": 0.115
+ },
+ {
+  "dataset": "pmdata",
+  "target": "T1",
+  "model": "gboost",
+  "persons": 16,
+  "test_days": 757,
+  "r2_skill_vs_usual": 0.018,
+  "r2_skill_vs_persistence": -0.008,
+  "share_persons_better_than_usual": 0.562,
+  "wilcoxon_p": 0.8209,
+  "pp_spearman_median": 0.157
+ },
+ {
+  "dataset": "pmdata",
+  "target": "T3",
+  "model": "persist",
+  "persons": 16,
+  "test_days": 806,
+  "r2_skill_vs_usual": 0.017,
+  "r2_skill_vs_persistence": 0.0,
+  "share_persons_better_than_usual": 0.5,
+  "wilcoxon_p": 0.8603,
+  "pp_spearman_median": -0.108
+ },
+ {
+  "dataset": "pmdata",
+  "target": "T3",
+  "model": "ridge",
+  "persons": 16,
+  "test_days": 806,
+  "r2_skill_vs_usual": -0.01,
+  "r2_skill_vs_persistence": -0.027,
+  "share_persons_better_than_usual": 0.5,
+  "wilcoxon_p": 0.5966,
+  "pp_spearman_median": 0.109
+ },
+ {
+  "dataset": "pmdata",
+  "target": "T3",
+  "model": "gboost",
+  "persons": 16,
+  "test_days": 806,
+  "r2_skill_vs_usual": 0.011,
+  "r2_skill_vs_persistence": -0.006,
+  "share_persons_better_than_usual": 0.5,
+  "wilcoxon_p": 0.8603,
+  "pp_spearman_median": 0.122
+ },
+ {
+  "dataset": "pmdata",
+  "target": "T7",
+  "model": "persist",
+  "persons": 16,
+  "test_days": 803,
+  "r2_skill_vs_usual": 0.019,
+  "r2_skill_vs_persistence": 0.0,
+  "share_persons_better_than_usual": 0.5,
+  "wilcoxon_p": 0.782,
+  "pp_spearman_median": -0.131
+ },
+ {
+  "dataset": "pmdata",
+  "target": "T7",
+  "model": "ridge",
+  "persons": 16,
+  "test_days": 803,
+  "r2_skill_vs_usual": -0.018,
+  "r2_skill_vs_persistence": -0.038,
+  "share_persons_better_than_usual": 0.438,
+  "wilcoxon_p": 0.7436,
+  "pp_spearman_median": -0.025
+ },
+ {
+  "dataset": "pmdata",
+  "target": "T7",
+  "model": "gboost",
+  "persons": 16,
+  "test_days": 803,
+  "r2_skill_vs_usual": 0.033,
+  "r2_skill_vs_persistence": 0.014,
+  "share_persons_better_than_usual": 0.625,
+  "wilcoxon_p": 0.2312,
+  "pp_spearman_median": 0.209
+ }
+]

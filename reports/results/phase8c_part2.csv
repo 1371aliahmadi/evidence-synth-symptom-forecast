@@ -1,0 +1,8 @@
+scenario,realized_rr_responders,variant,pp_auroc_responders,pp_auroc_nonresponders,brier_skill_responders,brier_skill_nonresponders,false_alarms_wk_luteal,false_alarms_wk_follicular,precision,p_vs_blind_responders
+"strong (PMDD-like) effect, 65% respond",3.45,A cycle-blind,0.724,0.639,0.117,0.045,0.64,0.48,0.428,
+"strong (PMDD-like) effect, 65% respond",3.45,B 2-bin phase (v1.3),0.763,0.612,0.156,0.028,0.69,0.41,0.457,0.0
+"strong (PMDD-like) effect, 65% respond",3.45,C smooth cycle features,0.768,0.606,0.161,0.025,0.67,0.43,0.458,0.0
+"strong (PMDD-like) effect, 65% respond",3.45,D personal cycle map,0.761,0.631,0.158,0.039,0.73,0.49,0.45,0.0
+"strong (PMDD-like) effect, 65% respond",3.45,E smooth + personal map,0.771,0.612,0.173,0.03,0.72,0.46,0.461,0.0
+"strong (PMDD-like) effect, 65% respond",3.45,"C* smooth, true phase",0.777,0.601,0.174,0.018,0.62,0.48,0.47,0.0
+"strong (PMDD-like) effect, 65% respond",3.45,"E* smooth + map, true phase",0.783,0.604,0.19,0.023,0.71,0.51,0.469,0.0

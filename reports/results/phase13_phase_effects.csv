@@ -1,0 +1,121 @@
+variable,phase,mean_z,ci95,people,share_people_higher,wilcoxon_p
+mood,Menstrual,0.05,"[-0.052, 0.156]",43,,
+mood,Follicular,-0.01,"[-0.111, 0.085]",42,,
+mood,Fertility,0.016,"[-0.069, 0.101]",42,,
+mood,Luteal,-0.013,"[-0.083, 0.056]",42,,
+mood,Luteal - Follicular,-0.003,"[-0.152, 0.148]",42,0.405,0.7313
+mood,Menstrual - Follicular,0.061,"[-0.102, 0.231]",42,0.571,0.7509
+body,Menstrual,0.354,"[0.238, 0.482]",43,,
+body,Follicular,-0.136,"[-0.233, -0.039]",42,,
+body,Fertility,-0.203,"[-0.286, -0.123]",42,,
+body,Luteal,0.064,"[-0.027, 0.154]",42,,
+body,Luteal - Follicular,0.2,"[0.047, 0.359]",42,0.619,0.0276
+body,Menstrual - Follicular,0.498,"[0.322, 0.677]",42,0.738,0.0
+headaches,Menstrual,0.131,"[-0.013, 0.269]",40,,
+headaches,Follicular,0.107,"[0.023, 0.196]",38,,
+headaches,Fertility,-0.182,"[-0.272, -0.091]",39,,
+headaches,Luteal,-0.062,"[-0.138, 0.009]",39,,
+headaches,Luteal - Follicular,-0.165,"[-0.302, -0.024]",38,0.368,0.0263
+headaches,Menstrual - Follicular,0.008,"[-0.173, 0.195]",38,0.447,0.9124
+cramps,Menstrual,0.497,"[0.315, 0.68]",42,,
+cramps,Follicular,-0.225,"[-0.302, -0.13]",41,,
+cramps,Fertility,-0.156,"[-0.239, -0.061]",41,,
+cramps,Luteal,0.064,"[-0.058, 0.184]",41,,
+cramps,Luteal - Follicular,0.289,"[0.104, 0.457]",41,0.732,0.0004
+cramps,Menstrual - Follicular,0.734,"[0.508, 0.938]",41,0.878,0.0
+sorebreasts,Menstrual,0.086,"[-0.104, 0.277]",33,,
+sorebreasts,Follicular,-0.228,"[-0.357, -0.106]",31,,
+sorebreasts,Fertility,-0.16,"[-0.279, -0.037]",32,,
+sorebreasts,Luteal,0.25,"[0.107, 0.403]",32,,
+sorebreasts,Luteal - Follicular,0.476,"[0.264, 0.698]",31,0.71,0.0007
+sorebreasts,Menstrual - Follicular,0.364,"[0.137, 0.588]",31,0.71,0.0032
+fatigue,Menstrual,0.048,"[-0.073, 0.167]",43,,
+fatigue,Follicular,0.01,"[-0.107, 0.126]",42,,
+fatigue,Fertility,0.017,"[-0.087, 0.116]",42,,
+fatigue,Luteal,-0.017,"[-0.081, 0.049]",42,,
+fatigue,Luteal - Follicular,-0.028,"[-0.181, 0.124]",42,0.524,0.7675
+fatigue,Menstrual - Follicular,0.038,"[-0.162, 0.224]",42,0.548,0.5035
+sleepissue,Menstrual,-0.019,"[-0.128, 0.089]",41,,
+sleepissue,Follicular,-0.004,"[-0.134, 0.145]",41,,
+sleepissue,Fertility,0.097,"[0.005, 0.186]",41,,
+sleepissue,Luteal,-0.028,"[-0.106, 0.05]",41,,
+sleepissue,Luteal - Follicular,-0.024,"[-0.226, 0.161]",41,0.61,0.5633
+sleepissue,Menstrual - Follicular,0.034,"[-0.113, 0.182]",40,0.525,0.4644
+moodswing,Menstrual,0.042,"[-0.099, 0.179]",39,,
+moodswing,Follicular,-0.118,"[-0.227, -0.007]",38,,
+moodswing,Fertility,-0.082,"[-0.175, 0.012]",38,,
+moodswing,Luteal,0.07,"[-0.016, 0.159]",38,,
+moodswing,Luteal - Follicular,0.188,"[0.014, 0.355]",38,0.684,0.0302
+moodswing,Menstrual - Follicular,0.161,"[-0.042, 0.367]",38,0.632,0.2146
+stress,Menstrual,0.02,"[-0.101, 0.138]",40,,
+stress,Follicular,0.027,"[-0.13, 0.196]",39,,
+stress,Fertility,0.084,"[-0.049, 0.224]",38,,
+stress,Luteal,-0.022,"[-0.096, 0.054]",39,,
+stress,Luteal - Follicular,-0.049,"[-0.259, 0.14]",39,0.487,0.7997
+stress,Menstrual - Follicular,-0.007,"[-0.235, 0.21]",39,0.436,0.9019
+foodcravings,Menstrual,0.066,"[-0.056, 0.182]",38,,
+foodcravings,Follicular,-0.089,"[-0.164, -0.014]",38,,
+foodcravings,Fertility,-0.112,"[-0.227, 0.003]",38,,
+foodcravings,Luteal,0.108,"[0.03, 0.183]",38,,
+foodcravings,Luteal - Follicular,0.196,"[0.057, 0.332]",38,0.632,0.0162
+foodcravings,Menstrual - Follicular,0.164,"[0.016, 0.309]",37,0.649,0.0411
+indigestion,Menstrual,0.18,"[0.039, 0.318]",36,,
+indigestion,Follicular,-0.164,"[-0.241, -0.083]",35,,
+indigestion,Fertility,-0.018,"[-0.139, 0.107]",35,,
+indigestion,Luteal,-0.004,"[-0.112, 0.103]",35,,
+indigestion,Luteal - Follicular,0.16,"[0.009, 0.304]",35,0.6,0.0397
+indigestion,Menstrual - Follicular,0.349,"[0.179, 0.521]",35,0.657,0.0009
+bloating,Menstrual,0.226,"[0.1, 0.355]",38,,
+bloating,Follicular,-0.13,"[-0.231, -0.027]",37,,
+bloating,Fertility,-0.068,"[-0.17, 0.034]",37,,
+bloating,Luteal,0.036,"[-0.077, 0.157]",37,,
+bloating,Luteal - Follicular,0.166,"[-0.01, 0.348]",37,0.568,0.1099
+bloating,Menstrual - Follicular,0.363,"[0.163, 0.554]",37,0.649,0.002
+appetite,Menstrual,-0.067,"[-0.23, 0.074]",37,,
+appetite,Follicular,-0.072,"[-0.182, 0.03]",36,,
+appetite,Fertility,-0.02,"[-0.127, 0.085]",36,,
+appetite,Luteal,0.082,"[-0.029, 0.189]",36,,
+appetite,Luteal - Follicular,0.154,"[-0.031, 0.342]",36,0.611,0.1663
+appetite,Menstrual - Follicular,0.003,"[-0.195, 0.206]",36,0.417,0.9687
+rhr,Menstrual,-0.099,"[-0.24, 0.061]",43,,
+rhr,Follicular,-0.346,"[-0.453, -0.238]",42,,
+rhr,Fertility,-0.053,"[-0.17, 0.066]",42,,
+rhr,Luteal,0.38,"[0.263, 0.493]",42,,
+rhr,Luteal - Follicular,0.725,"[0.522, 0.928]",42,0.857,0.0
+rhr,Menstrual - Follicular,0.244,"[0.082, 0.419]",42,0.643,0.0127
+hrv,Menstrual,0.192,"[0.092, 0.283]",40,,
+hrv,Follicular,0.196,"[0.12, 0.275]",39,,
+hrv,Fertility,-0.065,"[-0.132, 0.002]",39,,
+hrv,Luteal,-0.213,"[-0.276, -0.151]",39,,
+hrv,Luteal - Follicular,-0.409,"[-0.536, -0.289]",39,0.128,0.0
+hrv,Menstrual - Follicular,-0.0,"[-0.122, 0.127]",39,0.538,0.9945
+temp,Menstrual,-0.061,"[-0.137, 0.02]",42,,
+temp,Follicular,-0.1,"[-0.177, -0.021]",42,,
+temp,Fertility,-0.035,"[-0.11, 0.038]",42,,
+temp,Luteal,0.133,"[0.062, 0.202]",42,,
+temp,Luteal - Follicular,0.233,"[0.1, 0.362]",42,0.69,0.0022
+temp,Menstrual - Follicular,0.039,"[-0.089, 0.17]",42,0.5,0.603
+sleep_min,Menstrual,-0.037,"[-0.101, 0.03]",43,,
+sleep_min,Follicular,0.056,"[-0.005, 0.115]",42,,
+sleep_min,Fertility,-0.044,"[-0.099, 0.011]",42,,
+sleep_min,Luteal,0.02,"[-0.028, 0.075]",42,,
+sleep_min,Luteal - Follicular,-0.036,"[-0.136, 0.072]",42,0.452,0.4275
+sleep_min,Menstrual - Follicular,-0.093,"[-0.185, 0.001]",42,0.476,0.0845
+sleep_eff,Menstrual,0.004,"[-0.056, 0.067]",43,,
+sleep_eff,Follicular,-0.012,"[-0.1, 0.065]",42,,
+sleep_eff,Fertility,0.037,"[-0.028, 0.096]",42,,
+sleep_eff,Luteal,-0.053,"[-0.114, 0.006]",42,,
+sleep_eff,Luteal - Follicular,-0.042,"[-0.162, 0.092]",42,0.452,0.2278
+sleep_eff,Menstrual - Follicular,0.016,"[-0.073, 0.113]",42,0.524,0.9015
+steps,Menstrual,-0.012,"[-0.069, 0.048]",43,,
+steps,Follicular,-0.002,"[-0.075, 0.072]",42,,
+steps,Fertility,-0.031,"[-0.101, 0.036]",42,,
+steps,Luteal,0.013,"[-0.039, 0.066]",42,,
+steps,Luteal - Follicular,0.015,"[-0.092, 0.121]",42,0.5,0.7759
+steps,Menstrual - Follicular,-0.01,"[-0.104, 0.092]",42,0.452,0.5522
+fitbit_stress,Menstrual,-0.021,"[-0.137, 0.072]",36,,
+fitbit_stress,Follicular,0.071,"[0.012, 0.125]",35,,
+fitbit_stress,Fertility,-0.11,"[-0.196, -0.027]",36,,
+fitbit_stress,Luteal,0.013,"[-0.044, 0.067]",36,,
+fitbit_stress,Luteal - Follicular,-0.061,"[-0.156, 0.041]",35,0.314,0.1073
+fitbit_stress,Menstrual - Follicular,-0.093,"[-0.242, 0.033]",35,0.343,0.0934

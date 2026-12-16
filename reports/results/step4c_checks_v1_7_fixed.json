@@ -1,0 +1,136 @@
+{
+ "version": "v1_7_fixed",
+ "label": "SYNTHETIC",
+ "people": 450,
+ "q6": {
+  "breast_tenderness": {
+   "kind": "null",
+   "people_tested": 45,
+   "flagged_p05": 0.044,
+   "flagged_bh05": 0.0
+  },
+  "noise_dba": {
+   "kind": "null",
+   "people_tested": 363,
+   "flagged_p05": 0.066,
+   "flagged_bh05": 0.008
+  },
+  "pain": {
+   "kind": "null",
+   "people_tested": 186,
+   "flagged_p05": 0.075,
+   "flagged_bh05": 0.016
+  },
+  "resp_rate": {
+   "kind": "linked",
+   "people_tested": 353,
+   "flagged_p05": 0.068,
+   "flagged_bh05": 0.02
+  },
+  "rhr": {
+   "kind": "linked",
+   "people_tested": 363,
+   "flagged_p05": 0.107,
+   "flagged_bh05": 0.03
+  },
+  "sleep_min": {
+   "kind": "linked",
+   "people_tested": 353,
+   "flagged_p05": 0.045,
+   "flagged_bh05": 0.011
+  },
+  "steps": {
+   "kind": "linked",
+   "people_tested": 363,
+   "flagged_p05": 0.107,
+   "flagged_bh05": 0.028
+  }
+ },
+ "q6_summary": {
+  "linked": {
+   "flagged_p05": 0.082,
+   "flagged_bh05": 0.022,
+   "tests": 1432
+  },
+  "null": {
+   "flagged_p05": 0.067,
+   "flagged_bh05": 0.01,
+   "tests": 594
+  }
+ },
+ "q5": {
+  "medicated_natural_women": 58,
+  "testable": 48,
+  "found_in_affected": 0.031,
+  "false_in_not_affected": 0.038,
+  "n_affected": 32,
+  "n_not_affected": 26,
+  "note": "windows from the truth calendar (optimistic); ovulatory responders cannot be found with these three windows"
+ },
+ "trends": {
+  "restless_impulsive": {
+   "2_weeks": {
+    "found_in_shifted": 0.392,
+    "false_in_unshifted": 0.009,
+    "people": 245
+   },
+   "4_weeks": {
+    "found_in_shifted": 0.18,
+    "false_in_unshifted": 0.009,
+    "people": 241
+   },
+   "6_weeks": {
+    "found_in_shifted": 0.035,
+    "false_in_unshifted": 0.01,
+    "people": 215
+   },
+   "by_6_weeks_any_check": {
+    "found_in_shifted": 0.401,
+    "false_in_unshifted": 0.02
+   }
+  },
+  "sensory_overload": {
+   "2_weeks": {
+    "found_in_shifted": 0.432,
+    "false_in_unshifted": 0.026,
+    "people": 248
+   },
+   "4_weeks": {
+    "found_in_shifted": 0.217,
+    "false_in_unshifted": 0.009,
+    "people": 241
+   },
+   "6_weeks": {
+    "found_in_shifted": 0.06,
+    "false_in_unshifted": 0.049,
+    "people": 219
+   },
+   "by_6_weeks_any_check": {
+    "found_in_shifted": 0.44,
+    "false_in_unshifted": 0.058
+   }
+  },
+  "sleep_min": {
+   "2_weeks": {
+    "found_in_shifted": 0.056,
+    "false_in_unshifted": 0.019,
+    "people": 429
+   },
+   "4_weeks": {
+    "found_in_shifted": 0.023,
+    "false_in_unshifted": 0.0,
+    "people": 431
+   },
+   "6_weeks": {
+    "found_in_shifted": 0.028,
+    "false_in_unshifted": 0.005,
+    "people": 428
+   },
+   "by_6_weeks_any_check": {
+    "found_in_shifted": 0.103,
+    "false_in_unshifted": 0.022
+   }
+  }
+ },
+ "trends_note": "spike-in: +1 point on restless / overload answers, -30 min sleep, from day 91 in a random half of the bench people"
+}

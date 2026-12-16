@@ -1,0 +1,31 @@
+dataset,model,mean_predicted,observed_rate,n
+pmdata,"hierarchical (shrinkage, k=10)",0.109,0.191,68
+pmdata,"hierarchical (shrinkage, k=10)",0.132,0.279,68
+pmdata,"hierarchical (shrinkage, k=10)",0.149,0.147,68
+pmdata,"hierarchical (shrinkage, k=10)",0.174,0.147,68
+pmdata,"hierarchical (shrinkage, k=10)",0.227,0.338,68
+pmdata,global gradient boosting (wearable + trends + check-in),0.114,0.162,68
+pmdata,global gradient boosting (wearable + trends + check-in),0.139,0.191,68
+pmdata,global gradient boosting (wearable + trends + check-in),0.152,0.191,68
+pmdata,global gradient boosting (wearable + trends + check-in),0.174,0.235,68
+pmdata,global gradient boosting (wearable + trends + check-in),0.225,0.324,68
+lifesnaps,"hierarchical (shrinkage, k=30)",0.203,0.216,74
+lifesnaps,"hierarchical (shrinkage, k=30)",0.27,0.288,73
+lifesnaps,"hierarchical (shrinkage, k=30)",0.31,0.311,74
+lifesnaps,"hierarchical (shrinkage, k=30)",0.353,0.548,73
+lifesnaps,"hierarchical (shrinkage, k=30)",0.446,0.432,74
+lifesnaps,global gradient boosting (wearable + trends + check-in),0.307,0.27,74
+lifesnaps,global gradient boosting (wearable + trends + check-in),0.316,0.37,73
+lifesnaps,global gradient boosting (wearable + trends + check-in),0.322,0.351,74
+lifesnaps,global gradient boosting (wearable + trends + check-in),0.328,0.342,73
+lifesnaps,global gradient boosting (wearable + trends + check-in),0.336,0.459,74
+openmhc_hourly,"hierarchical (shrinkage, k=30)",0.089,0.081,135
+openmhc_hourly,"hierarchical (shrinkage, k=30)",0.161,0.156,135
+openmhc_hourly,"hierarchical (shrinkage, k=30)",0.219,0.276,134
+openmhc_hourly,"hierarchical (shrinkage, k=30)",0.293,0.311,135
+openmhc_hourly,"hierarchical (shrinkage, k=30)",0.496,0.504,135
+openmhc_hourly,global gradient boosting (wearable + trends + check-in),0.069,0.081,135
+openmhc_hourly,global gradient boosting (wearable + trends + check-in),0.126,0.17,135
+openmhc_hourly,global gradient boosting (wearable + trends + check-in),0.19,0.179,134
+openmhc_hourly,global gradient boosting (wearable + trends + check-in),0.31,0.259,135
+openmhc_hourly,global gradient boosting (wearable + trends + check-in),0.583,0.637,135

@@ -1,0 +1,9 @@
+variant,people_auroc,pp_auroc_median,pp_auroc_iqr,p_auroc_vs_0.5,brier_skill,share_people_better_than_own_rate,auroc_gain_vs_A_median,p_vs_A
+persistence (today hard -> tomorrow hard),38,0.838,"[0.745, 0.886]",0.0,0.3618,0.929,,
+A check-in + watch (cycle-blind),38,0.875,"[0.774, 0.945]",0.0,0.3712,0.905,,
+B A + calendar cycle position,38,0.864,"[0.744, 0.931]",0.0,0.3648,0.929,-0.005,0.0076
+C A + personal cycle map,38,0.874,"[0.772, 0.944]",0.0,0.3717,0.905,0.0,0.8512
+D A + calendar + personal map,38,0.864,"[0.743, 0.93]",0.0,0.3661,0.905,-0.007,0.0076
+E* A + true phase tomorrow (upper bound),38,0.872,"[0.781, 0.944]",0.0,0.3703,0.905,0.002,0.0703
+W watch only (no check-in),38,0.535,"[0.442, 0.647]",0.2096,-0.0846,0.31,,
+W+ watch + calendar + map (no check-in),38,0.502,"[0.418, 0.63]",0.5856,-0.0887,0.31,-0.033,0.0986

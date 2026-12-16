@@ -1,0 +1,1515 @@
+{
+ "note": "SIMULATED people; every input is an assumption. Engine outputs are what the app would receive.",
+ "Lena (ADHD)": {
+  "day_14": {
+   "as_of": "2026-10-14",
+   "baseline": {
+    "days_of_data": 14,
+    "settled": true,
+    "signals": {
+     "sleep_min": {
+      "name": "Sleep",
+      "today": 5.95,
+      "usual": 6.25,
+      "unit": "h",
+      "z": -0.5,
+      "sd": 35.406483353868474,
+      "label": "as usual"
+     },
+     "rhr": {
+      "name": "Resting heart rate",
+      "today": 64.29,
+      "usual": 63.91,
+      "unit": "bpm",
+      "z": 0.26,
+      "sd": 1.4652209737274915,
+      "label": "as usual"
+     },
+     "hrv": {
+      "name": "Heart rate variability",
+      "today": 28.47,
+      "usual": 35.92,
+      "unit": "ms",
+      "z": -1.45,
+      "sd": 5.134117460725754,
+      "label": "lower than usual"
+     },
+     "steps": {
+      "name": "Steps",
+      "today": 11384.21,
+      "usual": 7451.54,
+      "unit": "",
+      "z": 1.08,
+      "sd": 3656.190966550379,
+      "label": "higher than usual"
+     },
+     "sleep_onset_h": {
+      "name": "Bedtime (hours after midnight)",
+      "today": 1.24,
+      "usual": 1.33,
+      "unit": "h",
+      "z": -0.08,
+      "sd": 1.1292320756913592,
+      "label": "as usual"
+     }
+    },
+    "bedtime_spread_7d_h": 1.31
+   },
+   "cycle": {
+    "available": false,
+    "waiting_for": "period log (no bleeding days logged)"
+   },
+   "outlook": {
+    "available": true,
+    "checkins": 14,
+    "last_7_days_mean": 2.49,
+    "before_mean": 2.29,
+    "low_days_last_7": {
+     "mood": 1,
+     "calm": 3,
+     "energy": 4,
+     "focus": 3,
+     "task_start": 5
+    },
+    "forecast": {
+     "available": false,
+     "waiting_for": "20 check-ins (has 14); experimental even then"
+    }
+   },
+   "screening": {
+    "asrs6": {
+     "marks": 5,
+     "at_or_above_cutoff_4": true
+    },
+    "model": {
+     "model": "ASRS + WURS",
+     "p_clinic_referrals": 0.813,
+     "auroc": 0.838,
+     "n_trained": 94,
+     "reasons": [
+      {
+       "score": "ASRS",
+       "value": 52,
+       "where": "ADHD range",
+       "adhd_middle_half": [
+        40.0,
+        55.0
+       ],
+       "others_middle_half": [
+        23.25,
+        42.5
+       ]
+      },
+      {
+       "score": "WURS",
+       "value": 60,
+       "where": "ADHD range",
+       "adhd_middle_half": [
+        36.75,
+        64.0
+       ],
+       "others_middle_half": [
+        17.25,
+        39.5
+       ]
+      }
+     ]
+    },
+    "tap_tests": {
+     "count": 1,
+     "latest": {
+      "finished_at": "2026-10-10T19:00",
+      "commission_errors": 4,
+      "nogo_trials": 8,
+      "omission_errors": 6,
+      "go_trials": 64,
+      "mean_rt_ms": 341,
+      "rt_sd_ms": 121
+     },
+     "note": "no norms yet; shown raw"
+    }
+   },
+   "health_check": {
+    "flags": [
+     {
+      "condition": "Sleep problem (insomnia or sleep apnea check)",
+      "level": "worth checking",
+      "reasons": [
+       "You slept 6.2 h on average over the last 14 nights; adults need 7 h or more.",
+       "You rated your energy as low on more than half of the days."
+      ],
+      "evidence": "guideline",
+      "source": "AASM/SRS sleep duration consensus 2015",
+      "probability": null,
+      "next_step": "Ask your doctor about a sleep assessment (e.g. the Insomnia Severity Index or a sleep apnea screen)."
+     }
+    ],
+    "waiting": [],
+    "condition_models": {
+     "sleep_disorder_p": 0.061,
+     "high_blood_pressure_p": 0.077
+    }
+   },
+   "disclaimer": "Research prototype. Suggestions to discuss with a doctor, not diagnoses."
+  },
+  "day_56": {
+   "as_of": "2026-11-25",
+   "baseline": {
+    "days_of_data": 56,
+    "settled": true,
+    "signals": {
+     "sleep_min": {
+      "name": "Sleep",
+      "today": 5.12,
+      "usual": 6.13,
+      "unit": "h",
+      "z": -1.25,
+      "sd": 48.26219335670827,
+      "label": "lower than usual"
+     },
+     "rhr": {
+      "name": "Resting heart rate",
+      "today": 69.75,
+      "usual": 69.22,
+      "unit": "bpm",
+      "z": 0.21,
+      "sd": 2.557052997929832,
+      "label": "as usual"
+     },
+     "hrv": {
+      "name": "Heart rate variability",
+      "today": 38.0,
+      "usual": 38.21,
+      "unit": "ms",
+      "z": -0.04,
+      "sd": 5.256172257707301,
+      "label": "as usual"
+     },
+     "steps": {
+      "name": "Steps",
+      "today": 10974.27,
+      "usual": 8849.82,
+      "unit": "",
+      "z": 0.62,
+      "sd": 3450.284896368389,
+      "label": "as usual"
+     },
+     "sleep_onset_h": {
+      "name": "Bedtime (hours after midnight)",
+      "today": -0.26,
+      "usual": 1.0,
+      "unit": "h",
+      "z": -0.98,
+      "sd": 1.281605035545692,
+      "label": "as usual"
+     }
+    },
+    "bedtime_spread_7d_h": 0.69
+   },
+   "cycle": {
+    "available": false,
+    "waiting_for": "period log (no bleeding days logged)"
+   },
+   "outlook": {
+    "available": true,
+    "checkins": 56,
+    "last_7_days_mean": 2.54,
+    "before_mean": 2.49,
+    "low_days_last_7": {
+     "mood": 2,
+     "calm": 1,
+     "energy": 1,
+     "focus": 5,
+     "task_start": 6
+    },
+    "forecast": {
+     "available": true,
+     "note": "tomorrow/7-day outlook from the check-in model (experimental, AUROC 0.57-0.61 in research data)"
+    }
+   },
+   "screening": {
+    "asrs6": {
+     "marks": 5,
+     "at_or_above_cutoff_4": true
+    },
+    "model": {
+     "model": "ASRS + WURS",
+     "p_clinic_referrals": 0.813,
+     "auroc": 0.838,
+     "n_trained": 94,
+     "reasons": [
+      {
+       "score": "ASRS",
+       "value": 52,
+       "where": "ADHD range",
+       "adhd_middle_half": [
+        40.0,
+        55.0
+       ],
+       "others_middle_half": [
+        23.25,
+        42.5
+       ]
+      },
+      {
+       "score": "WURS",
+       "value": 60,
+       "where": "ADHD range",
+       "adhd_middle_half": [
+        36.75,
+        64.0
+       ],
+       "others_middle_half": [
+        17.25,
+        39.5
+       ]
+      }
+     ]
+    },
+    "tap_tests": {
+     "count": 1,
+     "latest": {
+      "finished_at": "2026-10-10T19:00",
+      "commission_errors": 4,
+      "nogo_trials": 8,
+      "omission_errors": 6,
+      "go_trials": 64,
+      "mean_rt_ms": 341,
+      "rt_sd_ms": 121
+     },
+     "note": "no norms yet; shown raw"
+    }
+   },
+   "health_check": {
+    "flags": [
+     {
+      "condition": "Heart rate after ADHD medication change",
+      "level": "worth checking",
+      "reasons": [
+       "Resting heart rate: 64 bpm in the 2 weeks before the change, 70 bpm after (+6.3 bpm).",
+       "That is more than your usual 2-week ups and downs (up to 5.0 bpm in 95% of cases)."
+      ],
+      "evidence": "guideline",
+      "source": "NICE NG87 (monitor heart rate and blood pressure after each dose change)",
+      "probability": null,
+      "next_step": "Mention it at your next medication review; check your blood pressure too."
+     },
+     {
+      "condition": "Sleep problem (insomnia or sleep apnea check)",
+      "level": "keep an eye on",
+      "reasons": [
+       "You slept 6.1 h on average over the last 28 nights; adults need 7 h or more."
+      ],
+      "evidence": "guideline",
+      "source": "AASM/SRS sleep duration consensus 2015",
+      "probability": null,
+      "next_step": "Ask your doctor about a sleep assessment (e.g. the Insomnia Severity Index or a sleep apnea screen)."
+     }
+    ],
+    "waiting": [],
+    "condition_models": {
+     "sleep_disorder_p": 0.069,
+     "high_blood_pressure_p": 0.097
+    }
+   },
+   "disclaimer": "Research prototype. Suggestions to discuss with a doctor, not diagnoses."
+  },
+  "day_84": {
+   "as_of": "2026-12-23",
+   "baseline": {
+    "days_of_data": 84,
+    "settled": true,
+    "signals": {
+     "sleep_min": {
+      "name": "Sleep",
+      "today": 5.0,
+      "usual": 5.93,
+      "unit": "h",
+      "z": -1.23,
+      "sd": 45.060592631819055,
+      "label": "lower than usual"
+     },
+     "rhr": {
+      "name": "Resting heart rate",
+      "today": 69.89,
+      "usual": 69.42,
+      "unit": "bpm",
+      "z": 0.3,
+      "sd": 1.5538132862238994,
+      "label": "as usual"
+     },
+     "hrv": {
+      "name": "Heart rate variability",
+      "today": 37.79,
+      "usual": 36.93,
+      "unit": "ms",
+      "z": 0.15,
+      "sd": 5.821837486266765,
+      "label": "as usual"
+     },
+     "steps": {
+      "name": "Steps",
+      "today": 8636.6,
+      "usual": 7782.34,
+      "unit": "",
+      "z": 0.23,
+      "sd": 3741.3937408287693,
+      "label": "as usual"
+     },
+     "sleep_onset_h": {
+      "name": "Bedtime (hours after midnight)",
+      "today": 1.47,
+      "usual": 1.13,
+      "unit": "h",
+      "z": 0.28,
+      "sd": 1.2380092581564142,
+      "label": "as usual"
+     }
+    },
+    "bedtime_spread_7d_h": 1.08
+   },
+   "cycle": {
+    "available": false,
+    "waiting_for": "period log (no bleeding days logged)"
+   },
+   "outlook": {
+    "available": true,
+    "checkins": 84,
+    "last_7_days_mean": 2.34,
+    "before_mean": 2.47,
+    "low_days_last_7": {
+     "mood": 4,
+     "calm": 5,
+     "energy": 2,
+     "focus": 5,
+     "task_start": 6
+    },
+    "forecast": {
+     "available": true,
+     "note": "tomorrow/7-day outlook from the check-in model (experimental, AUROC 0.57-0.61 in research data)"
+    }
+   },
+   "screening": {
+    "asrs6": {
+     "marks": 5,
+     "at_or_above_cutoff_4": true
+    },
+    "model": {
+     "model": "ASRS + WURS",
+     "p_clinic_referrals": 0.813,
+     "auroc": 0.838,
+     "n_trained": 94,
+     "reasons": [
+      {
+       "score": "ASRS",
+       "value": 52,
+       "where": "ADHD range",
+       "adhd_middle_half": [
+        40.0,
+        55.0
+       ],
+       "others_middle_half": [
+        23.25,
+        42.5
+       ]
+      },
+      {
+       "score": "WURS",
+       "value": 60,
+       "where": "ADHD range",
+       "adhd_middle_half": [
+        36.75,
+        64.0
+       ],
+       "others_middle_half": [
+        17.25,
+        39.5
+       ]
+      }
+     ]
+    },
+    "tap_tests": {
+     "count": 1,
+     "latest": {
+      "finished_at": "2026-10-10T19:00",
+      "commission_errors": 4,
+      "nogo_trials": 8,
+      "omission_errors": 6,
+      "go_trials": 64,
+      "mean_rt_ms": 341,
+      "rt_sd_ms": 121
+     },
+     "note": "no norms yet; shown raw"
+    }
+   },
+   "health_check": {
+    "flags": [
+     {
+      "condition": "Heart rate after ADHD medication change",
+      "level": "worth checking",
+      "reasons": [
+       "Resting heart rate: 64 bpm in the 2 weeks before the change, 70 bpm after (+6.3 bpm).",
+       "That is more than your usual 2-week ups and downs (up to 5.0 bpm in 95% of cases)."
+      ],
+      "evidence": "guideline",
+      "source": "NICE NG87 (monitor heart rate and blood pressure after each dose change)",
+      "probability": null,
+      "next_step": "Mention it at your next medication review; check your blood pressure too."
+     },
+     {
+      "condition": "Sleep problem (insomnia or sleep apnea check)",
+      "level": "worth checking",
+      "reasons": [
+       "You slept 5.9 h on average over the last 28 nights; adults need 7 h or more.",
+       "You rated your energy as low on more than half of the days."
+      ],
+      "evidence": "guideline",
+      "source": "AASM/SRS sleep duration consensus 2015",
+      "probability": null,
+      "next_step": "Ask your doctor about a sleep assessment (e.g. the Insomnia Severity Index or a sleep apnea screen)."
+     },
+     {
+      "condition": "Stress or worry for 2 weeks",
+      "level": "keep an eye on",
+      "reasons": [
+       "Your calm rating was low (1-2 of 5) on more than half of the last 14 days."
+      ],
+      "evidence": "questionnaire prompt",
+      "source": "GAD-7 asks about 'more than half the days' in 2 weeks",
+      "probability": null,
+      "next_step": "Take the short GAD-7 questionnaire below."
+     }
+    ],
+    "waiting": [],
+    "condition_models": {
+     "sleep_disorder_p": 0.065,
+     "high_blood_pressure_p": 0.107
+    }
+   },
+   "disclaimer": "Research prototype. Suggestions to discuss with a doctor, not diagnoses."
+  },
+  "llm_prompt_day_14": "You write a short, warm, plain-language daily summary for Lena, a woman using a research app.\nRules: use ONLY facts in the JSON below; copy numbers exactly; do not diagnose or name conditions that are not listed as flags; say what is not available yet and why; end with at most two next steps taken from the JSON (next_step fields or waiting_for). Max 150 words. No medical advice beyond those next steps.\n\nJSON:\n{\n \"as_of\": \"2026-10-14\",\n \"baseline\": {\n  \"days_of_data\": 14,\n  \"settled\": true,\n  \"signals\": {\n   \"sleep_min\": {\n    \"name\": \"Sleep\",\n    \"today\": 5.95,\n    \"usual\": 6.25,\n    \"unit\": \"h\",\n    \"z\": -0.5,\n    \"sd\": 35.406483353868474,\n    \"label\": \"as usual\"\n   },\n   \"rhr\": {\n    \"name\": \"Resting heart rate\",\n    \"today\": 64.29,\n    \"usual\": 63.91,\n    \"unit\": \"bpm\",\n    \"z\": 0.26,\n    \"sd\": 1.4652209737274915,\n    \"label\": \"as usual\"\n   },\n   \"hrv\": {\n    \"name\": \"Heart rate variability\",\n    \"today\": 28.47,\n    \"usual\": 35.92,\n    \"unit\": \"ms\",\n    \"z\": -1.45,\n    \"sd\": 5.134117460725754,\n    \"label\": \"lower than usual\"\n   },\n   \"steps\": {\n    \"name\": \"Steps\",\n    \"today\": 11384.21,\n    \"usual\": 7451.54,\n    \"unit\": \"\",\n    \"z\": 1.08,\n    \"sd\": 3656.190966550379,\n    \"label\": \"higher than usual\"\n   },\n   \"sleep_onset_h\": {\n    \"name\": \"Bedtime (hours after midnight)\",\n    \"today\": 1.24,\n    \"usual\": 1.33,\n    \"unit\": \"h\",\n    \"z\": -0.08,\n    \"sd\": 1.1292320756913592,\n    \"label\": \"as usual\"\n   }\n  },\n  \"bedtime_spread_7d_h\": 1.31\n },\n \"cycle\": {\n  \"available\": false,\n  \"waiting_for\": \"period log (no bleeding days logged)\"\n },\n \"outlook\": {\n  \"available\": true,\n  \"checkins\": 14,\n  \"last_7_days_mean\": 2.49,\n  \"before_mean\": 2.29,\n  \"low_days_last_7\": {\n   \"mood\": 1,\n   \"calm\": 3,\n   \"energy\": 4,\n   \"focus\": 3,\n   \"task_start\": 5\n  },\n  \"forecast\": {\n   \"available\": false,\n   \"waiting_for\": \"20 check-ins (has 14); experimental even then\"\n  }\n },\n \"screening\": {\n  \"asrs6\": {\n   \"marks\": 5,\n   \"at_or_above_cutoff_4\": true\n  },\n  \"model\": {\n   \"model\": \"ASRS + WURS\",\n   \"p_clinic_referrals\": 0.813,\n   \"auroc\": 0.838,\n   \"n_trained\": 94,\n   \"reasons\": [\n    {\n     \"score\": \"ASRS\",\n     \"value\": 52,\n     \"where\": \"ADHD range\",\n     \"adhd_middle_half\": [\n      40.0,\n      55.0\n     ],\n     \"others_middle_half\": [\n      23.25,\n      42.5\n     ]\n    },\n    {\n     \"score\": \"WURS\",\n     \"value\": 60,\n     \"where\": \"ADHD range\",\n     \"adhd_middle_half\": [\n      36.75,\n      64.0\n     ],\n     \"others_middle_half\": [\n      17.25,\n      39.5\n     ]\n    }\n   ]\n  },\n  \"tap_tests\": {\n   \"count\": 1,\n   \"latest\": {\n    \"finished_at\": \"2026-10-10T19:00\",\n    \"commission_errors\": 4,\n    \"nogo_trials\": 8,\n    \"omission_errors\": 6,\n    \"go_trials\": 64,\n    \"mean_rt_ms\": 341,\n    \"rt_sd_ms\": 121\n   },\n   \"note\": \"no norms yet; shown raw\"\n  }\n },\n \"health_check\": {\n  \"flags\": [\n   {\n    \"condition\": \"Sleep problem (insomnia or sleep apnea check)\",\n    \"level\": \"worth checking\",\n    \"reasons\": [\n     \"You slept 6.2 h on average over the last 14 nights; adults need 7 h or more.\",\n     \"You rated your energy as low on more than half of the days.\"\n    ],\n    \"evidence\": \"guideline\",\n    \"source\": \"AASM/SRS sleep duration consensus 2015\",\n    \"probability\": null,\n    \"next_step\": \"Ask your doctor about a sleep assessment (e.g. the Insomnia Severity Index or a sleep apnea screen).\"\n   }\n  ],\n  \"waiting\": [],\n  \"condition_models\": {\n   \"sleep_disorder_p\": 0.061,\n   \"high_blood_pressure_p\": 0.077\n  }\n },\n \"disclaimer\": \"Research prototype. Suggestions to discuss with a doctor, not diagnoses.\"\n}"
+ },
+ "Mia (no ADHD)": {
+  "day_14": {
+   "as_of": "2026-10-14",
+   "baseline": {
+    "days_of_data": 14,
+    "settled": true,
+    "signals": {
+     "sleep_min": {
+      "name": "Sleep",
+      "today": 7.07,
+      "usual": 7.41,
+      "unit": "h",
+      "z": -0.77,
+      "sd": 26.253518555066034,
+      "label": "as usual"
+     },
+     "rhr": {
+      "name": "Resting heart rate",
+      "today": 57.45,
+      "usual": 58.62,
+      "unit": "bpm",
+      "z": -0.83,
+      "sd": 1.4055028219052945,
+      "label": "as usual"
+     },
+     "hrv": {
+      "name": "Heart rate variability",
+      "today": 45.85,
+      "usual": 49.6,
+      "unit": "ms",
+      "z": -0.65,
+      "sd": 5.772941524199202,
+      "label": "as usual"
+     },
+     "steps": {
+      "name": "Steps",
+      "today": 8700.44,
+      "usual": 9322.62,
+      "unit": "",
+      "z": -0.29,
+      "sd": 2161.7496290597437,
+      "label": "as usual"
+     },
+     "temp_night": {
+      "name": "Wrist temperature change",
+      "today": 0.25,
+      "usual": 0.1,
+      "unit": "\u00b0C",
+      "z": 1.27,
+      "sd": 0.11788704133372759,
+      "label": "higher than usual"
+     },
+     "sleep_onset_h": {
+      "name": "Bedtime (hours after midnight)",
+      "today": -0.78,
+      "usual": -0.56,
+      "unit": "h",
+      "z": -0.76,
+      "sd": 0.2969244291369431,
+      "label": "as usual"
+     }
+    },
+    "bedtime_spread_7d_h": 0.15
+   },
+   "cycle": {
+    "available": false,
+    "waiting_for": "period log (no bleeding days logged)"
+   },
+   "outlook": {
+    "available": true,
+    "checkins": 14,
+    "last_7_days_mean": 3.94,
+    "before_mean": 4.11,
+    "low_days_last_7": {
+     "mood": 0,
+     "calm": 0,
+     "energy": 0,
+     "focus": 0,
+     "task_start": 0
+    },
+    "forecast": {
+     "available": false,
+     "waiting_for": "20 check-ins (has 14); experimental even then"
+    }
+   },
+   "screening": {
+    "asrs6": {
+     "marks": 1,
+     "at_or_above_cutoff_4": false
+    },
+    "model": {
+     "model": "ASRS + WURS",
+     "p_clinic_referrals": 0.128,
+     "auroc": 0.838,
+     "n_trained": 94,
+     "reasons": [
+      {
+       "score": "ASRS",
+       "value": 22,
+       "where": "non-ADHD range",
+       "adhd_middle_half": [
+        40.0,
+        55.0
+       ],
+       "others_middle_half": [
+        23.25,
+        42.5
+       ]
+      },
+      {
+       "score": "WURS",
+       "value": 18,
+       "where": "non-ADHD range",
+       "adhd_middle_half": [
+        36.75,
+        64.0
+       ],
+       "others_middle_half": [
+        17.25,
+        39.5
+       ]
+      }
+     ]
+    },
+    "tap_tests": {
+     "count": 1,
+     "latest": {
+      "finished_at": "2026-10-10T19:00",
+      "commission_errors": 1,
+      "nogo_trials": 8,
+      "omission_errors": 1,
+      "go_trials": 64,
+      "mean_rt_ms": 362,
+      "rt_sd_ms": 58
+     },
+     "note": "no norms yet; shown raw"
+    }
+   },
+   "health_check": {
+    "flags": [],
+    "waiting": [],
+    "condition_models": {
+     "sleep_disorder_p": 0.045,
+     "high_blood_pressure_p": 0.059
+    }
+   },
+   "disclaimer": "Research prototype. Suggestions to discuss with a doctor, not diagnoses."
+  },
+  "day_56": {
+   "as_of": "2026-11-25",
+   "baseline": {
+    "days_of_data": 56,
+    "settled": true,
+    "signals": {
+     "sleep_min": {
+      "name": "Sleep",
+      "today": 7.82,
+      "usual": 7.39,
+      "unit": "h",
+      "z": 0.96,
+      "sd": 26.438459898897882,
+      "label": "as usual"
+     },
+     "rhr": {
+      "name": "Resting heart rate",
+      "today": 55.33,
+      "usual": 58.68,
+      "unit": "bpm",
+      "z": -2.04,
+      "sd": 1.6435325496969793,
+      "label": "much lower than usual",
+      "usual_this_cycle_half": 57.97,
+      "label_cycle_adjusted": "lower than usual"
+     },
+     "hrv": {
+      "name": "Heart rate variability",
+      "today": 51.72,
+      "usual": 51.69,
+      "unit": "ms",
+      "z": 0.0,
+      "sd": 7.329999552381786,
+      "label": "as usual",
+      "usual_this_cycle_half": 52.08,
+      "label_cycle_adjusted": "as usual"
+     },
+     "steps": {
+      "name": "Steps",
+      "today": 8631.56,
+      "usual": 9211.59,
+      "unit": "",
+      "z": -0.27,
+      "sd": 2129.681054675256,
+      "label": "as usual"
+     },
+     "temp_night": {
+      "name": "Wrist temperature change",
+      "today": 0.05,
+      "usual": 0.05,
+      "unit": "\u00b0C",
+      "z": 0.01,
+      "sd": 0.11396327135168051,
+      "label": "as usual",
+      "usual_this_cycle_half": -0.02,
+      "label_cycle_adjusted": "as usual"
+     },
+     "sleep_onset_h": {
+      "name": "Bedtime (hours after midnight)",
+      "today": -0.87,
+      "usual": -0.5,
+      "unit": "h",
+      "z": -1.03,
+      "sd": 0.368995674664989,
+      "label": "lower than usual"
+     }
+    },
+    "bedtime_spread_7d_h": 0.42
+   },
+   "cycle": {
+    "available": true,
+    "period_starts_logged": 2,
+    "cycle_day_today": 8,
+    "average_cycle_length": 29.0,
+    "half_today": "first",
+    "cycle_halves": {
+     "available": true,
+     "rhr": {
+      "usual_first_half": 57.97,
+      "usual_second_half": 59.03
+     },
+     "hrv": {
+      "usual_first_half": 52.08,
+      "usual_second_half": 50.94
+     },
+     "temp_night": {
+      "usual_first_half": -0.02,
+      "usual_second_half": 0.11
+     }
+    }
+   },
+   "outlook": {
+    "available": true,
+    "checkins": 56,
+    "last_7_days_mean": 4.03,
+    "before_mean": 3.99,
+    "low_days_last_7": {
+     "mood": 0,
+     "calm": 0,
+     "energy": 0,
+     "focus": 0,
+     "task_start": 0
+    },
+    "forecast": {
+     "available": true,
+     "note": "tomorrow/7-day outlook from the check-in model (experimental, AUROC 0.57-0.61 in research data)"
+    }
+   },
+   "screening": {
+    "asrs6": {
+     "marks": 1,
+     "at_or_above_cutoff_4": false
+    },
+    "model": {
+     "model": "ASRS + WURS",
+     "p_clinic_referrals": 0.128,
+     "auroc": 0.838,
+     "n_trained": 94,
+     "reasons": [
+      {
+       "score": "ASRS",
+       "value": 22,
+       "where": "non-ADHD range",
+       "adhd_middle_half": [
+        40.0,
+        55.0
+       ],
+       "others_middle_half": [
+        23.25,
+        42.5
+       ]
+      },
+      {
+       "score": "WURS",
+       "value": 18,
+       "where": "non-ADHD range",
+       "adhd_middle_half": [
+        36.75,
+        64.0
+       ],
+       "others_middle_half": [
+        17.25,
+        39.5
+       ]
+      }
+     ]
+    },
+    "tap_tests": {
+     "count": 1,
+     "latest": {
+      "finished_at": "2026-10-10T19:00",
+      "commission_errors": 1,
+      "nogo_trials": 8,
+      "omission_errors": 1,
+      "go_trials": 64,
+      "mean_rt_ms": 362,
+      "rt_sd_ms": 58
+     },
+     "note": "no norms yet; shown raw"
+    }
+   },
+   "health_check": {
+    "flags": [],
+    "waiting": [
+     "irregular-cycle check: 3 complete cycles (has 1)",
+     "PMDD check: 2 cycles of check-ins"
+    ],
+    "condition_models": {
+     "sleep_disorder_p": 0.044,
+     "high_blood_pressure_p": 0.057
+    }
+   },
+   "disclaimer": "Research prototype. Suggestions to discuss with a doctor, not diagnoses."
+  },
+  "day_84": {
+   "as_of": "2026-12-23",
+   "baseline": {
+    "days_of_data": 84,
+    "settled": true,
+    "signals": {
+     "sleep_min": {
+      "name": "Sleep",
+      "today": 7.36,
+      "usual": 7.42,
+      "unit": "h",
+      "z": -0.14,
+      "sd": 26.042390809845163,
+      "label": "as usual"
+     },
+     "rhr": {
+      "name": "Resting heart rate",
+      "today": 58.9,
+      "usual": 58.27,
+      "unit": "bpm",
+      "z": 0.33,
+      "sd": 1.9031954981240071,
+      "label": "as usual",
+      "usual_this_cycle_half": 57.97,
+      "label_cycle_adjusted": "as usual"
+     },
+     "hrv": {
+      "name": "Heart rate variability",
+      "today": 53.38,
+      "usual": 51.12,
+      "unit": "ms",
+      "z": 0.38,
+      "sd": 5.93477458350171,
+      "label": "as usual",
+      "usual_this_cycle_half": 53.11,
+      "label_cycle_adjusted": "as usual"
+     },
+     "steps": {
+      "name": "Steps",
+      "today": 8417.09,
+      "usual": 9057.04,
+      "unit": "",
+      "z": -0.41,
+      "sd": 1572.1319757287947,
+      "label": "as usual"
+     },
+     "temp_night": {
+      "name": "Wrist temperature change",
+      "today": -0.15,
+      "usual": 0.05,
+      "unit": "\u00b0C",
+      "z": -1.66,
+      "sd": 0.11670879966357883,
+      "label": "lower than usual",
+      "usual_this_cycle_half": 0.0,
+      "label_cycle_adjusted": "lower than usual"
+     },
+     "sleep_onset_h": {
+      "name": "Bedtime (hours after midnight)",
+      "today": -0.12,
+      "usual": -0.59,
+      "unit": "h",
+      "z": 1.34,
+      "sd": 0.3485408614915309,
+      "label": "higher than usual"
+     }
+    },
+    "bedtime_spread_7d_h": 0.41
+   },
+   "cycle": {
+    "available": true,
+    "period_starts_logged": 3,
+    "cycle_day_today": 7,
+    "average_cycle_length": 29.0,
+    "half_today": "first",
+    "cycle_halves": {
+     "available": true,
+     "rhr": {
+      "usual_first_half": 57.97,
+      "usual_second_half": 59.11
+     },
+     "hrv": {
+      "usual_first_half": 53.11,
+      "usual_second_half": 50.63
+     },
+     "temp_night": {
+      "usual_first_half": 0.0,
+      "usual_second_half": 0.1
+     }
+    }
+   },
+   "outlook": {
+    "available": true,
+    "checkins": 84,
+    "last_7_days_mean": 4.06,
+    "before_mean": 4.02,
+    "low_days_last_7": {
+     "mood": 0,
+     "calm": 0,
+     "energy": 0,
+     "focus": 0,
+     "task_start": 0
+    },
+    "forecast": {
+     "available": true,
+     "note": "tomorrow/7-day outlook from the check-in model (experimental, AUROC 0.57-0.61 in research data)"
+    }
+   },
+   "screening": {
+    "asrs6": {
+     "marks": 1,
+     "at_or_above_cutoff_4": false
+    },
+    "model": {
+     "model": "ASRS + WURS",
+     "p_clinic_referrals": 0.128,
+     "auroc": 0.838,
+     "n_trained": 94,
+     "reasons": [
+      {
+       "score": "ASRS",
+       "value": 22,
+       "where": "non-ADHD range",
+       "adhd_middle_half": [
+        40.0,
+        55.0
+       ],
+       "others_middle_half": [
+        23.25,
+        42.5
+       ]
+      },
+      {
+       "score": "WURS",
+       "value": 18,
+       "where": "non-ADHD range",
+       "adhd_middle_half": [
+        36.75,
+        64.0
+       ],
+       "others_middle_half": [
+        17.25,
+        39.5
+       ]
+      }
+     ]
+    },
+    "tap_tests": {
+     "count": 1,
+     "latest": {
+      "finished_at": "2026-10-10T19:00",
+      "commission_errors": 1,
+      "nogo_trials": 8,
+      "omission_errors": 1,
+      "go_trials": 64,
+      "mean_rt_ms": 362,
+      "rt_sd_ms": 58
+     },
+     "note": "no norms yet; shown raw"
+    }
+   },
+   "health_check": {
+    "flags": [],
+    "waiting": [
+     "irregular-cycle check: 3 complete cycles (has 2)"
+    ],
+    "condition_models": {
+     "sleep_disorder_p": 0.043,
+     "high_blood_pressure_p": 0.057
+    }
+   },
+   "disclaimer": "Research prototype. Suggestions to discuss with a doctor, not diagnoses."
+  },
+  "llm_prompt_day_14": "You write a short, warm, plain-language daily summary for Mia, a woman using a research app.\nRules: use ONLY facts in the JSON below; copy numbers exactly; do not diagnose or name conditions that are not listed as flags; say what is not available yet and why; end with at most two next steps taken from the JSON (next_step fields or waiting_for). Max 150 words. No medical advice beyond those next steps.\n\nJSON:\n{\n \"as_of\": \"2026-10-14\",\n \"baseline\": {\n  \"days_of_data\": 14,\n  \"settled\": true,\n  \"signals\": {\n   \"sleep_min\": {\n    \"name\": \"Sleep\",\n    \"today\": 7.07,\n    \"usual\": 7.41,\n    \"unit\": \"h\",\n    \"z\": -0.77,\n    \"sd\": 26.253518555066034,\n    \"label\": \"as usual\"\n   },\n   \"rhr\": {\n    \"name\": \"Resting heart rate\",\n    \"today\": 57.45,\n    \"usual\": 58.62,\n    \"unit\": \"bpm\",\n    \"z\": -0.83,\n    \"sd\": 1.4055028219052945,\n    \"label\": \"as usual\"\n   },\n   \"hrv\": {\n    \"name\": \"Heart rate variability\",\n    \"today\": 45.85,\n    \"usual\": 49.6,\n    \"unit\": \"ms\",\n    \"z\": -0.65,\n    \"sd\": 5.772941524199202,\n    \"label\": \"as usual\"\n   },\n   \"steps\": {\n    \"name\": \"Steps\",\n    \"today\": 8700.44,\n    \"usual\": 9322.62,\n    \"unit\": \"\",\n    \"z\": -0.29,\n    \"sd\": 2161.7496290597437,\n    \"label\": \"as usual\"\n   },\n   \"temp_night\": {\n    \"name\": \"Wrist temperature change\",\n    \"today\": 0.25,\n    \"usual\": 0.1,\n    \"unit\": \"\\u00b0C\",\n    \"z\": 1.27,\n    \"sd\": 0.11788704133372759,\n    \"label\": \"higher than usual\"\n   },\n   \"sleep_onset_h\": {\n    \"name\": \"Bedtime (hours after midnight)\",\n    \"today\": -0.78,\n    \"usual\": -0.56,\n    \"unit\": \"h\",\n    \"z\": -0.76,\n    \"sd\": 0.2969244291369431,\n    \"label\": \"as usual\"\n   }\n  },\n  \"bedtime_spread_7d_h\": 0.15\n },\n \"cycle\": {\n  \"available\": false,\n  \"waiting_for\": \"period log (no bleeding days logged)\"\n },\n \"outlook\": {\n  \"available\": true,\n  \"checkins\": 14,\n  \"last_7_days_mean\": 3.94,\n  \"before_mean\": 4.11,\n  \"low_days_last_7\": {\n   \"mood\": 0,\n   \"calm\": 0,\n   \"energy\": 0,\n   \"focus\": 0,\n   \"task_start\": 0\n  },\n  \"forecast\": {\n   \"available\": false,\n   \"waiting_for\": \"20 check-ins (has 14); experimental even then\"\n  }\n },\n \"screening\": {\n  \"asrs6\": {\n   \"marks\": 1,\n   \"at_or_above_cutoff_4\": false\n  },\n  \"model\": {\n   \"model\": \"ASRS + WURS\",\n   \"p_clinic_referrals\": 0.128,\n   \"auroc\": 0.838,\n   \"n_trained\": 94,\n   \"reasons\": [\n    {\n     \"score\": \"ASRS\",\n     \"value\": 22,\n     \"where\": \"non-ADHD range\",\n     \"adhd_middle_half\": [\n      40.0,\n      55.0\n     ],\n     \"others_middle_half\": [\n      23.25,\n      42.5\n     ]\n    },\n    {\n     \"score\": \"WURS\",\n     \"value\": 18,\n     \"where\": \"non-ADHD range\",\n     \"adhd_middle_half\": [\n      36.75,\n      64.0\n     ],\n     \"others_middle_half\": [\n      17.25,\n      39.5\n     ]\n    }\n   ]\n  },\n  \"tap_tests\": {\n   \"count\": 1,\n   \"latest\": {\n    \"finished_at\": \"2026-10-10T19:00\",\n    \"commission_errors\": 1,\n    \"nogo_trials\": 8,\n    \"omission_errors\": 1,\n    \"go_trials\": 64,\n    \"mean_rt_ms\": 362,\n    \"rt_sd_ms\": 58\n   },\n   \"note\": \"no norms yet; shown raw\"\n  }\n },\n \"health_check\": {\n  \"flags\": [],\n  \"waiting\": [],\n  \"condition_models\": {\n   \"sleep_disorder_p\": 0.045,\n   \"high_blood_pressure_p\": 0.059\n  }\n },\n \"disclaimer\": \"Research prototype. Suggestions to discuss with a doctor, not diagnoses.\"\n}"
+ },
+ "Sara (ADHD + strong cycle pattern)": {
+  "day_14": {
+   "as_of": "2026-10-14",
+   "baseline": {
+    "days_of_data": 14,
+    "settled": true,
+    "signals": {
+     "sleep_min": {
+      "name": "Sleep",
+      "today": 6.17,
+      "usual": 6.46,
+      "unit": "h",
+      "z": -0.26,
+      "sd": 68.89289307515082,
+      "label": "as usual"
+     },
+     "rhr": {
+      "name": "Resting heart rate",
+      "today": 64.26,
+      "usual": 62.43,
+      "unit": "bpm",
+      "z": 1.29,
+      "sd": 1.4195223879958179,
+      "label": "higher than usual"
+     },
+     "hrv": {
+      "name": "Heart rate variability",
+      "today": 48.52,
+      "usual": 44.63,
+      "unit": "ms",
+      "z": 0.66,
+      "sd": 5.866281236137884,
+      "label": "as usual"
+     },
+     "steps": {
+      "name": "Steps",
+      "today": 7923.22,
+      "usual": 8084.8,
+      "unit": "",
+      "z": -0.08,
+      "sd": 2074.2435626660567,
+      "label": "as usual"
+     },
+     "temp_night": {
+      "name": "Wrist temperature change",
+      "today": 0.01,
+      "usual": 0.02,
+      "unit": "\u00b0C",
+      "z": -0.07,
+      "sd": 0.12128039205804471,
+      "label": "as usual"
+     },
+     "sleep_onset_h": {
+      "name": "Bedtime (hours after midnight)",
+      "today": 1.69,
+      "usual": 0.25,
+      "unit": "h",
+      "z": 1.83,
+      "sd": 0.7892352235748886,
+      "label": "higher than usual"
+     }
+    },
+    "bedtime_spread_7d_h": 0.92
+   },
+   "cycle": {
+    "available": true,
+    "period_starts_logged": 1,
+    "cycle_day_today": 11,
+    "cycle_halves": {
+     "available": false,
+     "waiting_for": "2 logged period starts (to know her cycle length)"
+    }
+   },
+   "outlook": {
+    "available": true,
+    "checkins": 14,
+    "last_7_days_mean": 3.66,
+    "before_mean": 3.14,
+    "low_days_last_7": {
+     "mood": 0,
+     "calm": 0,
+     "energy": 0,
+     "focus": 0,
+     "task_start": 0
+    },
+    "forecast": {
+     "available": false,
+     "waiting_for": "20 check-ins (has 14); experimental even then"
+    }
+   },
+   "screening": {
+    "asrs6": {
+     "marks": 4,
+     "at_or_above_cutoff_4": true
+    },
+    "model": {
+     "model": "ASRS + WURS",
+     "p_clinic_referrals": 0.729,
+     "auroc": 0.838,
+     "n_trained": 94,
+     "reasons": [
+      {
+       "score": "ASRS",
+       "value": 47,
+       "where": "ADHD range",
+       "adhd_middle_half": [
+        40.0,
+        55.0
+       ],
+       "others_middle_half": [
+        23.25,
+        42.5
+       ]
+      },
+      {
+       "score": "WURS",
+       "value": 55,
+       "where": "ADHD range",
+       "adhd_middle_half": [
+        36.75,
+        64.0
+       ],
+       "others_middle_half": [
+        17.25,
+        39.5
+       ]
+      }
+     ]
+    }
+   },
+   "health_check": {
+    "flags": [
+     {
+      "condition": "Sleep problem (insomnia or sleep apnea check)",
+      "level": "keep an eye on",
+      "reasons": [
+       "You slept 6.4 h on average over the last 14 nights; adults need 7 h or more."
+      ],
+      "evidence": "guideline",
+      "source": "AASM/SRS sleep duration consensus 2015",
+      "probability": null,
+      "next_step": "Ask your doctor about a sleep assessment (e.g. the Insomnia Severity Index or a sleep apnea screen)."
+     }
+    ],
+    "waiting": [
+     "irregular-cycle check: 3 complete cycles (has 0)",
+     "PMDD check: 2 cycles of check-ins"
+    ],
+    "condition_models": {
+     "sleep_disorder_p": 0.044,
+     "high_blood_pressure_p": 0.062
+    }
+   },
+   "disclaimer": "Research prototype. Suggestions to discuss with a doctor, not diagnoses."
+  },
+  "day_56": {
+   "as_of": "2026-11-25",
+   "baseline": {
+    "days_of_data": 56,
+    "settled": true,
+    "signals": {
+     "sleep_min": {
+      "name": "Sleep",
+      "today": 5.58,
+      "usual": 6.55,
+      "unit": "h",
+      "z": -1.33,
+      "sd": 43.96047858999741,
+      "label": "lower than usual"
+     },
+     "rhr": {
+      "name": "Resting heart rate",
+      "today": 65.18,
+      "usual": 62.02,
+      "unit": "bpm",
+      "z": 2.01,
+      "sd": 1.5732376659767786,
+      "label": "much higher than usual",
+      "usual_this_cycle_half": 63.54,
+      "label_cycle_adjusted": "higher than usual"
+     },
+     "hrv": {
+      "name": "Heart rate variability",
+      "today": 44.56,
+      "usual": 40.72,
+      "unit": "ms",
+      "z": 0.49,
+      "sd": 7.884971398780426,
+      "label": "as usual",
+      "usual_this_cycle_half": 41.45,
+      "label_cycle_adjusted": "as usual"
+     },
+     "steps": {
+      "name": "Steps",
+      "today": 9642.55,
+      "usual": 8039.74,
+      "unit": "",
+      "z": 0.65,
+      "sd": 2476.149655358256,
+      "label": "as usual"
+     },
+     "temp_night": {
+      "name": "Wrist temperature change",
+      "today": 0.22,
+      "usual": 0.07,
+      "unit": "\u00b0C",
+      "z": 1.19,
+      "sd": 0.12548822051063369,
+      "label": "higher than usual",
+      "usual_this_cycle_half": 0.15,
+      "label_cycle_adjusted": "as usual"
+     },
+     "sleep_onset_h": {
+      "name": "Bedtime (hours after midnight)",
+      "today": -0.03,
+      "usual": 0.7,
+      "unit": "h",
+      "z": -0.73,
+      "sd": 1.0056858080359015,
+      "label": "as usual"
+     }
+    },
+    "bedtime_spread_7d_h": 0.77
+   },
+   "cycle": {
+    "available": true,
+    "period_starts_logged": 2,
+    "cycle_day_today": 25,
+    "average_cycle_length": 28.0,
+    "half_today": "second",
+    "cycle_halves": {
+     "available": true,
+     "rhr": {
+      "usual_first_half": 61.95,
+      "usual_second_half": 63.54
+     },
+     "hrv": {
+      "usual_first_half": 45.66,
+      "usual_second_half": 41.45
+     },
+     "temp_night": {
+      "usual_first_half": 0.01,
+      "usual_second_half": 0.15
+     }
+    }
+   },
+   "outlook": {
+    "available": true,
+    "checkins": 56,
+    "last_7_days_mean": 3.03,
+    "before_mean": 3.37,
+    "low_days_last_7": {
+     "mood": 3,
+     "calm": 3,
+     "energy": 1,
+     "focus": 1,
+     "task_start": 1
+    },
+    "forecast": {
+     "available": true,
+     "note": "tomorrow/7-day outlook from the check-in model (experimental, AUROC 0.57-0.61 in research data)"
+    }
+   },
+   "screening": {
+    "asrs6": {
+     "marks": 4,
+     "at_or_above_cutoff_4": true
+    },
+    "model": {
+     "model": "ASRS + WURS",
+     "p_clinic_referrals": 0.729,
+     "auroc": 0.838,
+     "n_trained": 94,
+     "reasons": [
+      {
+       "score": "ASRS",
+       "value": 47,
+       "where": "ADHD range",
+       "adhd_middle_half": [
+        40.0,
+        55.0
+       ],
+       "others_middle_half": [
+        23.25,
+        42.5
+       ]
+      },
+      {
+       "score": "WURS",
+       "value": 55,
+       "where": "ADHD range",
+       "adhd_middle_half": [
+        36.75,
+        64.0
+       ],
+       "others_middle_half": [
+        17.25,
+        39.5
+       ]
+      }
+     ]
+    }
+   },
+   "health_check": {
+    "flags": [
+     {
+      "condition": "Premenstrual pattern (PMDD check)",
+      "level": "keep an eye on",
+      "reasons": [
+       "1 cycle with enough check-ins before and after the period; at least 2 are needed."
+      ],
+      "evidence": "guideline",
+      "source": "DSM-5 / C-PASS (Eisenlohr-Moul et al. 2017)",
+      "probability": null,
+      "next_step": null
+     },
+     {
+      "condition": "Sleep problem (insomnia or sleep apnea check)",
+      "level": "keep an eye on",
+      "reasons": [
+       "You slept 6.5 h on average over the last 28 nights; adults need 7 h or more."
+      ],
+      "evidence": "guideline",
+      "source": "AASM/SRS sleep duration consensus 2015",
+      "probability": null,
+      "next_step": "Ask your doctor about a sleep assessment (e.g. the Insomnia Severity Index or a sleep apnea screen)."
+     }
+    ],
+    "waiting": [
+     "irregular-cycle check: 3 complete cycles (has 1)",
+     "PMDD check: 2 cycles of check-ins"
+    ],
+    "condition_models": {
+     "sleep_disorder_p": 0.047,
+     "high_blood_pressure_p": 0.062
+    }
+   },
+   "disclaimer": "Research prototype. Suggestions to discuss with a doctor, not diagnoses."
+  },
+  "day_84": {
+   "as_of": "2026-12-23",
+   "baseline": {
+    "days_of_data": 84,
+    "settled": true,
+    "signals": {
+     "sleep_min": {
+      "name": "Sleep",
+      "today": 7.02,
+      "usual": 6.41,
+      "unit": "h",
+      "z": 0.68,
+      "sd": 53.93649105036365,
+      "label": "as usual"
+     },
+     "rhr": {
+      "name": "Resting heart rate",
+      "today": 63.44,
+      "usual": 62.14,
+      "unit": "bpm",
+      "z": 0.59,
+      "sd": 2.211223465032041,
+      "label": "as usual",
+      "usual_this_cycle_half": 63.25,
+      "label_cycle_adjusted": "as usual"
+     },
+     "hrv": {
+      "name": "Heart rate variability",
+      "today": 46.02,
+      "usual": 41.7,
+      "unit": "ms",
+      "z": 0.78,
+      "sd": 5.571021250786552,
+      "label": "as usual",
+      "usual_this_cycle_half": 39.38,
+      "label_cycle_adjusted": "higher than usual"
+     },
+     "steps": {
+      "name": "Steps",
+      "today": 8967.58,
+      "usual": 8100.18,
+      "unit": "",
+      "z": 0.34,
+      "sd": 2549.422474735218,
+      "label": "as usual"
+     },
+     "temp_night": {
+      "name": "Wrist temperature change",
+      "today": 0.11,
+      "usual": 0.11,
+      "unit": "\u00b0C",
+      "z": -0.0,
+      "sd": 0.12542005292955838,
+      "label": "as usual",
+      "usual_this_cycle_half": 0.16,
+      "label_cycle_adjusted": "as usual"
+     },
+     "sleep_onset_h": {
+      "name": "Bedtime (hours after midnight)",
+      "today": 1.37,
+      "usual": 0.51,
+      "unit": "h",
+      "z": 0.99,
+      "sd": 0.8733394125378547,
+      "label": "as usual"
+     }
+    },
+    "bedtime_spread_7d_h": 1.1
+   },
+   "cycle": {
+    "available": true,
+    "period_starts_logged": 3,
+    "cycle_day_today": 25,
+    "average_cycle_length": 28.0,
+    "half_today": "second",
+    "cycle_halves": {
+     "available": true,
+     "rhr": {
+      "usual_first_half": 61.53,
+      "usual_second_half": 63.25
+     },
+     "hrv": {
+      "usual_first_half": 45.69,
+      "usual_second_half": 39.38
+     },
+     "temp_night": {
+      "usual_first_half": 0.01,
+      "usual_second_half": 0.16
+     }
+    }
+   },
+   "outlook": {
+    "available": true,
+    "checkins": 84,
+    "last_7_days_mean": 2.91,
+    "before_mean": 3.34,
+    "low_days_last_7": {
+     "mood": 2,
+     "calm": 3,
+     "energy": 1,
+     "focus": 3,
+     "task_start": 2
+    },
+    "forecast": {
+     "available": true,
+     "note": "tomorrow/7-day outlook from the check-in model (experimental, AUROC 0.57-0.61 in research data)"
+    }
+   },
+   "screening": {
+    "asrs6": {
+     "marks": 4,
+     "at_or_above_cutoff_4": true
+    },
+    "model": {
+     "model": "ASRS + WURS",
+     "p_clinic_referrals": 0.729,
+     "auroc": 0.838,
+     "n_trained": 94,
+     "reasons": [
+      {
+       "score": "ASRS",
+       "value": 47,
+       "where": "ADHD range",
+       "adhd_middle_half": [
+        40.0,
+        55.0
+       ],
+       "others_middle_half": [
+        23.25,
+        42.5
+       ]
+      },
+      {
+       "score": "WURS",
+       "value": 55,
+       "where": "ADHD range",
+       "adhd_middle_half": [
+        36.75,
+        64.0
+       ],
+       "others_middle_half": [
+        17.25,
+        39.5
+       ]
+      }
+     ]
+    }
+   },
+   "health_check": {
+    "flags": [
+     {
+      "condition": "Premenstrual pattern (PMDD check)",
+      "level": "worth checking",
+      "reasons": [
+       "In 2 of 2 cycles your mood or calm ratings were clearly worse in the 7 days before your period and back to normal 4-10 days after it (C-PASS rules).",
+       "The app asks 5 of the 24 symptoms used for a PMDD diagnosis, so a full 2-cycle symptom diary (DRSP) is needed to confirm it."
+      ],
+      "evidence": "guideline",
+      "source": "DSM-5 criterion D; C-PASS (Eisenlohr-Moul et al. 2017)",
+      "probability": null,
+      "next_step": "Keep the full DRSP diary for 2 cycles and bring it to your doctor."
+     },
+     {
+      "condition": "Sleep problem (insomnia or sleep apnea check)",
+      "level": "keep an eye on",
+      "reasons": [
+       "You slept 6.5 h on average over the last 28 nights; adults need 7 h or more."
+      ],
+      "evidence": "guideline",
+      "source": "AASM/SRS sleep duration consensus 2015",
+      "probability": null,
+      "next_step": "Ask your doctor about a sleep assessment (e.g. the Insomnia Severity Index or a sleep apnea screen)."
+     }
+    ],
+    "waiting": [
+     "irregular-cycle check: 3 complete cycles (has 2)"
+    ],
+    "condition_models": {
+     "sleep_disorder_p": 0.049,
+     "high_blood_pressure_p": 0.063
+    }
+   },
+   "disclaimer": "Research prototype. Suggestions to discuss with a doctor, not diagnoses."
+  },
+  "llm_prompt_day_14": "You write a short, warm, plain-language daily summary for Sara, a woman using a research app.\nRules: use ONLY facts in the JSON below; copy numbers exactly; do not diagnose or name conditions that are not listed as flags; say what is not available yet and why; end with at most two next steps taken from the JSON (next_step fields or waiting_for). Max 150 words. No medical advice beyond those next steps.\n\nJSON:\n{\n \"as_of\": \"2026-10-14\",\n \"baseline\": {\n  \"days_of_data\": 14,\n  \"settled\": true,\n  \"signals\": {\n   \"sleep_min\": {\n    \"name\": \"Sleep\",\n    \"today\": 6.17,\n    \"usual\": 6.46,\n    \"unit\": \"h\",\n    \"z\": -0.26,\n    \"sd\": 68.89289307515082,\n    \"label\": \"as usual\"\n   },\n   \"rhr\": {\n    \"name\": \"Resting heart rate\",\n    \"today\": 64.26,\n    \"usual\": 62.43,\n    \"unit\": \"bpm\",\n    \"z\": 1.29,\n    \"sd\": 1.4195223879958179,\n    \"label\": \"higher than usual\"\n   },\n   \"hrv\": {\n    \"name\": \"Heart rate variability\",\n    \"today\": 48.52,\n    \"usual\": 44.63,\n    \"unit\": \"ms\",\n    \"z\": 0.66,\n    \"sd\": 5.866281236137884,\n    \"label\": \"as usual\"\n   },\n   \"steps\": {\n    \"name\": \"Steps\",\n    \"today\": 7923.22,\n    \"usual\": 8084.8,\n    \"unit\": \"\",\n    \"z\": -0.08,\n    \"sd\": 2074.2435626660567,\n    \"label\": \"as usual\"\n   },\n   \"temp_night\": {\n    \"name\": \"Wrist temperature change\",\n    \"today\": 0.01,\n    \"usual\": 0.02,\n    \"unit\": \"\\u00b0C\",\n    \"z\": -0.07,\n    \"sd\": 0.12128039205804471,\n    \"label\": \"as usual\"\n   },\n   \"sleep_onset_h\": {\n    \"name\": \"Bedtime (hours after midnight)\",\n    \"today\": 1.69,\n    \"usual\": 0.25,\n    \"unit\": \"h\",\n    \"z\": 1.83,\n    \"sd\": 0.7892352235748886,\n    \"label\": \"higher than usual\"\n   }\n  },\n  \"bedtime_spread_7d_h\": 0.92\n },\n \"cycle\": {\n  \"available\": true,\n  \"period_starts_logged\": 1,\n  \"cycle_day_today\": 11,\n  \"cycle_halves\": {\n   \"available\": false,\n   \"waiting_for\": \"2 logged period starts (to know her cycle length)\"\n  }\n },\n \"outlook\": {\n  \"available\": true,\n  \"checkins\": 14,\n  \"last_7_days_mean\": 3.66,\n  \"before_mean\": 3.14,\n  \"low_days_last_7\": {\n   \"mood\": 0,\n   \"calm\": 0,\n   \"energy\": 0,\n   \"focus\": 0,\n   \"task_start\": 0\n  },\n  \"forecast\": {\n   \"available\": false,\n   \"waiting_for\": \"20 check-ins (has 14); experimental even then\"\n  }\n },\n \"screening\": {\n  \"asrs6\": {\n   \"marks\": 4,\n   \"at_or_above_cutoff_4\": true\n  },\n  \"model\": {\n   \"model\": \"ASRS + WURS\",\n   \"p_clinic_referrals\": 0.729,\n   \"auroc\": 0.838,\n   \"n_trained\": 94,\n   \"reasons\": [\n    {\n     \"score\": \"ASRS\",\n     \"value\": 47,\n     \"where\": \"ADHD range\",\n     \"adhd_middle_half\": [\n      40.0,\n      55.0\n     ],\n     \"others_middle_half\": [\n      23.25,\n      42.5\n     ]\n    },\n    {\n     \"score\": \"WURS\",\n     \"value\": 55,\n     \"where\": \"ADHD range\",\n     \"adhd_middle_half\": [\n      36.75,\n      64.0\n     ],\n     \"others_middle_half\": [\n      17.25,\n      39.5\n     ]\n    }\n   ]\n  }\n },\n \"health_check\": {\n  \"flags\": [\n   {\n    \"condition\": \"Sleep problem (insomnia or sleep apnea check)\",\n    \"level\": \"keep an eye on\",\n    \"reasons\": [\n     \"You slept 6.4 h on average over the last 14 nights; adults need 7 h or more.\"\n    ],\n    \"evidence\": \"guideline\",\n    \"source\": \"AASM/SRS sleep duration consensus 2015\",\n    \"probability\": null,\n    \"next_step\": \"Ask your doctor about a sleep assessment (e.g. the Insomnia Severity Index or a sleep apnea screen).\"\n   }\n  ],\n  \"waiting\": [\n   \"irregular-cycle check: 3 complete cycles (has 0)\",\n   \"PMDD check: 2 cycles of check-ins\"\n  ],\n  \"condition_models\": {\n   \"sleep_disorder_p\": 0.044,\n   \"high_blood_pressure_p\": 0.062\n  }\n },\n \"disclaimer\": \"Research prototype. Suggestions to discuss with a doctor, not diagnoses.\"\n}"
+ }
+}

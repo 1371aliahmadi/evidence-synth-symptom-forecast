@@ -1,0 +1,19 @@
+{
+ "dataset": "hrv_diary",
+ "people": 49,
+ "labels": [
+  "diary_sleep_latency",
+  "diary_waso",
+  "diary_sleep_efficiency",
+  "diary_wakeups_night",
+  "diary_sleep_duration"
+ ],
+ "signals": [
+  "steps",
+  "light_day",
+  "hr_day",
+  "rmssd_night",
+  "hr_night_diary"
+ ],
+ "tests": 50
+}

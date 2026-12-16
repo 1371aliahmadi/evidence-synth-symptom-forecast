@@ -1,0 +1,2 @@
+dataset,people,rate,rate_1_30,rate_61_120,same_as_prev,skip_after_hard,skip_after_other,watch_miss_after_hard,watch_miss_after_other
+synth,2000,0.594,0.833,0.583,0.146,0.214,0.194,0.105,0.104

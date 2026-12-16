@@ -1,0 +1,85 @@
+dataset,labels,target,model,people,test_days,base_rate,pp_auroc_median,ci95,p_vs_0.5,brier_skill_vs_own_rate,diff_vs_WC,diff_ci95,p_vs_WC
+femstate,roll,harder day tomorrow,persistence,38,1610,0.275,0.738,"[0.698, 0.804]",0.0,0.3137,-0.041,"[-0.053, -0.017]",0.0183
+femstate,roll,harder day tomorrow,W,38,1610,0.275,0.479,"[0.44, 0.534]",0.5716,0.0003,-0.284,"[-0.334, -0.229]",0.0
+femstate,roll,harder day tomorrow,C,38,1610,0.275,0.81,"[0.761, 0.861]",0.0,0.3265,0.014,"[0.0, 0.029]",0.0059
+femstate,roll,harder day tomorrow,WC,38,1610,0.275,0.783,"[0.724, 0.851]",0.0,0.3072,,,
+femstate,roll,harder day tomorrow,SH,38,1610,0.275,0.717,"[0.657, 0.787]",0.0,0.213,-0.034,"[-0.072, -0.015]",0.001
+femstate,roll,harder day tomorrow,W+cyc,38,1610,0.275,0.491,"[0.446, 0.534]",0.5563,-0.011,-0.296,"[-0.355, -0.233]",0.0
+femstate,roll,harder day tomorrow,WC+cyc,38,1610,0.275,0.758,"[0.731, 0.833]",0.0,0.3029,-0.008,"[-0.015, 0.003]",0.0925
+femstate,fix,harder day tomorrow,persistence,36,1837,0.331,0.776,"[0.696, 0.817]",0.0,0.301,-0.028,"[-0.058, 0.004]",0.032
+femstate,fix,harder day tomorrow,W,36,1837,0.331,0.521,"[0.458, 0.629]",0.414,-0.0263,-0.217,"[-0.268, -0.175]",0.0
+femstate,fix,harder day tomorrow,C,36,1837,0.331,0.804,"[0.782, 0.859]",0.0,0.3018,0.007,"[-0.003, 0.043]",0.1099
+femstate,fix,harder day tomorrow,WC,36,1837,0.331,0.801,"[0.748, 0.846]",0.0,0.3081,,,
+femstate,fix,harder day tomorrow,SH,36,1837,0.331,0.753,"[0.635, 0.801]",0.0,0.1939,-0.048,"[-0.097, -0.024]",0.0005
+femstate,fix,harder day tomorrow,W+cyc,36,1837,0.331,0.54,"[0.472, 0.61]",0.0978,-0.0367,-0.216,"[-0.288, -0.14]",0.0
+femstate,fix,harder day tomorrow,WC+cyc,36,1837,0.331,0.772,"[0.724, 0.816]",0.0,0.2951,-0.014,"[-0.026, -0.007]",0.004
+femstate,roll,moodswing tomorrow,persistence,28,1492,0.201,0.855,"[0.801, 0.902]",0.0,0.4073,0.119,"[0.055, 0.184]",0.0001
+femstate,roll,moodswing tomorrow,WC,28,1492,0.201,0.709,"[0.592, 0.781]",0.0004,-0.0083,,,
+femstate,roll,moodswing tomorrow,WC+item,28,1492,0.201,0.827,"[0.796, 0.874]",0.0,0.3556,0.119,"[0.063, 0.169]",0.0
+femstate,roll,stress tomorrow,persistence,36,1437,0.182,0.863,"[0.782, 0.909]",0.0,0.3947,0.064,"[-0.003, 0.157]",0.0086
+femstate,roll,stress tomorrow,WC,36,1437,0.182,0.704,"[0.613, 0.795]",0.0,0.1033,,,
+femstate,roll,stress tomorrow,WC+item,36,1437,0.182,0.785,"[0.732, 0.853]",0.0,0.3651,0.066,"[0.024, 0.109]",0.0009
+femstate,roll,fatigue tomorrow,persistence,34,1398,0.231,0.83,"[0.773, 0.872]",0.0,0.3689,0.178,"[0.092, 0.273]",0.0
+femstate,roll,fatigue tomorrow,WC,34,1398,0.231,0.641,"[0.544, 0.67]",0.0011,0.0879,,,
+femstate,roll,fatigue tomorrow,WC+item,34,1398,0.231,0.794,"[0.733, 0.828]",0.0,0.2987,0.098,"[0.052, 0.16]",0.0
+ifh,roll,harder day tomorrow,persistence,20,1993,0.235,0.564,"[0.532, 0.63]",0.0064,0.0515,0.007,"[-0.035, 0.056]",0.9563
+ifh,roll,harder day tomorrow,W,20,1993,0.235,0.508,"[0.468, 0.528]",0.8124,0.0037,-0.091,"[-0.12, -0.055]",0.0004
+ifh,roll,harder day tomorrow,C,20,1993,0.235,0.61,"[0.589, 0.666]",0.0,0.0542,0.041,"[0.002, 0.075]",0.0073
+ifh,roll,harder day tomorrow,WC,20,1993,0.235,0.58,"[0.543, 0.605]",0.0001,0.0344,,,
+ifh,roll,harder day tomorrow,SH,20,1993,0.235,0.529,"[0.446, 0.563]",0.9854,-0.0827,-0.074,"[-0.147, -0.017]",0.002
+ifh,fix,harder day tomorrow,persistence,21,2111,0.202,0.535,"[0.461, 0.587]",0.2029,0.0198,-0.017,"[-0.068, 0.018]",0.1281
+ifh,fix,harder day tomorrow,W,21,2111,0.202,0.514,"[0.449, 0.565]",0.5854,-0.0321,-0.035,"[-0.085, -0.002]",0.029
+ifh,fix,harder day tomorrow,C,21,2111,0.202,0.603,"[0.558, 0.618]",0.0019,0.0163,0.031,"[-0.011, 0.071]",0.0438
+ifh,fix,harder day tomorrow,WC,21,2111,0.202,0.534,"[0.513, 0.607]",0.0195,-0.0026,,,
+ifh,fix,harder day tomorrow,SH,21,2111,0.202,0.505,"[0.486, 0.54]",0.8917,-0.108,-0.077,"[-0.112, -0.002]",0.0319
+lifesnaps,roll,harder day tomorrow,persistence,36,1008,0.313,0.537,"[0.517, 0.652]",0.0139,0.0418,-0.008,"[-0.05, 0.045]",0.7386
+lifesnaps,roll,harder day tomorrow,W,36,1008,0.313,0.522,"[0.462, 0.569]",0.3339,0.0002,-0.033,"[-0.103, 0.01]",0.0577
+lifesnaps,roll,harder day tomorrow,C,36,1008,0.313,0.571,"[0.509, 0.643]",0.0078,0.0412,-0.014,"[-0.035, 0.034]",0.8314
+lifesnaps,roll,harder day tomorrow,WC,36,1008,0.313,0.538,"[0.504, 0.591]",0.0296,0.0153,,,
+lifesnaps,roll,harder day tomorrow,SH,36,1008,0.313,0.502,"[0.471, 0.56]",0.2818,-0.0455,-0.026,"[-0.071, 0.0]",0.1043
+lifesnaps,fix,harder day tomorrow,persistence,43,1263,0.325,0.492,"[0.44, 0.559]",0.9352,-0.0318,-0.045,"[-0.071, 0.019]",0.161
+lifesnaps,fix,harder day tomorrow,W,43,1263,0.325,0.49,"[0.43, 0.565]",0.9374,-0.0902,-0.016,"[-0.056, 0.022]",0.1749
+lifesnaps,fix,harder day tomorrow,C,43,1263,0.325,0.581,"[0.519, 0.617]",0.0119,-0.0359,0.025,"[-0.016, 0.05]",0.2016
+lifesnaps,fix,harder day tomorrow,WC,43,1263,0.325,0.543,"[0.521, 0.607]",0.0143,-0.0552,,,
+lifesnaps,fix,harder day tomorrow,SH,43,1263,0.325,0.495,"[0.461, 0.557]",0.7263,-0.0557,-0.074,"[-0.094, -0.031]",0.0378
+lifesnaps,flag,tired tomorrow,persistence,41,1263,0.36,0.503,"[0.457, 0.565]",0.8613,-0.0454,-0.052,"[-0.121, 0.042]",0.3029
+lifesnaps,flag,tired tomorrow,WC,41,1263,0.36,0.518,"[0.452, 0.615]",0.2792,-0.0843,,,
+lifesnaps,flag,tired tomorrow,WC+item,41,1263,0.36,0.525,"[0.458, 0.589]",0.1993,-0.0612,-0.008,"[-0.033, 0.017]",0.4428
+lifesnaps,flag,sad tomorrow,persistence,20,1263,0.047,0.59,"[0.47, 0.686]",0.1769,0.0032,-0.011,"[-0.126, 0.272]",0.8983
+lifesnaps,flag,sad tomorrow,WC,20,1263,0.047,0.573,"[0.473, 0.644]",0.3048,-0.0332,,,
+lifesnaps,flag,sad tomorrow,WC+item,20,1263,0.047,0.545,"[0.477, 0.619]",0.2762,-0.0173,0.0,"[-0.021, 0.029]",0.9588
+lifesnaps,flag,tense_anxious tomorrow,persistence,38,1263,0.203,0.543,"[0.427, 0.622]",0.566,-0.0337,0.031,"[-0.013, 0.13]",0.2934
+lifesnaps,flag,tense_anxious tomorrow,WC,38,1263,0.203,0.514,"[0.431, 0.537]",0.3803,-0.1342,,,
+lifesnaps,flag,tense_anxious tomorrow,WC+item,38,1263,0.203,0.52,"[0.441, 0.575]",0.8259,-0.0681,0.017,"[-0.03, 0.048]",0.3728
+openmhc_hourly,roll,harder day tomorrow,persistence,159,5998,0.212,0.569,"[0.541, 0.611]",0.0001,0.0845,0.0,"[-0.016, 0.013]",0.9496
+openmhc_hourly,roll,harder day tomorrow,W,159,5998,0.212,0.496,"[0.455, 0.535]",0.4417,-0.0757,-0.07,"[-0.111, 0.0]",0.0001
+openmhc_hourly,roll,harder day tomorrow,C,159,5998,0.212,0.582,"[0.538, 0.625]",0.0006,0.0869,0.0,"[0.0, 0.0]",0.3559
+openmhc_hourly,roll,harder day tomorrow,WC,159,5998,0.212,0.589,"[0.525, 0.627]",0.0005,0.0821,,,
+openmhc_hourly,roll,harder day tomorrow,SH,159,5998,0.212,0.513,"[0.458, 0.556]",0.6657,0.0758,-0.067,"[-0.083, -0.047]",0.0
+openmhc_hourly,fix,harder day tomorrow,persistence,296,8536,0.235,0.592,"[0.549, 0.628]",0.0,0.0813,-0.013,"[-0.03, 0.0]",0.1822
+openmhc_hourly,fix,harder day tomorrow,W,296,8536,0.235,0.518,"[0.482, 0.568]",0.3412,-0.1587,-0.062,"[-0.098, -0.021]",0.0
+openmhc_hourly,fix,harder day tomorrow,C,296,8536,0.235,0.602,"[0.562, 0.636]",0.0,0.0918,0.0,"[0.0, 0.0]",0.581
+openmhc_hourly,fix,harder day tomorrow,WC,296,8536,0.235,0.612,"[0.568, 0.642]",0.0,0.0903,,,
+openmhc_hourly,fix,harder day tomorrow,SH,296,8536,0.235,0.564,"[0.519, 0.6]",0.0008,0.1423,-0.034,"[-0.048, -0.0]",0.0
+pmdata,roll,harder day tomorrow,persistence,16,934,0.232,0.521,"[0.491, 0.591]",0.0934,0.0811,-0.051,"[-0.086, 0.054]",0.3484
+pmdata,roll,harder day tomorrow,W,16,934,0.232,0.462,"[0.373, 0.536]",0.2979,-0.0438,-0.082,"[-0.15, -0.037]",0.0004
+pmdata,roll,harder day tomorrow,C,16,934,0.232,0.61,"[0.555, 0.688]",0.0021,0.0937,0.05,"[0.026, 0.085]",0.0833
+pmdata,roll,harder day tomorrow,WC,16,934,0.232,0.567,"[0.534, 0.604]",0.0063,0.046,,,
+pmdata,roll,harder day tomorrow,SH,16,934,0.232,0.519,"[0.452, 0.561]",0.4954,-0.0547,-0.028,"[-0.141, 0.018]",0.0739
+pmdata,fix,harder day tomorrow,persistence,15,1028,0.19,0.563,"[0.46, 0.651]",0.1514,0.0138,0.032,"[-0.054, 0.049]",0.4887
+pmdata,fix,harder day tomorrow,W,15,1028,0.19,0.47,"[0.403, 0.568]",0.1205,-0.1209,-0.115,"[-0.146, 0.039]",0.0181
+pmdata,fix,harder day tomorrow,C,15,1028,0.19,0.593,"[0.458, 0.674]",0.0637,0.0173,0.021,"[-0.063, 0.068]",0.4212
+pmdata,fix,harder day tomorrow,WC,15,1028,0.19,0.542,"[0.504, 0.637]",0.0303,-0.0235,,,
+pmdata,fix,harder day tomorrow,SH,15,1028,0.19,0.573,"[0.491, 0.62]",0.1876,-0.0325,0.02,"[-0.092, 0.069]",0.978
+pmdata,roll,mood tomorrow,persistence,13,933,0.114,0.525,"[0.387, 0.58]",0.8501,0.0408,-0.031,"[-0.126, 0.08]",0.8394
+pmdata,roll,mood tomorrow,WC,13,933,0.114,0.514,"[0.405, 0.574]",0.8926,-0.0453,,,
+pmdata,roll,mood tomorrow,WC+item,13,933,0.114,0.499,"[0.438, 0.581]",1.0,0.0052,0.007,"[-0.045, 0.062]",0.6355
+pmdata,roll,stress tomorrow,persistence,15,933,0.208,0.579,"[0.504, 0.667]",0.1354,0.1108,0.024,"[-0.032, 0.219]",0.1876
+pmdata,roll,stress tomorrow,WC,15,933,0.208,0.507,"[0.446, 0.563]",0.9341,-0.0547,,,
+pmdata,roll,stress tomorrow,WC+item,15,933,0.208,0.564,"[0.523, 0.618]",0.0012,0.0342,0.063,"[-0.022, 0.163]",0.0256
+pmdata,roll,fatigue tomorrow,persistence,16,934,0.214,0.524,"[0.458, 0.624]",0.4954,-0.0001,-0.012,"[-0.107, 0.115]",0.8999
+pmdata,roll,fatigue tomorrow,WC,16,934,0.214,0.553,"[0.438, 0.616]",0.2979,-0.0378,,,
+pmdata,roll,fatigue tomorrow,WC+item,16,934,0.214,0.561,"[0.491, 0.629]",0.0833,-0.0042,0.017,"[-0.013, 0.07]",0.0884
+pmdata,roll,readiness tomorrow,persistence,15,934,0.254,0.541,"[0.504, 0.611]",0.0946,0.0211,-0.002,"[-0.087, 0.084]",0.804
+pmdata,roll,readiness tomorrow,WC,15,934,0.254,0.548,"[0.457, 0.607]",0.1876,-0.0064,,,
+pmdata,roll,readiness tomorrow,WC+item,15,934,0.254,0.568,"[0.484, 0.653]",0.0413,0.0137,0.04,"[-0.021, 0.053]",0.0479

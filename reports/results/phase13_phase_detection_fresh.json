@@ -1,0 +1,24 @@
+{
+ "luteal_vs_follicular | watch only": {
+  "pooled_auroc": 0.687,
+  "pp_auroc_median": 0.738,
+  "people": 33,
+  "days": 2153
+ },
+ "luteal_vs_follicular | calendar only": {
+  "pooled_auroc": 0.949,
+  "pp_auroc_median": 0.998,
+  "people": 33,
+  "days": 2153
+ },
+ "luteal_vs_follicular | watch + calendar": {
+  "pooled_auroc": 0.95,
+  "pp_auroc_median": 0.997,
+  "people": 33,
+  "days": 2153
+ },
+ "four_phases_accuracy | watch only": 0.394,
+ "four_phases_accuracy | calendar only": 0.724,
+ "four_phases_accuracy | watch + calendar": 0.716,
+ "four_phases_accuracy | always guess most common phase": 0.293
+}

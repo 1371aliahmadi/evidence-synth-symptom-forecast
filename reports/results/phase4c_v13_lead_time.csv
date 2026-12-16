@@ -1,0 +1,7 @@
+dataset,model,stretch_onsets,share_with_alert_1_3_days_before,median_lead_days
+pmdata,"hierarchical (shrinkage, k=10)",17,0.118,2.5
+pmdata,global gradient boosting (wearable + trends + check-in),17,0.176,3.0
+lifesnaps,"hierarchical (shrinkage, k=30)",28,0.214,3.0
+lifesnaps,global gradient boosting (wearable + trends + check-in),28,0.071,3.0
+openmhc_hourly,"hierarchical (shrinkage, k=30)",17,0.0,
+openmhc_hourly,global gradient boosting (wearable + trends + check-in),17,0.059,3.0

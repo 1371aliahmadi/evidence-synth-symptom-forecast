@@ -1,0 +1,563 @@
+{
+ "version": "V9b",
+ "n_trials": 30,
+ "q1": {
+  "rule": {
+   "val": {
+    "auroc_points": 0.5857,
+    "auroc_all_days": 0.5826,
+    "per_woman_auroc_median": 0.5738,
+    "brier_points": 0.2706
+   },
+   "bench": {
+    "auroc_points": 0.5918,
+    "auroc_all_days": 0.5939,
+    "per_woman_auroc_median": 0.5844,
+    "brier_points": 0.2685
+   },
+   "bench_vs_y_true_next": {
+    "auroc_points": 0.5274,
+    "auroc_all_days": 0.5388,
+    "per_woman_auroc_median": 0.5317,
+    "brier_points": 0.2495
+   }
+  },
+  "logistic_full": {
+   "val": {
+    "auroc_points": 0.6422,
+    "auroc_all_days": 0.6174,
+    "per_woman_auroc_median": 0.618,
+    "brier_points": 0.1758
+   },
+   "bench": {
+    "auroc_points": 0.6338,
+    "auroc_all_days": 0.6324,
+    "per_woman_auroc_median": 0.6292,
+    "brier_points": 0.1808
+   },
+   "bench_vs_y_true_next": {
+    "auroc_points": 0.534,
+    "auroc_all_days": 0.5683,
+    "per_woman_auroc_median": 0.555,
+    "brier_points": 0.1767
+   }
+  },
+  "lightgbm_full": {
+   "val": {
+    "auroc_points": 0.6551,
+    "auroc_all_days": 0.6235,
+    "per_woman_auroc_median": 0.6231,
+    "brier_points": 0.1741
+   },
+   "bench": {
+    "auroc_points": 0.6412,
+    "auroc_all_days": 0.6389,
+    "per_woman_auroc_median": 0.6372,
+    "brier_points": 0.1795
+   },
+   "bench_vs_y_true_next": {
+    "auroc_points": 0.5352,
+    "auroc_all_days": 0.5722,
+    "per_woman_auroc_median": 0.5608,
+    "brier_points": 0.1754
+   }
+  },
+  "xgboost_full": {
+   "val": {
+    "auroc_points": 0.6559,
+    "auroc_all_days": 0.6227,
+    "per_woman_auroc_median": 0.6225,
+    "brier_points": 0.1741
+   },
+   "bench": {
+    "auroc_points": 0.6427,
+    "auroc_all_days": 0.6383,
+    "per_woman_auroc_median": 0.6321,
+    "brier_points": 0.1795
+   },
+   "bench_vs_y_true_next": {
+    "auroc_points": 0.5402,
+    "auroc_all_days": 0.5718,
+    "per_woman_auroc_median": 0.562,
+    "brier_points": 0.1748
+   }
+  },
+  "histgb_full": {
+   "val": {
+    "auroc_points": 0.663,
+    "auroc_all_days": 0.6216,
+    "per_woman_auroc_median": 0.6143,
+    "brier_points": 0.1735
+   },
+   "bench": {
+    "auroc_points": 0.6435,
+    "auroc_all_days": 0.6381,
+    "per_woman_auroc_median": 0.6294,
+    "brier_points": 0.1795
+   },
+   "bench_vs_y_true_next": {
+    "auroc_points": 0.5381,
+    "auroc_all_days": 0.5705,
+    "per_woman_auroc_median": 0.5595,
+    "brier_points": 0.175
+   }
+  },
+  "extratrees_full": {
+   "val": {
+    "auroc_points": 0.6556,
+    "auroc_all_days": 0.6211,
+    "per_woman_auroc_median": 0.619,
+    "brier_points": 0.1742
+   },
+   "bench": {
+    "auroc_points": 0.64,
+    "auroc_all_days": 0.6363,
+    "per_woman_auroc_median": 0.6265,
+    "brier_points": 0.1795
+   },
+   "bench_vs_y_true_next": {
+    "auroc_points": 0.5399,
+    "auroc_all_days": 0.5698,
+    "per_woman_auroc_median": 0.5615,
+    "brier_points": 0.1746
+   }
+  },
+  "mlp_full": {
+   "val": {
+    "auroc_points": 0.6283,
+    "auroc_all_days": 0.6106,
+    "per_woman_auroc_median": 0.6085,
+    "brier_points": 0.1774
+   },
+   "bench": {
+    "auroc_points": 0.6332,
+    "auroc_all_days": 0.6222,
+    "per_woman_auroc_median": 0.6137,
+    "brier_points": 0.1803
+   },
+   "bench_vs_y_true_next": {
+    "auroc_points": 0.5269,
+    "auroc_all_days": 0.5643,
+    "per_woman_auroc_median": 0.5623,
+    "brier_points": 0.1779
+   }
+  },
+  "logistic_transfer": {
+   "val": {
+    "auroc_points": 0.636,
+    "auroc_all_days": 0.6157,
+    "per_woman_auroc_median": 0.6152,
+    "brier_points": 0.176
+   },
+   "bench": {
+    "auroc_points": 0.6361,
+    "auroc_all_days": 0.6312,
+    "per_woman_auroc_median": 0.6283,
+    "brier_points": 0.1803
+   },
+   "bench_vs_y_true_next": {
+    "auroc_points": 0.5337,
+    "auroc_all_days": 0.567,
+    "per_woman_auroc_median": 0.5565,
+    "brier_points": 0.1766
+   }
+  },
+  "lightgbm_transfer": {
+   "val": {
+    "auroc_points": 0.6562,
+    "auroc_all_days": 0.6204,
+    "per_woman_auroc_median": 0.6175,
+    "brier_points": 0.1734
+   },
+   "bench": {
+    "auroc_points": 0.6399,
+    "auroc_all_days": 0.6362,
+    "per_woman_auroc_median": 0.6281,
+    "brier_points": 0.1795
+   },
+   "bench_vs_y_true_next": {
+    "auroc_points": 0.539,
+    "auroc_all_days": 0.5689,
+    "per_woman_auroc_median": 0.5615,
+    "brier_points": 0.1754
+   }
+  },
+  "gru_seq28": {
+   "val": {
+    "auroc_points": 0.6657,
+    "auroc_all_days": 0.6415,
+    "per_woman_auroc_median": 0.6289,
+    "brier_points": 0.1733
+   },
+   "bench": {
+    "auroc_points": 0.6581,
+    "auroc_all_days": 0.6589,
+    "per_woman_auroc_median": 0.6516,
+    "brier_points": 0.1782
+   },
+   "bench_vs_y_true_next": {
+    "auroc_points": 0.5593,
+    "auroc_all_days": 0.5842,
+    "per_woman_auroc_median": 0.5684,
+    "brier_points": 0.1796
+   }
+  },
+  "ensemble_top3": {
+   "val": {
+    "auroc_points": 0.6669,
+    "auroc_all_days": 0.6335,
+    "per_woman_auroc_median": 0.627,
+    "brier_points": 0.2549
+   },
+   "bench": {
+    "auroc_points": 0.6532,
+    "auroc_all_days": 0.6505,
+    "per_woman_auroc_median": 0.6442,
+    "brier_points": 0.255
+   },
+   "bench_vs_y_true_next": {
+    "auroc_points": 0.5472,
+    "auroc_all_days": 0.5778,
+    "per_woman_auroc_median": 0.5671,
+    "brier_points": 0.3086
+   },
+   "members": [
+    "gru_seq28",
+    "histgb_full",
+    "lightgbm_transfer"
+   ]
+  }
+ },
+ "q1_best_on_validation": "ensemble_top3",
+ "q1_by_adhd_bench": {
+  "adhd_0": {
+   "auroc_points": 0.6365,
+   "auroc_all_days": 0.6434,
+   "per_woman_auroc_median": 0.637,
+   "brier_points": 0.2602
+  },
+  "adhd_1": {
+   "auroc_points": 0.6736,
+   "auroc_all_days": 0.6578,
+   "per_woman_auroc_median": 0.6528,
+   "brier_points": 0.2499
+  }
+ },
+ "q3": {
+  "rule": {
+   "val": {
+    "auroc_points": 0.5617,
+    "auroc_all_days": 0.5528,
+    "per_woman_auroc_median": 0.5713,
+    "brier_points": 0.1059
+   },
+   "bench": {
+    "auroc_points": 0.5885,
+    "auroc_all_days": 0.5616,
+    "per_woman_auroc_median": 0.5647,
+    "brier_points": 0.1059
+   }
+  },
+  "logistic_full": {
+   "val": {
+    "auroc_points": 0.7069,
+    "auroc_all_days": 0.6571,
+    "per_woman_auroc_median": 0.6653,
+    "brier_points": 0.057
+   },
+   "bench": {
+    "auroc_points": 0.6543,
+    "auroc_all_days": 0.6649,
+    "per_woman_auroc_median": 0.6849,
+    "brier_points": 0.0599
+   }
+  },
+  "lightgbm_full": {
+   "val": {
+    "auroc_points": 0.73,
+    "auroc_all_days": 0.6796,
+    "per_woman_auroc_median": 0.6842,
+    "brier_points": 0.0555
+   },
+   "bench": {
+    "auroc_points": 0.6702,
+    "auroc_all_days": 0.6758,
+    "per_woman_auroc_median": 0.678,
+    "brier_points": 0.0598
+   }
+  },
+  "xgboost_full": {
+   "val": {
+    "auroc_points": 0.7292,
+    "auroc_all_days": 0.6793,
+    "per_woman_auroc_median": 0.686,
+    "brier_points": 0.0556
+   },
+   "bench": {
+    "auroc_points": 0.6723,
+    "auroc_all_days": 0.6762,
+    "per_woman_auroc_median": 0.6855,
+    "brier_points": 0.0595
+   }
+  },
+  "histgb_full": {
+   "val": {
+    "auroc_points": 0.7274,
+    "auroc_all_days": 0.6768,
+    "per_woman_auroc_median": 0.6823,
+    "brier_points": 0.0557
+   },
+   "bench": {
+    "auroc_points": 0.6656,
+    "auroc_all_days": 0.6719,
+    "per_woman_auroc_median": 0.6732,
+    "brier_points": 0.0597
+   }
+  },
+  "extratrees_full": {
+   "val": {
+    "auroc_points": 0.716,
+    "auroc_all_days": 0.6696,
+    "per_woman_auroc_median": 0.6749,
+    "brier_points": 0.0565
+   },
+   "bench": {
+    "auroc_points": 0.6575,
+    "auroc_all_days": 0.666,
+    "per_woman_auroc_median": 0.6728,
+    "brier_points": 0.0598
+   }
+  },
+  "mlp_full": {
+   "val": {
+    "auroc_points": 0.7321,
+    "auroc_all_days": 0.6578,
+    "per_woman_auroc_median": 0.6692,
+    "brier_points": 0.0562
+   },
+   "bench": {
+    "auroc_points": 0.6511,
+    "auroc_all_days": 0.6555,
+    "per_woman_auroc_median": 0.6672,
+    "brier_points": 0.06
+   }
+  },
+  "ensemble_top3": {
+   "val": {
+    "auroc_points": 0.7375,
+    "auroc_all_days": 0.678,
+    "per_woman_auroc_median": 0.6897,
+    "brier_points": 0.2879
+   },
+   "bench": {
+    "auroc_points": 0.6716,
+    "auroc_all_days": 0.6752,
+    "per_woman_auroc_median": 0.6797,
+    "brier_points": 0.2918
+   },
+   "members": [
+    "mlp_full",
+    "lightgbm_full",
+    "xgboost_full"
+   ]
+  }
+ },
+ "q3_best_on_validation": "ensemble_top3",
+ "q2": {
+  "engine_test": {
+   "val": {
+    "found_in_responders": 0.431,
+    "false_finds": 0.028,
+    "right_window_when_found": 0.8,
+    "n_responders": 58,
+    "n_no_pattern_no_pmdd": 143
+   },
+   "bench": {
+    "found_in_responders": 0.392,
+    "false_finds": 0.032,
+    "right_window_when_found": 0.85,
+    "n_responders": 51,
+    "n_no_pattern_no_pmdd": 124
+   }
+  },
+  "model_logistic": {
+   "val": {
+    "found_in_responders": 0.586,
+    "false_finds": 0.007,
+    "right_window_when_found": 0.765,
+    "n_responders": 58,
+    "n_no_pattern_no_pmdd": 143
+   },
+   "bench": {
+    "found_in_responders": 0.549,
+    "false_finds": 0.032,
+    "right_window_when_found": 0.786,
+    "n_responders": 51,
+    "n_no_pattern_no_pmdd": 124
+   },
+   "threshold": 0.5952,
+   "C": 0.1
+  }
+ },
+ "q4": {
+  "logistic": {
+   "val_auroc": 0.8706,
+   "bench_auroc": 0.879
+  },
+  "lightgbm": {
+   "val_auroc": 0.9032,
+   "bench_auroc": 0.8868
+  },
+  "rule_week_before": {
+   "val_auroc": 0.8158,
+   "bench_auroc": 0.796
+  }
+ },
+ "q4_best_on_validation": "lightgbm",
+ "params": {
+  "q1_full_logistic": {
+   "C": 0.01,
+   "cv_auroc": 0.6278
+  },
+  "q1_full_lgb": {
+   "params": {
+    "objective": "binary",
+    "verbosity": -1,
+    "n_jobs": 2,
+    "learning_rate": 0.011096671186261927,
+    "num_leaves": 38,
+    "min_child_samples": 225,
+    "feature_fraction": 0.4789500370538445,
+    "bagging_fraction": 0.6303883995928349,
+    "bagging_freq": 1,
+    "lambda_l2": 17.3076983751582
+   },
+   "iters": 530,
+   "cv_auroc": 0.6329
+  },
+  "q1_full_xgb": {
+   "params": {
+    "objective": "binary:logistic",
+    "nthread": 2,
+    "tree_method": "hist",
+    "eta": 0.016026883878646522,
+    "max_depth": 5,
+    "min_child_weight": 5.556091365739908,
+    "subsample": 0.7387005774257942,
+    "colsample_bytree": 0.6195342314683558,
+    "reg_lambda": 8.194877533231521
+   },
+   "iters": 332,
+   "cv_auroc": 0.6328
+  },
+  "q1_full_hgb": {
+   "kw": {
+    "learning_rate": 0.08,
+    "max_leaf_nodes": 15,
+    "l2_regularization": 1.0
+   },
+   "cv_auroc": 0.6308
+  },
+  "q1_full_et": {
+   "kw": {
+    "min_samples_leaf": 80,
+    "max_features": 0.6
+   },
+   "cv_auroc": 0.6307
+  },
+  "q1_full_mlp": {
+   "kw": {
+    "hidden_layer_sizes": [
+     64,
+     32
+    ],
+    "alpha": 0.01
+   },
+   "cv_auroc": 0.6153
+  },
+  "q1_transfer_logistic": {
+   "C": 0.01,
+   "cv_auroc": 0.6274
+  },
+  "q1_transfer_lgb": {
+   "params": {
+    "objective": "binary",
+    "verbosity": -1,
+    "n_jobs": 2,
+    "learning_rate": 0.020928383042459465,
+    "num_leaves": 19,
+    "min_child_samples": 58,
+    "feature_fraction": 0.9816347822514747,
+    "bagging_fraction": 0.6274902602070471,
+    "bagging_freq": 1,
+    "lambda_l2": 0.006346769668605104
+   },
+   "iters": 278,
+   "cv_auroc": 0.6312
+  },
+  "q1_gru": {
+   "early_stop_auroc": 0.6513,
+   "epochs_run": 12
+  },
+  "q3_full_logistic": {
+   "C": 0.01,
+   "cv_auroc": 0.6758
+  },
+  "q3_full_lgb": {
+   "params": {
+    "objective": "binary",
+    "verbosity": -1,
+    "n_jobs": 2,
+    "learning_rate": 0.0259947699558031,
+    "num_leaves": 7,
+    "min_child_samples": 26,
+    "feature_fraction": 0.8256366362351277,
+    "bagging_fraction": 0.7621727983825985,
+    "bagging_freq": 1,
+    "lambda_l2": 1.308563516966938
+   },
+   "iters": 507,
+   "cv_auroc": 0.695
+  },
+  "q3_full_xgb": {
+   "params": {
+    "objective": "binary:logistic",
+    "nthread": 2,
+    "tree_method": "hist",
+    "eta": 0.0317044675272298,
+    "max_depth": 2,
+    "min_child_weight": 3.4425317961148036,
+    "subsample": 0.74994125041278,
+    "colsample_bytree": 0.8075379976725643,
+    "reg_lambda": 6.233013760645052
+   },
+   "iters": 536,
+   "cv_auroc": 0.6947
+  },
+  "q3_full_hgb": {
+   "kw": {
+    "learning_rate": 0.03,
+    "max_leaf_nodes": 15,
+    "l2_regularization": 1.0
+   },
+   "cv_auroc": 0.6921
+  },
+  "q3_full_et": {
+   "kw": {
+    "min_samples_leaf": 80,
+    "max_features": 0.6
+   },
+   "cv_auroc": 0.6858
+  },
+  "q3_full_mlp": {
+   "kw": {
+    "hidden_layer_sizes": [
+     64
+    ],
+    "alpha": 0.01
+   },
+   "cv_auroc": 0.6672
+  }
+ },
+ "minutes": 6.7
+}

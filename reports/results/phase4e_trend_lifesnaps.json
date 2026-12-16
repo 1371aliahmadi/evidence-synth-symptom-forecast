@@ -1,0 +1,110 @@
+[
+ {
+  "dataset": "lifesnaps",
+  "target": "T1",
+  "model": "persist",
+  "persons": 36,
+  "test_days": 895,
+  "r2_skill_vs_usual": 0.002,
+  "r2_skill_vs_persistence": 0.0,
+  "share_persons_better_than_usual": 0.5,
+  "wilcoxon_p": 0.8099,
+  "pp_spearman_median": -0.159
+ },
+ {
+  "dataset": "lifesnaps",
+  "target": "T1",
+  "model": "ridge",
+  "persons": 36,
+  "test_days": 895,
+  "r2_skill_vs_usual": 0.002,
+  "r2_skill_vs_persistence": 0.0,
+  "share_persons_better_than_usual": 0.583,
+  "wilcoxon_p": 0.9567,
+  "pp_spearman_median": -0.06
+ },
+ {
+  "dataset": "lifesnaps",
+  "target": "T1",
+  "model": "gboost",
+  "persons": 36,
+  "test_days": 895,
+  "r2_skill_vs_usual": 0.001,
+  "r2_skill_vs_persistence": -0.001,
+  "share_persons_better_than_usual": 0.528,
+  "wilcoxon_p": 0.6922,
+  "pp_spearman_median": 0.061
+ },
+ {
+  "dataset": "lifesnaps",
+  "target": "T3",
+  "model": "persist",
+  "persons": 35,
+  "test_days": 888,
+  "r2_skill_vs_usual": -0.002,
+  "r2_skill_vs_persistence": 0.0,
+  "share_persons_better_than_usual": 0.486,
+  "wilcoxon_p": 0.9935,
+  "pp_spearman_median": -0.125
+ },
+ {
+  "dataset": "lifesnaps",
+  "target": "T3",
+  "model": "ridge",
+  "persons": 35,
+  "test_days": 888,
+  "r2_skill_vs_usual": -0.029,
+  "r2_skill_vs_persistence": -0.028,
+  "share_persons_better_than_usual": 0.371,
+  "wilcoxon_p": 0.3259,
+  "pp_spearman_median": -0.039
+ },
+ {
+  "dataset": "lifesnaps",
+  "target": "T3",
+  "model": "gboost",
+  "persons": 35,
+  "test_days": 888,
+  "r2_skill_vs_usual": -0.009,
+  "r2_skill_vs_persistence": -0.007,
+  "share_persons_better_than_usual": 0.486,
+  "wilcoxon_p": 0.9678,
+  "pp_spearman_median": 0.036
+ },
+ {
+  "dataset": "lifesnaps",
+  "target": "T7",
+  "model": "persist",
+  "persons": 34,
+  "test_days": 854,
+  "r2_skill_vs_usual": 0.004,
+  "r2_skill_vs_persistence": 0.0,
+  "share_persons_better_than_usual": 0.441,
+  "wilcoxon_p": 0.906,
+  "pp_spearman_median": -0.169
+ },
+ {
+  "dataset": "lifesnaps",
+  "target": "T7",
+  "model": "ridge",
+  "persons": 34,
+  "test_days": 854,
+  "r2_skill_vs_usual": 0.032,
+  "r2_skill_vs_persistence": 0.028,
+  "share_persons_better_than_usual": 0.5,
+  "wilcoxon_p": 0.5207,
+  "pp_spearman_median": -0.092
+ },
+ {
+  "dataset": "lifesnaps",
+  "target": "T7",
+  "model": "gboost",
+  "persons": 34,
+  "test_days": 854,
+  "r2_skill_vs_usual": 0.03,
+  "r2_skill_vs_persistence": 0.026,
+  "share_persons_better_than_usual": 0.559,
+  "wilcoxon_p": 0.5318,
+  "pp_spearman_median": 0.143
+ }
+]

@@ -1,0 +1,25 @@
+{
+ "dataset": "pmdata",
+ "people": 16,
+ "labels": [
+  "lab_fatigue",
+  "lab_mood",
+  "lab_stress",
+  "lab_readiness",
+  "lab_sleep_quality",
+  "badness"
+ ],
+ "signals": [
+  "rhr",
+  "sleep_min",
+  "sleep_onset_h",
+  "sleep_eff",
+  "steps",
+  "active_min",
+  "sedentary_min",
+  "sleep_sd7",
+  "onset_sd7",
+  "onset_dev"
+ ],
+ "tests": 120
+}

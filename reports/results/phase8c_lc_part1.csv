@@ -1,0 +1,17 @@
+scenario,cycle,variant,pp_auroc_responders,n
+few responders: 35% respond,4,A cycle-blind,0.69,15
+few responders: 35% respond,4,C smooth cycle features,0.69,15
+few responders: 35% respond,4,D personal cycle map,0.66,15
+few responders: 35% respond,4,E smooth + personal map,0.667,15
+few responders: 35% respond,5,A cycle-blind,0.682,66
+few responders: 35% respond,5,C smooth cycle features,0.698,66
+few responders: 35% respond,5,D personal cycle map,0.699,66
+few responders: 35% respond,5,E smooth + personal map,0.697,66
+few responders: 35% respond,6,A cycle-blind,0.662,85
+few responders: 35% respond,6,C smooth cycle features,0.67,85
+few responders: 35% respond,6,D personal cycle map,0.657,85
+few responders: 35% respond,6,E smooth + personal map,0.667,85
+few responders: 35% respond,7,A cycle-blind,0.647,87
+few responders: 35% respond,7,C smooth cycle features,0.652,87
+few responders: 35% respond,7,D personal cycle map,0.651,87
+few responders: 35% respond,7,E smooth + personal map,0.654,87

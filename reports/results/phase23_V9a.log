@@ -1,0 +1,26 @@
+[    64s] features (360000, 68)
+[    64s] Q1 hard day tomorrow (target: her own ratings tomorrow)
+[    65s] q1 rule val 0.5518 bench 0.5775
+[    68s] q1 logistic_full val 0.6344 bench 0.6413
+[    77s] q1 lightgbm_full val 0.6401 bench 0.6463
+[    82s] q1 xgboost_full val 0.64 bench 0.646
+[    84s] q1 histgb_full val 0.64 bench 0.6444
+[   160s] q1 extratrees_full val 0.6349 bench 0.6431
+[   170s] q1 mlp_full val 0.6078 bench 0.6139
+[   172s] q1 logistic_transfer val 0.6341 bench 0.6447
+[   176s] q1 lightgbm_transfer val 0.6396 bench 0.6503
+[   251s] q1 gru_seq28 val 0.651 bench 0.6793
+[   252s] q1 ensemble_top3 val 0.6481 bench 0.6639
+[   252s] Q3 ill today
+[   253s] q3 rule val 0.5655 bench 0.565
+[   255s] q3 logistic_full val 0.6903 bench 0.6999
+[   261s] q3 lightgbm_full val 0.7103 bench 0.7173
+[   265s] q3 xgboost_full val 0.707 bench 0.7177
+[   270s] q3 histgb_full val 0.7096 bench 0.71
+[   373s] q3 extratrees_full val 0.7145 bench 0.7074
+[   380s] q3 mlp_full val 0.6814 bench 0.7045
+[   381s] q3 ensemble_top3 val 0.7134 bench 0.7139
+[   381s] Q2/Q4 women features + engine pattern test
+[   420s] Q2 {"engine_test": {"found_in_responders": 0.357, "false_finds": 0.03, "right_window_when_found": 0.8, "n_responders": 56, "n_no_pattern_no_pmdd": 132}, "model_logistic": {"found_in_responders": 0.482, "false_finds": 0.015, "right_window_when_found": 0.741, "n_responders": 56, "n_no_pattern_no_pmdd": 132}}
+[   420s] Q4 {'logistic': {'val_auroc': 0.8395, 'bench_auroc': 0.8975}, 'lightgbm': {'val_auroc': 0.8766, 'bench_auroc': 0.8967}, 'rule_week_before': {'val_auroc': 0.7584, 'bench_auroc': 0.7704}}
+[   420s] done gru_seq28 extratrees_full lightgbm

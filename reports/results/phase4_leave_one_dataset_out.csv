@@ -1,0 +1,5 @@
+train_on,test_on,shared_features,auroc_transfer,auroc_within_b
+pmdata,lifesnaps,14,0.596,0.567
+lifesnaps,pmdata,14,0.513,0.529
+openmhc,lifesnaps,6,0.466,0.557
+lifesnaps,openmhc,6,0.484,0.538
