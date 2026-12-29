@@ -1,6 +1,6 @@
 ## 4. Project timeline
 
-![Project flow](../reports/figures/report/fig_flow.png)
+![Project flow](../../reports/figures/report/fig_flow.png)
 *Figure 4.1. How the parts fit together (`scripts/report_figures.py`).*
 
 | Dates (2026) | Phase | Main output |

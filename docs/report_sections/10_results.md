@@ -13,7 +13,7 @@ Overview of the winners (`reports/results/step4b_final.json`, `docs/STEP4B_RESUL
 
 ### 10.1 Q1: hard days (real data)
 
-![Q1 real](../reports/figures/report/fig_q1_real.png)
+![Q1 real](../../reports/figures/report/fig_q1_real.png)
 *Figure 10.1. Gain over "like today" for each held-out real dataset, 95% CI (`scripts/report_figures.py`). Blue = CI above 0.*
 
 | Held-out dataset | People | "Like today" (Q1a) | TabPFN v3 (Q1a) | Gain [95% CI] | Per-person AUROC | "Like today" (Q1b) | Stack (Q1b) |
@@ -45,7 +45,7 @@ The GRU over the last 28 days reaches bench AUROC 0.803 vs 0.588 for "resting HR
 
 ### 10.4 Checks with known truth: Q5, Q6, trends (SYNTHETIC v1.7)
 
-![Checks](../reports/figures/report/fig_checks.png)
+![Checks](../../reports/figures/report/fig_checks.png)
 *Figure 10.2. Found vs false alarm for the three checks (`scripts/report_figures.py`, data `step4c_checks_v1_7_fixed.json`).*
 
 | Check | Result | Meaning for the app |
@@ -65,7 +65,7 @@ Models trained only on synthetic data lose to "like today" on real data: LightGB
 
 ### 10.7 Which inputs drive each winner (importance)
 
-![Importance](../reports/figures/step4d_importance.png)
+![Importance](../../reports/figures/step4d_importance.png)
 *Figure 10.3. AUROC lost when one input group is shuffled (`scripts/step4d_importance.py`, `reports/results/step4d_importance.json`; real data: held-out datasets, dots = 6 datasets; synthetic: validation people, dots = repeats). Q3 panel: logistic weights per 1 SD.*
 
 | Question (model) | Most important input group (AUROC lost) | Everything else |

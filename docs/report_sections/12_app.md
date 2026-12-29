@@ -4,7 +4,7 @@
 
 **App concept screens:** design canvas "Brain Weather app concept: 12 questions and 10 symptom areas" (9 Dec 2026, design canvas). It shows 12 questions; Q13 (period symptoms) was added afterwards. Each screen names the questions it answers (Q1-Q12) and the symptom areas it covers (A1-A10). Numbers on the screens are demo values (marked [risk level], [illness model], [new item] where no tested value exists yet).
 
-![App concept screens](../reports/figures/app/fig_app_screens.png)
+![App concept screens](../../reports/figures/app/fig_app_screens.png)
 *Figure 12.1. App concept, 7 screens: 1 Today, 2 Evening check-in, 3 My cycle, 4 Support, 5 Insights, 6 Doctor and research, 7 Sign-up and self-check (CONCEPT, not built; rendered from Ali's export of the design canvas, 10 Dec; single screens in `reports/figures/app/screen_1-7.png`).*
 
 | Part | What the user sees | Basis |
@@ -18,7 +18,7 @@
 | Doctor report (Q10) | PDF: check-ins over time, medication, data completeness, check-ins by cycle day, health flags (C-PASS, FIGO cycles, heart rate after dose change, sleep, blood pressure, PHQ-8 / GAD-7), screening totals, tap tests, watch context | Archive A6, A13, A17 |
 | Research sharing (Q11) | Consent, de-identification, FHIR export | Step 5 |
 
-![Doctor report preview](../reports/figures/pdf_preview_v14-1.png)
+![Doctor report preview](../../reports/figures/pdf_preview_v14-1.png)
 *Figure 12.2. Doctor PDF, first page (app v1.4 preview, synthetic person).*
 
 Regulation: no diagnostic claims (software informing diagnosis would be at least class IIa under EU MDR Rule 11); GDPR special-category data; ethics route via Charité or BHT for a pilot. Licences: ASRS v1.1 6-question screener free if unaltered with copyright notice; ASRS-18 needs a licence (NYU); WURS licence not found, so the app asks only for totals; TabPFN v3 is research-only.

@@ -3,7 +3,7 @@ Order: docs/report_sections/NN_*.md (00-15), A0 appendix intro, A2 settings tabl
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]; S = ROOT / "docs" / "report_sections"
 parts = sorted(p for p in S.glob("[0-9][0-9]_*.md")) + [S / "A0_appendix_intro.md", S / "A2_synthetic_settings.md"]
-txt = [p.read_text(encoding="utf-8").strip() for p in parts]
+txt = [p.read_text(encoding="utf-8").strip().replace("](../../reports/", "](../reports/") for p in parts]   # the joined file is one folder higher
 ev = (ROOT / "docs" / "evidence" / "EVIDENCE_SUPPORT_QUOTES.md").read_text(encoding="utf-8").strip()
 txt.append(ev.replace("# Evidence file: support actions (verbatim quotes)", "## Appendix C. Evidence file: verbatim quotes", 1))
 out = ROOT / "docs" / "REPORT_MASTER.md"; out.write_text("\n\n---\n\n".join(txt) + "\n", encoding="utf-8")

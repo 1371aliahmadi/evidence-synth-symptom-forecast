@@ -23,13 +23,13 @@ Number note: Q12 has two AUROCs because the samples differ (76 people with quest
 
 ### 5.2 Figures from this phase
 
-![Fixed vs rolling hard-day cut-off](../reports/figures/phase4d_fixed_vs_rolling.png)
+![Fixed vs rolling hard-day cut-off](../../reports/figures/phase4d_fixed_vs_rolling.png)
 *Figure 5.1. Per-person forecast results with a fixed vs a rolling hard-day cut-off (`scripts/phase4d_v14.py`).*
 
-![Around the period start, fem-state](../reports/figures/phase13_around_period_fresh.png)
+![Around the period start, fem-state](../../reports/figures/phase13_around_period_fresh.png)
 *Figure 5.2. Symptoms and watch signals around the period start, fem-state, fresh entries only (`scripts/phase13_femstate.py`).*
 
-![Cycle simulation](../reports/figures/phase8_simulation.png)
+![Cycle simulation](../../reports/figures/phase8_simulation.png)
 *Figure 5.3. SIMULATED: first cycle simulation, cycle-blind vs cycle-aware baseline (`scripts/phase8_simulation.py`; the later version v2 with women who differ is `scripts/phase8c_cycle_v2.py`, results in the table above, row 9).*
 
 ### 5.3 What carried forward
