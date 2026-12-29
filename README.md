@@ -38,6 +38,9 @@ Score = AUROC (0.5 = guessing). "Like today" = tomorrow will be as hard as today
 - **Foundation models for tables help on small real data.** TabPFN v3 wins the real forecast; stacks win
   most synthetic questions. 7 model types and 5 hybrids were compared on every question.
 
+![importance](reports/figures/step4d_importance.png)
+*AUROC lost when one input group is shuffled ([full report](docs/REPORT_MASTER.md), Figure 10.3).*
+
 ## Method
 
 ```
